@@ -1,0 +1,1317 @@
+{
+ "_about": "Project data for the NEWPROJEINIST site. Every fact comes from the live site (newprojeist.com) as read on verifiedOn. priceFromUsd is only set where the live site shows one consistent figure. Use status 'conflict' when sources disagree; the site then shows 'Contact us for latest prices and availability'. Set published to false to hide a project. Updated 2026-12-14 with summaries, transport, amenities, plans, galleries and map links from the live site.",
+ "projects": [
+  {
+   "slug": "ebruli-basaksehir",
+   "name": "Ebruli Başakşehir",
+   "category": "residential",
+   "district": {
+    "en": "Başakşehir",
+    "ar": "باشاك شهير"
+   },
+   "side": "european",
+   "units": {
+    "en": "2+1 to 5+1 across 16 blocks",
+    "ar": "من 2+1 إلى 5+1 في 16 بلوكاً"
+   },
+   "sizes": [
+    [
+     "2+1",
+     "126.01–140.22 m²"
+    ],
+    [
+     "3+1",
+     "191.94–200.24 m²"
+    ],
+    [
+     "4+1",
+     "223.33–238.71 m²"
+    ],
+    [
+     "5+1",
+     "on-request"
+    ]
+   ],
+   "priceFromUsd": 340000,
+   "priceLabel": {
+    "en": "2+1 from",
+    "ar": "شقة 2+1 ابتداءً من"
+   },
+   "priceStatus": "listed",
+   "payment": {
+    "en": "40% down payment, then up to 40 monthly instalments",
+    "ar": "دفعة أولى 40% ثم حتى 40 قسطاً شهرياً"
+   },
+   "delivery": {
+    "en": "Handover 11 Nov 2027, construction about 60% complete",
+    "ar": "التسليم 11 نوفمبر 2027، ونسبة الإنجاز نحو 60%"
+   },
+   "deliveryStatus": "under-construction",
+   "developer": {
+    "value": "Sıtar İnşaat / Güzel Group",
+    "note": "Named on the live home page only; confirm with owner"
+   },
+   "source": "https://newprojeist.com/en/basaksehir-residences-property/",
+   "verifiedOn": "2026-12-14",
+   "featured": true,
+   "published": true,
+   "image": "assets/img/ebruli-basaksehir.webp",
+   "imageSource": "https://ebrulibasaksehir.com.tr/images/21.jpg",
+   "imageNote": "developer site, used on live site",
+   "summary": {
+    "en": "A residential complex planned around landscaped gardens and shared amenities, with apartments from 2+1 to 5+1.",
+    "ar": "مجمع سكني مخطط حول حدائق منسقة ومرافق مشتركة، بشقق من 2+1 إلى 5+1."
+   },
+   "location": {
+    "en": "Başakşehir · European side",
+    "ar": "باشاك شهير · الجانب الأوروبي"
+   },
+   "nearby": {
+    "en": [
+     "Şehir Hastanesi metro station 1.9 km",
+     "Çam and Sakura City Hospital 2.9 km",
+     "Başakşehir City Square 4.6 km",
+     "Fatih Terim Stadium 5.7 km",
+     "Ibn Haldun University 6.9 km",
+     "Istanbul Airport, the Northern Marmara Motorway and Millet Bahçesi are also within reach"
+    ],
+    "ar": [
+     "محطة مترو شهير هاستانيسي 1.9 كم",
+     "مستشفى تشام وساكورا 2.9 كم",
+     "ساحة مدينة باشاك شهير 4.6 كم",
+     "ملعب فاتح تريم 5.7 كم",
+     "جامعة ابن خلدون 6.9 كم",
+     "قريب أيضاً من مطار إسطنبول وطريق مرمرة الشمالي وحديقة الأمة"
+    ]
+   },
+   "amenities": {
+    "en": [
+     "Indoor swimming pool",
+     "Fitness centre",
+     "Sauna, Turkish bath and steam room",
+     "Children's play areas",
+     "Walking, running and cycling paths",
+     "Landscaped gardens and seating areas",
+     "Terraces and balconies"
+    ],
+    "ar": [
+     "مسبح داخلي",
+     "صالة رياضية",
+     "ساونا وحمام تركي وغرفة بخار",
+     "مناطق ألعاب للأطفال",
+     "مسارات للمشي والجري والدراجات",
+     "حدائق منسقة وجلسات",
+     "تراسات وشرفات"
+    ]
+   },
+   "note": {
+    "en": "Areas shown are gross.",
+    "ar": "المساحات المذكورة إجمالية."
+   },
+   "gallery": [],
+   "plans": [],
+   "map": "https://www.google.com/maps/search/?api=1&query=Ebruli+Başakşehir+Istanbul"
+  },
+  {
+   "slug": "etro-residences-maslak",
+   "name": "ETRO Residences Istanbul",
+   "category": "residential",
+   "district": {
+    "en": "Maslak, Sarıyer",
+    "ar": "مسلك، صاريار"
+   },
+   "side": "european",
+   "units": {
+    "en": "1+1, 2+1, 3+1 and penthouses",
+    "ar": "1+1 و2+1 و3+1 وبنتهاوس"
+   },
+   "sizes": [
+    [
+     "1+1",
+     "95.91–113.10 m²"
+    ],
+    [
+     "2+1",
+     "152.46–168.61 m²"
+    ],
+    [
+     "3+1",
+     "210.51–216.81 m²"
+    ],
+    [
+     "Penthouse",
+     "on-request"
+    ]
+   ],
+   "priceFromUsd": 951000,
+   "priceToUsd": 2500000,
+   "priceStatus": "listed",
+   "payment": {
+    "en": "Down payment and schedule shared on request",
+    "ar": "تفاصيل الدفعة الأولى والجدول عند الطلب"
+   },
+   "delivery": {
+    "en": "Target completion end of 2026",
+    "ar": "الإنجاز المستهدف نهاية 2026"
+   },
+   "deliveryStatus": "under-construction",
+   "highlights": {
+    "en": [
+     "Tunnel link to İTÜ Ayazağa metro station"
+    ],
+    "ar": [
+     "نفق يصل إلى محطة مترو İTÜ Ayazağa"
+    ]
+   },
+   "source": "https://newprojeist.com/en/maslak-residence-property/",
+   "verifiedOn": "2026-12-14",
+   "featured": true,
+   "published": true,
+   "image": "assets/img/etro-residences-maslak.webp",
+   "imageSource": "https://etroresidencesistanbul.com/wp-content/uploads/2025/02/etro-hero-1.webp",
+   "imageNote": "developer site, used on live site",
+   "summary": {
+    "en": "A residential tower development in Maslak with 1+1 to 3+1 apartments and penthouses.",
+    "ar": "مشروع أبراج سكنية في مسلك بشقق من 1+1 إلى 3+1 وبنتهاوس."
+   },
+   "location": {
+    "en": "Maslak, Sarıyer · European side",
+    "ar": "مسلك، صاري ير · الجانب الأوروبي"
+   },
+   "nearby": {
+    "en": [
+     "Pedestrian tunnel straight to İTÜ Ayazağa metro station"
+    ],
+    "ar": [
+     "نفق مشاة يصل مباشرة إلى محطة مترو İTÜ أيازاغا"
+    ]
+   },
+   "priceRange": {
+    "en": "Published range USD 951,000–2,500,000, depending on layout and unit.",
+    "ar": "النطاق المنشور من 951,000 إلى 2,500,000 دولار حسب نوع الشقة والوحدة."
+   },
+   "note": {
+    "en": "Views vary by unit. Layouts are illustrative.",
+    "ar": "الإطلالة تختلف حسب الوحدة. المخططات توضيحية."
+   },
+   "gallery": [],
+   "plans": [
+    {
+     "src": "assets/img/etro-residences-maslak-plan-1.webp",
+     "label": {
+      "en": "1+1 · type A1 · 113.10 m² gross",
+      "ar": "1+1 · نموذج A1 · 113.10 م² إجمالي"
+     }
+    },
+    {
+     "src": "assets/img/etro-residences-maslak-plan-2.webp",
+     "label": {
+      "en": "2+1 · type A07 · 170.16 m² gross",
+      "ar": "2+1 · نموذج A07 · 170.16 م² إجمالي"
+     }
+    }
+   ],
+   "map": "https://www.google.com/maps/search/?api=1&query=ETRO+Residences+Maslak+Istanbul"
+  },
+  {
+   "slug": "rams-park-house-maslak",
+   "name": "RAMS Park House Maslak",
+   "category": "residential",
+   "district": {
+    "en": "Ayazağa, Sarıyer",
+    "ar": "أيازاغا، صاريار"
+   },
+   "side": "european",
+   "units": {
+    "en": "1+1 to 4+1",
+    "ar": "من 1+1 إلى 4+1"
+   },
+   "sizes": [
+    [
+     "1+1",
+     "53.21–74.47 m²"
+    ],
+    [
+     "2+1",
+     "93.77–142.57 m²"
+    ],
+    [
+     "3+1",
+     "164.83–181.70 m²"
+    ],
+    [
+     "4+1",
+     "about 221.19 m²"
+    ]
+   ],
+   "priceFromUsd": 353962,
+   "priceToUsd": 1712814,
+   "priceStatus": "listed",
+   "payment": {
+    "en": "Down payment and schedule shared on request",
+    "ar": "تفاصيل الدفعة الأولى والجدول عند الطلب"
+   },
+   "delivery": {
+    "en": "Target 2027",
+    "ar": "المستهدف 2027"
+   },
+   "deliveryStatus": "under-construction",
+   "source": "https://newprojeist.com/en/maslak-apartments-property/",
+   "verifiedOn": "2026-12-14",
+   "featured": true,
+   "published": true,
+   "image": "assets/img/rams-park-house-maslak.webp",
+   "imageSource": "https://yenikonutemlak.com/wp-content/uploads/2025/11/RAMS-Park-House-Maslak-1-1080x785.webp",
+   "imageNote": "third-party listing site, used on live site",
+   "summary": {
+    "en": "A multi-building residential community in Maslak with shared amenities and 1+1 to 4+1 layouts.",
+    "ar": "مجمع سكني متعدد المباني في مسلك بمرافق مشتركة وشقق من 1+1 إلى 4+1."
+   },
+   "location": {
+    "en": "Ayazağa / Maslak, Sarıyer · European side",
+    "ar": "أيازاغا / مسلك، صاري ير · الجانب الأوروبي"
+   },
+   "nearby": {
+    "en": [
+     "İTÜ about 10 minutes",
+     "RAMS Park stadium about 5 minutes",
+     "Metro and minibus stops within walking distance"
+    ],
+    "ar": [
+     "جامعة İTÜ نحو 10 دقائق",
+     "ملعب RAMS Park نحو 5 دقائق",
+     "محطات المترو والميني باص على مسافة مشي"
+    ]
+   },
+   "priceRange": {
+    "en": "Published range USD 353,962–1,712,814 across 1+1 to 4+1.",
+    "ar": "النطاق المنشور من 353,962 إلى 1,712,814 دولار من 1+1 إلى 4+1."
+   },
+   "note": {
+    "en": "Areas shown are gross.",
+    "ar": "المساحات المذكورة إجمالية."
+   },
+   "gallery": [],
+   "plans": [
+    {
+     "src": "assets/img/rams-park-house-maslak-plan-1.webp",
+     "label": {
+      "en": "1+1 · type XSA · 53.21 m² gross",
+      "ar": "1+1 · نموذج XSA · 53.21 م² إجمالي"
+     }
+    },
+    {
+     "src": "assets/img/rams-park-house-maslak-plan-2.webp",
+     "label": {
+      "en": "2+1 · type C · 93.77 m² gross",
+      "ar": "2+1 · نموذج C · 93.77 م² إجمالي"
+     }
+    }
+   ],
+   "map": "https://www.google.com/maps/search/?api=1&query=RAMS+Park+House+Maslak+Istanbul"
+  },
+  {
+   "slug": "city-modern-atasehir",
+   "name": "City Modern Residence Ataşehir",
+   "category": "residential",
+   "district": {
+    "en": "Ataşehir",
+    "ar": "أتاشهير"
+   },
+   "side": "asian",
+   "units": {
+    "en": "1+1 to 5+1, about 79–449 m²",
+    "ar": "من 1+1 إلى 5+1، بمساحات نحو 79–449 م²"
+   },
+   "sizes": [],
+   "priceFromUsd": 601560,
+   "priceStatus": "listed",
+   "payment": {
+    "en": "Down payment and schedule shared on request",
+    "ar": "تفاصيل الدفعة الأولى والجدول عند الطلب"
+   },
+   "delivery": {
+    "en": "Completed, move-ins began in 2025",
+    "ar": "مكتمل، وبدأ السكن في 2025"
+   },
+   "deliveryStatus": "completed",
+   "source": "https://newprojeist.com/en/atasehir-residence-property/",
+   "verifiedOn": "2026-12-14",
+   "featured": true,
+   "published": true,
+   "image": "assets/img/city-modern-atasehir.webp",
+   "imageSource": "https://atasehirmodern.com/assets/images/atasehir/dis-mekan/atasehir12.jpg",
+   "imageNote": "developer site, used on live site",
+   "summary": {
+    "en": "A completed residential project on the Asian side with modern towers, green spaces and shared amenities.",
+    "ar": "مشروع سكني مكتمل في الجانب الآسيوي بأبراج حديثة ومساحات خضراء ومرافق مشتركة."
+   },
+   "location": {
+    "en": "Ataşehir · Asian side",
+    "ar": "أتاشهير · الجانب الآسيوي"
+   },
+   "amenities": {
+    "en": [
+     "Landscaped green areas",
+     "Shared residents' amenities",
+     "Retail and cafés at street level"
+    ],
+    "ar": [
+     "مساحات خضراء منسقة",
+     "مرافق مشتركة للسكان",
+     "محلات ومقاهٍ في الطابق الأرضي"
+    ]
+   },
+   "priceRange": {
+    "en": "Ask for the current resale range and available units.",
+    "ar": "اسأل عن نطاق أسعار إعادة البيع الحالي والوحدات المتاحة."
+   },
+   "gallery": [
+    "assets/img/city-modern-atasehir-2.webp"
+   ],
+   "plans": [
+    {
+     "src": "assets/img/city-modern-atasehir-plan-1.webp",
+     "label": {
+      "en": "1+1 · A block · 78.89 m² gross",
+      "ar": "1+1 · بلوك A · 78.89 م² إجمالي"
+     }
+    },
+    {
+     "src": "assets/img/city-modern-atasehir-plan-2.webp",
+     "label": {
+      "en": "2+1 · B block · 120.28 m² gross",
+      "ar": "2+1 · بلوك B · 120.28 م² إجمالي"
+     }
+    },
+    {
+     "src": "assets/img/city-modern-atasehir-plan-3.webp",
+     "label": {
+      "en": "3+1 · B block · 160.71 m² gross",
+      "ar": "3+1 · بلوك B · 160.71 م² إجمالي"
+     }
+    }
+   ],
+   "map": "https://www.google.com/maps/search/?api=1&query=City+Modern+Ataşehir+Istanbul"
+  },
+  {
+   "slug": "kuzey-adalar-kartal",
+   "name": "Kuzey Adalar Kartal",
+   "category": "residential",
+   "district": {
+    "en": "Yunus, Kartal",
+    "ar": "يونس، كارتال"
+   },
+   "side": "asian",
+   "units": {
+    "en": "1+1 to 4+1",
+    "ar": "من 1+1 إلى 4+1"
+   },
+   "sizes": [
+    [
+     "2+1",
+     "net 69.15–72.95 m², gross 107.25–116.51 m²"
+    ]
+   ],
+   "priceFromUsd": 294000,
+   "priceToUsd": 1149000,
+   "priceStatus": "listed",
+   "payment": {
+    "en": "Down payment and schedule shared on request",
+    "ar": "تفاصيل الدفعة الأولى والجدول عند الطلب"
+   },
+   "delivery": null,
+   "deliveryStatus": "on-request",
+   "highlights": {
+    "en": [
+     "Marmaray rail station next to the project"
+    ],
+    "ar": [
+     "محطة مرمراي بجوار المشروع"
+    ]
+   },
+   "source": "https://newprojeist.com/en/kartal-coastal-residences-property/",
+   "verifiedOn": "2026-12-14",
+   "featured": false,
+   "published": true,
+   "image": "assets/img/kuzey-adalar-kartal.webp",
+   "imageSource": "https://satis.emlakkonut.com.tr/storage/project/February2025/pMFsW0m9MrY7B9j0h2xP.jpg",
+   "imageNote": "Emlak Konut sales site, used on live site",
+   "summary": {
+    "en": "A residential development on the Asian side with landscaped green areas and shared amenities.",
+    "ar": "مشروع سكني في الجانب الآسيوي بمساحات خضراء منسقة ومرافق مشتركة."
+   },
+   "location": {
+    "en": "Yunus Mahallesi, Kartal · Asian side",
+    "ar": "حي يونس، كارتال · الجانب الآسيوي"
+   },
+   "nearby": {
+    "en": [
+     "Marmaray station next to the project",
+     "E-5 and metro about 2 minutes",
+     "Pendik Marina and İDO ferry terminal 5 minutes",
+     "Sabiha Gökçen Airport 17 minutes"
+    ],
+    "ar": [
+     "محطة مرمراي بجانب المشروع",
+     "طريق E-5 والمترو نحو دقيقتين",
+     "مارينا بنديك ومحطة عبّارات İDO خمس دقائق",
+     "مطار صبيحة كوكجن 17 دقيقة"
+    ]
+   },
+   "priceRange": {
+    "en": "Published range about USD 294,000–1,149,000, depending on unit.",
+    "ar": "النطاق المنشور نحو 294,000 إلى 1,149,000 دولار حسب الوحدة."
+   },
+   "note": {
+    "en": "Views vary by floor. Handover date is set in each unit's contract.",
+    "ar": "الإطلالة تختلف حسب الطابق. موعد التسليم يُحدد في عقد كل وحدة."
+   },
+   "gallery": [],
+   "plans": [
+    {
+     "src": "assets/img/kuzey-adalar-kartal-plan-1.webp",
+     "label": {
+      "en": "1+1 · A block · about 69 m² gross",
+      "ar": "1+1 · بلوك A · نحو 69 م² إجمالي"
+     }
+    },
+    {
+     "src": "assets/img/kuzey-adalar-kartal-plan-2.webp",
+     "label": {
+      "en": "2+1 · A block · about 104 m² gross",
+      "ar": "2+1 · بلوك A · نحو 104 م² إجمالي"
+     }
+    }
+   ],
+   "map": "https://www.google.com/maps/search/?api=1&query=Kuzey+Adalar+Kartal+Istanbul"
+  },
+  {
+   "slug": "bizim-evler-12",
+   "name": "Bizim Evler 12",
+   "category": "residential",
+   "district": {
+    "en": "Ispartakule, Avcılar",
+    "ar": "إسبارطة كوله، أفجلار"
+   },
+   "side": "european",
+   "units": {
+    "en": "2+1, 3+1 and 4+1",
+    "ar": "2+1 و3+1 و4+1"
+   },
+   "sizes": [
+    [
+     "2+1",
+     "about 126 m² gross"
+    ],
+    [
+     "3+1",
+     "about 165–168 m² gross"
+    ],
+    [
+     "4+1",
+     "about 216 m² gross"
+    ]
+   ],
+   "priceFromUsd": null,
+   "priceStatus": "conflict",
+   "conflictNote": "Two live pages disagree on prices (from USD 343,794 vs USD 315,000–542,000) and 3+1 sizes.",
+   "payment": {
+    "en": "Down payment and schedule shared on request",
+    "ar": "تفاصيل الدفعة الأولى والجدول عند الطلب"
+   },
+   "delivery": {
+    "en": "Target December 2028",
+    "ar": "المستهدف ديسمبر 2028"
+   },
+   "deliveryStatus": "under-construction",
+   "source": "https://newprojeist.com/en/family-apartments-in-ispartakule-near-bahcesehir/",
+   "verifiedOn": "2026-12-14",
+   "featured": false,
+   "published": true,
+   "image": "assets/img/bizim-evler-12.webp",
+   "imageSource": "https://turesta.com/storage/bizimevler12/bizimevler-12-0007.jpg",
+   "imageNote": "third-party site, used on live site",
+   "summary": {
+    "en": "A residential development in Ispartakule, close to Bahçeşehir, with 2+1 to 4+1 family homes.",
+    "ar": "مشروع سكني في إسبارطة كولي قرب بهتشه شهير بشقق عائلية من 2+1 إلى 4+1."
+   },
+   "location": {
+    "en": "Ispartakule, Avcılar · near Bahçeşehir",
+    "ar": "إسبارطة كولي، أفجلار · قرب بهتشه شهير"
+   },
+   "nearby": {
+    "en": [
+     "TEM Ispartakule tolls about 3 minutes",
+     "Direct road links to Istanbul Airport and the Yavuz Sultan Selim Bridge"
+    ],
+    "ar": [
+     "بوابات طريق TEM في إسبارطة كولي نحو 3 دقائق",
+     "طرق مباشرة إلى مطار إسطنبول وجسر ياووز سلطان سليم"
+    ]
+   },
+   "gallery": [],
+   "plans": [
+    {
+     "src": "assets/img/bizim-evler-12-plan-1.webp",
+     "label": {
+      "en": "2+1 · type A · 126 m² gross",
+      "ar": "2+1 · نموذج A · 126 م² إجمالي"
+     }
+    },
+    {
+     "src": "assets/img/bizim-evler-12-plan-2.webp",
+     "label": {
+      "en": "3+1 · type A-B · 166–168 m² gross",
+      "ar": "3+1 · نموذج A-B · 166–168 م² إجمالي"
+     }
+    }
+   ],
+   "map": "https://www.google.com/maps/search/?api=1&query=Bizim+Evler+12+Ispartakule"
+  },
+  {
+   "slug": "marina-residence-beylikduzu",
+   "name": "Marina Residence Beylikdüzü",
+   "category": "residential",
+   "district": {
+    "en": "Yakuplu, Beylikdüzü",
+    "ar": "ياكوبلو، بيليك دوزو"
+   },
+   "side": "european",
+   "units": {
+    "en": "Large family apartments, about 186–250 m²",
+    "ar": "شقق عائلية واسعة، بمساحات نحو 186–250 م²"
+   },
+   "sizes": [
+    [
+     "2+1",
+     "area varies by phase"
+    ],
+    [
+     "3+1",
+     "area varies by phase"
+    ],
+    [
+     "4+1",
+     "area varies by phase"
+    ],
+    [
+     "5+1",
+     "on-request"
+    ]
+   ],
+   "priceFromUsd": null,
+   "priceStatus": "conflict",
+   "conflictNote": "Live list says price on request; detail page says about USD 376,000+. Unit range also differs (2+1–5+1 vs 2+1–4+1).",
+   "payment": {
+    "en": "Down payment and schedule shared on request",
+    "ar": "تفاصيل الدفعة الأولى والجدول عند الطلب"
+   },
+   "delivery": {
+    "en": "Ready resale units; title deed checked per unit",
+    "ar": "وحدات جاهزة لإعادة البيع، ويُتحقق من سند الملكية لكل وحدة"
+   },
+   "deliveryStatus": "completed",
+   "source": "https://newprojeist.com/en/residences-near-marina-property/",
+   "verifiedOn": "2026-12-14",
+   "featured": false,
+   "published": true,
+   "image": "assets/img/marina-residence-beylikduzu.webp",
+   "imageSource": "https://static.wixstatic.com/media/9c6a82_efbfdddd0f974e59abc5902d1188c61d~mv2.jpg",
+   "imageNote": "wix-hosted site, used on live site",
+   "summary": {
+    "en": "Large family apartments near the West Istanbul Marina and the waterfront in Beylikdüzü.",
+    "ar": "شقق عائلية واسعة قرب مارينا غرب إسطنبول والواجهة البحرية في بيليك دوزو."
+   },
+   "location": {
+    "en": "Yakuplu, Beylikdüzü · near West Istanbul Marina",
+    "ar": "ياكوبلو، بيليك دوزو · قرب مارينا غرب إسطنبول"
+   },
+   "priceRange": {
+    "en": "Typical gross areas about 186–250 m². Current resale price shared on request.",
+    "ar": "المساحات الإجمالية المعتادة نحو 186–250 م². سعر إعادة البيع الحالي عند الطلب."
+   },
+   "note": {
+    "en": "Ready phase. Check title status and handover for the specific unit.",
+    "ar": "مرحلة جاهزة. يجب التحقق من حالة السند والتسليم للوحدة المحددة."
+   },
+   "gallery": [],
+   "plans": [],
+   "map": "https://www.google.com/maps/search/?api=1&query=West+Istanbul+Marina+Beylikdüzü"
+  },
+  {
+   "slug": "luxera-topkapi",
+   "name": "Luxera Topkapı",
+   "category": "mixed",
+   "district": {
+    "en": "Topkapı, Zeytinburnu",
+    "ar": "طوب قابي، زيتون بورنو"
+   },
+   "side": "european",
+   "units": {
+    "en": "1+1 and 2+1 homes with commercial units",
+    "ar": "شقق 1+1 و2+1 مع وحدات تجارية"
+   },
+   "sizes": [
+    [
+     "1+1",
+     "from 53.50 m² gross"
+    ],
+    [
+     "2+1",
+     "on-request"
+    ]
+   ],
+   "priceFromUsd": null,
+   "priceStatus": "on-request",
+   "payment": {
+    "en": "Down payment and schedule shared on request",
+    "ar": "تفاصيل الدفعة الأولى والجدول عند الطلب"
+   },
+   "delivery": {
+    "en": "Target December 2027",
+    "ar": "المستهدف ديسمبر 2027"
+   },
+   "deliveryStatus": "under-construction",
+   "source": "https://newprojeist.com/en/zeytinburnu-residences-property/",
+   "verifiedOn": "2026-12-14",
+   "featured": false,
+   "published": true,
+   "image": "assets/img/luxera-topkapi.webp",
+   "imageSource": "https://cdn.luxera.com.tr/uploads/projeler/devameden-projeler/luxera-topkapi/render/dis/3.jpg",
+   "imageNote": "developer CDN, used on live site",
+   "summary": {
+    "en": "A mixed-use development in Zeytinburnu combining 1+1 and 2+1 residences with commercial spaces.",
+    "ar": "مشروع متعدد الاستخدامات في زيتين بورنو يجمع شقق 1+1 و2+1 مع مساحات تجارية."
+   },
+   "location": {
+    "en": "Topkapı, Maltepe Mahallesi, Zeytinburnu · European side",
+    "ar": "طوب قابي، حي مالتبه، زيتين بورنو · الجانب الأوروبي"
+   },
+   "nearby": {
+    "en": [
+     "E-5, tram and Metrobus stops about 2 minutes",
+     "Yenikapı ferry terminal 12 minutes",
+     "Eurasia Tunnel 14 minutes"
+    ],
+    "ar": [
+     "طريق E-5 ومحطات الترام والمتروبوس نحو دقيقتين",
+     "محطة عبّارات يني كابي 12 دقيقة",
+     "نفق أوراسيا 14 دقيقة"
+    ]
+   },
+   "gallery": [],
+   "plans": [
+    {
+     "src": "assets/img/luxera-topkapi-plan-1.webp",
+     "label": {
+      "en": "1+1 · type A · 53.50 m² gross",
+      "ar": "1+1 · نموذج A · 53.50 م² إجمالي"
+     }
+    }
+   ],
+   "map": "https://www.google.com/maps/search/?api=1&query=Luxera+Topkapı+Zeytinburnu"
+  },
+  {
+   "slug": "lilium-bahce-kayabasi",
+   "name": "Lilium Bahçe Kayabaşı",
+   "category": "residential",
+   "district": {
+    "en": "Kayabaşı, Başakşehir",
+    "ar": "كاياباشي، باشاك شهير"
+   },
+   "side": "european",
+   "units": {
+    "en": "3+1 and 4+1 apartments, 4+1 villas",
+    "ar": "شقق 3+1 و4+1 وفلل 4+1"
+   },
+   "sizes": [
+    [
+     "3+1",
+     "about 147 m², from USD 365,000"
+    ],
+    [
+     "4+1",
+     "about 225 m², from USD 528,000"
+    ],
+    [
+     "Villa 4+1",
+     "about 527 m², from USD 1,408,000"
+    ]
+   ],
+   "priceFromUsd": 365000,
+   "priceStatus": "listed",
+   "payment": {
+    "en": "Down payment and schedule shared on request",
+    "ar": "تفاصيل الدفعة الأولى والجدول عند الطلب"
+   },
+   "delivery": {
+    "en": "Target December 2027",
+    "ar": "المستهدف ديسمبر 2027"
+   },
+   "deliveryStatus": "under-construction",
+   "source": "https://newprojeist.com/en/family-apartments-and-villas-in-kayabasi-basaksehir/",
+   "verifiedOn": "2026-12-14",
+   "featured": true,
+   "published": true,
+   "image": "assets/img/lilium-bahce-kayabasi.webp",
+   "imageSource": "https://www.liliumbahce.com/img/disrenderlar/1.webp",
+   "imageNote": "developer site, used on live site",
+   "summary": {
+    "en": "Family apartments and villas in Kayabaşı, Başakşehir, set around landscaped communal gardens.",
+    "ar": "شقق عائلية وفلل في كاياباشي، باشاك شهير، حول حدائق مشتركة منسقة."
+   },
+   "location": {
+    "en": "Kayabaşı, Başakşehir · European side",
+    "ar": "كاياباشي، باشاك شهير · الجانب الأوروبي"
+   },
+   "nearby": {
+    "en": [
+     "North Marmara Highway 5 minutes",
+     "Metro 5 minutes",
+     "Şamlar Nature Park 5 minutes",
+     "Çam and Sakura City Hospital 8 minutes",
+     "Mall of Istanbul 10 minutes",
+     "TEM 15 minutes",
+     "Istanbul Airport 20 minutes"
+    ],
+    "ar": [
+     "طريق مرمرة الشمالي 5 دقائق",
+     "المترو 5 دقائق",
+     "محمية شاملار الطبيعية 5 دقائق",
+     "مستشفى تشام وساكورا 8 دقائق",
+     "مول أوف إسطنبول 10 دقائق",
+     "طريق TEM خلال 15 دقيقة",
+     "مطار إسطنبول 20 دقيقة"
+    ]
+   },
+   "amenities": {
+    "en": [
+     "Landscaped communal gardens",
+     "Children's playgrounds",
+     "Gated entrance with security booth",
+     "Pool area"
+    ],
+    "ar": [
+     "حدائق مشتركة منسقة",
+     "ملاعب للأطفال",
+     "مدخل مُحكم مع كشك أمن",
+     "منطقة مسبح"
+    ]
+   },
+   "gallery": [
+    "assets/img/lilium-bahce-kayabasi-2.webp",
+    "assets/img/lilium-bahce-kayabasi-3.webp"
+   ],
+   "plans": [],
+   "map": "https://www.google.com/maps/search/?api=1&query=Lilium+Bahçe+Kayabaşı+Başakşehir"
+  },
+  {
+   "slug": "parkway-beylikduzu",
+   "name": "Parkway Beylikdüzü",
+   "category": "residential",
+   "district": {
+    "en": "Adnan Kahveci, Beylikdüzü",
+    "ar": "عدنان كهوجي، بيليك دوزو"
+   },
+   "side": "european",
+   "units": {
+    "en": "2+1, 3+1, 3+2 duplex and 5+2 duplex",
+    "ar": "2+1 و3+1 ودوبلكس 3+2 ودوبلكس 5+2"
+   },
+   "sizes": [
+    [
+     "2+1",
+     "89 m², USD 155,000–220,000"
+    ],
+    [
+     "3+1",
+     "122 m², USD 260,000–300,000"
+    ],
+    [
+     "3+2 duplex",
+     "171 m², USD 385,000–445,000"
+    ],
+    [
+     "5+2 duplex",
+     "270 m², from USD 470,000"
+    ]
+   ],
+   "priceFromUsd": 155000,
+   "priceStatus": "listed",
+   "payment": {
+    "en": "Down payment and schedule shared on request",
+    "ar": "تفاصيل الدفعة الأولى والجدول عند الطلب"
+   },
+   "delivery": {
+    "en": "February 2027",
+    "ar": "فبراير 2027"
+   },
+   "deliveryStatus": "under-construction",
+   "highlights": {
+    "en": [
+     "Pool",
+     "Fitness",
+     "Security"
+    ],
+    "ar": [
+     "مسبح",
+     "نادٍ رياضي",
+     "أمن وحراسة"
+    ]
+   },
+   "source": "https://newprojeist.com/en/parkway-beylikduzu-apartments-in-adnan-kahveci/",
+   "verifiedOn": "2026-12-14",
+   "featured": true,
+   "published": true,
+   "image": "assets/img/parkway-beylikduzu.webp",
+   "imageSource": "https://emlakplatform.com.tr/proj_imgs/32_21be1e9d6ad98d5273f5b6460481a46a_26.webp",
+   "imageNote": "listing platform, used on live site",
+   "summary": {
+    "en": "Family apartments and duplex homes in Adnan Kahveci, Beylikdüzü, on the European side.",
+    "ar": "شقق عائلية ودوبلكس في حي عدنان كهوجي، بيليك دوزو، على الجانب الأوروبي."
+   },
+   "location": {
+    "en": "Adnan Kahveci, Beylikdüzü · European side",
+    "ar": "عدنان كهوجي، بيليك دوزو · الجانب الأوروبي"
+   },
+   "amenities": {
+    "en": [
+     "Swimming pool",
+     "Fitness centre",
+     "Children's play area",
+     "Landscaped gardens",
+     "Car parking",
+     "24-hour security"
+    ],
+    "ar": [
+     "مسبح",
+     "صالة رياضية",
+     "منطقة ألعاب للأطفال",
+     "حدائق منسقة",
+     "موقف سيارات",
+     "أمن على مدار 24 ساعة"
+    ]
+   },
+   "gallery": [
+    "assets/img/parkway-beylikduzu-2.webp",
+    "assets/img/parkway-beylikduzu-3.webp",
+    "assets/img/parkway-beylikduzu-4.webp"
+   ],
+   "plans": [],
+   "map": "https://www.google.com/maps/search/?api=1&query=Parkway+Beylikdüzü+Adnan+Kahveci"
+  },
+  {
+   "slug": "yeni-levent",
+   "name": "Yeni Levent",
+   "category": "residential",
+   "district": {
+    "en": "Levent–Maslak, Sarıyer",
+    "ar": "ليفنت–مسلك، صاريار"
+   },
+   "side": "european",
+   "units": {
+    "en": "Low-rise homes, types on request",
+    "ar": "مبانٍ منخفضة، والأنواع عند الطلب"
+   },
+   "sizes": [],
+   "priceFromUsd": null,
+   "priceStatus": "on-request",
+   "payment": {
+    "en": "Resale terms vary",
+    "ar": "شروط إعادة البيع تختلف"
+   },
+   "delivery": {
+    "en": "Completed",
+    "ar": "مكتمل"
+   },
+   "deliveryStatus": "completed",
+   "source": "https://newprojeist.com/en/projects-en/",
+   "verifiedOn": "2026-12-14",
+   "featured": false,
+   "published": true,
+   "image": "assets/img/yeni-levent.webp",
+   "imageSource": "https://dapyapi.com.tr/dapyapi/cdn/uploads/000006841_dis21.webp",
+   "imageNote": "developer CDN, used on live site",
+   "summary": {
+    "en": "A completed low-rise residential community between Levent and Maslak, with landscaped courtyards.",
+    "ar": "مجمع سكني مكتمل منخفض الارتفاع بين ليفنت ومسلك، مع ساحات منسقة."
+   },
+   "location": {
+    "en": "Sarıyer, between Levent and Maslak · European side",
+    "ar": "صاري ير، بين ليفنت ومسلك · الجانب الأوروبي"
+   },
+   "nearby": {
+    "en": [
+     "Büyükdere Avenue 1.5 km",
+     "Vadistanbul 2.5 km",
+     "Kanyon 3.5 km",
+     "Fatih Sultan Mehmet Bridge 7 km"
+    ],
+    "ar": [
+     "شارع بويوك دره 1.5 كم",
+     "فاديستانبول 2.5 كم",
+     "كانيون 3.5 كم",
+     "جسر فاتح سلطان محمد 7 كم"
+    ]
+   },
+   "amenities": {
+    "en": [
+     "Green areas and landscaped courtyards",
+     "Balconies and terraces",
+     "Nearby parks and retail"
+    ],
+    "ar": [
+     "مساحات خضراء وساحات منسقة",
+     "شرفات وتراسات",
+     "حدائق ومتاجر قريبة"
+    ]
+   },
+   "gallery": [],
+   "plans": [],
+   "map": "https://www.google.com/maps/search/?api=1&query=Yeni+Levent+Sarıyer+Istanbul"
+  },
+  {
+   "slug": "bahceada",
+   "name": "Bahçeada",
+   "category": "mixed",
+   "district": {
+    "en": "Bahçeşehir, Esenyurt",
+    "ar": "باهتشه شهير، إسنيورت"
+   },
+   "side": "european",
+   "units": {
+    "en": "Studio to 3+1 in 4 phases: 2,457 homes and 15 shops",
+    "ar": "من استوديو إلى 3+1 على 4 مراحل: 2,457 شقة و15 محلاً"
+   },
+   "sizes": [],
+   "priceFromUsd": null,
+   "priceStatus": "on-request",
+   "payment": {
+    "en": "Down payment and schedule shared on request",
+    "ar": "تفاصيل الدفعة الأولى والجدول عند الطلب"
+   },
+   "delivery": null,
+   "deliveryStatus": "on-request",
+   "source": "https://newprojeist.com/en/projects-en/",
+   "verifiedOn": "2026-12-14",
+   "featured": false,
+   "published": true,
+   "image": "assets/img/bahceada.webp",
+   "imageSource": "https://egeyapi.com/uploads/C17_R3_Baski-01.jpg",
+   "imageNote": "developer site, used on live site",
+   "summary": {
+    "en": "A large multi-phase community with homes, shops, landscaped courtyards and family amenities.",
+    "ar": "مجمع كبير متعدد المراحل يضم شققاً ومحلات وساحات منسقة ومرافق عائلية."
+   },
+   "location": {
+    "en": "Bahçeşehir area, Esenyurt · near the TEM highway",
+    "ar": "منطقة بهتشه شهير، أسنيورت · قرب طريق TEM"
+   },
+   "amenities": {
+    "en": [
+     "Swimming pools",
+     "Fitness centre",
+     "Social facilities",
+     "Playgrounds and sports courts",
+     "On-site shops",
+     "Kindergarten"
+    ],
+    "ar": [
+     "مسابح",
+     "صالة رياضية",
+     "مرافق اجتماعية",
+     "ملاعب أطفال وملاعب رياضية",
+     "محلات داخل المشروع",
+     "روضة أطفال"
+    ]
+   },
+   "gallery": [],
+   "plans": [],
+   "map": "https://www.google.com/maps/search/?api=1&query=Bahçeada+Esenyurt+Istanbul"
+  },
+  {
+   "slug": "sancak-flora",
+   "name": "Sancak Flora",
+   "category": "residential",
+   "district": {
+    "en": "Samandıra, Sancaktepe",
+    "ar": "ساماندرة، سنجق تبه"
+   },
+   "side": "asian",
+   "units": {
+    "en": "1+1, 2+1, 3+1, garden and duplex homes, 59–260 m²",
+    "ar": "1+1 و2+1 و3+1 وشقق بحديقة ودوبلكس، 59–260 م²"
+   },
+   "sizes": [],
+   "priceFromUsd": null,
+   "priceStatus": "on-request",
+   "payment": {
+    "en": "Down payment and schedule shared on request",
+    "ar": "تفاصيل الدفعة الأولى والجدول عند الطلب"
+   },
+   "delivery": null,
+   "deliveryStatus": "on-request",
+   "source": "https://newprojeist.com/en/projects-en/",
+   "verifiedOn": "2026-12-14",
+   "featured": false,
+   "published": true,
+   "image": "assets/img/sancak-flora.webp",
+   "imageSource": "https://fcrgyo.com/images/sancak-flora/554.webp",
+   "imageNote": "developer site, used on live site",
+   "summary": {
+    "en": "A low-rise residential community on the Asian side with landscaped outdoor spaces and family facilities.",
+    "ar": "مجمع سكني منخفض الارتفاع في الجانب الآسيوي بمساحات خارجية منسقة ومرافق عائلية."
+   },
+   "location": {
+    "en": "Samandıra, Sancaktepe · Asian side",
+    "ar": "سامانديرا، سنجق تبه · الجانب الآسيوي"
+   },
+   "nearby": {
+    "en": [
+     "TEM highway about 2 minutes",
+     "Metro about 5 minutes",
+     "Hospitals about 7 minutes"
+    ],
+    "ar": [
+     "طريق TEM نحو دقيقتين",
+     "المترو نحو 5 دقائق",
+     "المستشفيات نحو 7 دقائق"
+    ]
+   },
+   "amenities": {
+    "en": [
+     "Landscaped areas and ornamental pools",
+     "Sports centre",
+     "Basketball court",
+     "Playground",
+     "Commercial units"
+    ],
+    "ar": [
+     "مساحات منسقة وأحواض مائية",
+     "مركز رياضي",
+     "ملعب كرة سلة",
+     "ملعب أطفال",
+     "وحدات تجارية"
+    ]
+   },
+   "gallery": [],
+   "plans": [],
+   "map": "https://www.google.com/maps/search/?api=1&query=Sancak+Flora+Sancaktepe"
+  },
+  {
+   "slug": "avrupa-residence-sisli-2",
+   "name": "Avrupa Residence Şişli-2",
+   "category": "mixed",
+   "district": {
+    "en": "Mecidiyeköy, Şişli",
+    "ar": "مجيدية كوي، شيشلي"
+   },
+   "side": "european",
+   "units": {
+    "en": "321 homes and 18 commercial units on 15,067 m² of land",
+    "ar": "321 شقة و18 وحدة تجارية على أرض مساحتها 15,067 م²"
+   },
+   "sizes": [],
+   "priceFromUsd": null,
+   "priceStatus": "on-request",
+   "payment": {
+    "en": "Down payment and schedule shared on request",
+    "ar": "تفاصيل الدفعة الأولى والجدول عند الطلب"
+   },
+   "delivery": null,
+   "deliveryStatus": "on-request",
+   "source": "https://newprojeist.com/en/projects-en/",
+   "verifiedOn": "2026-12-14",
+   "featured": false,
+   "published": true,
+   "image": "assets/img/avrupa-residence-sisli-2.webp",
+   "imageSource": "https://www.artasholding.com/Images/Photos/7d492731-da02-4134-ab37-2e4ba76215d6.jpg",
+   "imageNote": "developer site, used on live site",
+   "summary": {
+    "en": "A residential and commercial development in Mecidiyeköy, Şişli, with 321 homes and 18 commercial units.",
+    "ar": "مشروع سكني وتجاري في مجيدية كوي، شيشلي، يضم 321 شقة و18 وحدة تجارية."
+   },
+   "location": {
+    "en": "Mecidiyeköy, Şişli · European side",
+    "ar": "مجيدية كوي، شيشلي · الجانب الأوروبي"
+   },
+   "amenities": {
+    "en": [
+     "15,067 m² site",
+     "321 residences",
+     "18 commercial units"
+    ],
+    "ar": [
+     "أرض بمساحة 15,067 م²",
+     "321 شقة",
+     "18 وحدة تجارية"
+    ]
+   },
+   "gallery": [],
+   "plans": [],
+   "map": "https://www.google.com/maps/search/?api=1&query=Avrupa+Residence+Şişli+2+Mecidiyeköy"
+  },
+  {
+   "slug": "mostar-is-ikitelli",
+   "name": "Mostar İş İkitelli",
+   "category": "commercial",
+   "district": {
+    "en": "İkitelli, Başakşehir",
+    "ar": "إيكيتلي، باشاك شهير"
+   },
+   "side": "european",
+   "units": {
+    "en": "84 industrial and commercial units, 160–2,000 m²",
+    "ar": "84 وحدة صناعية وتجارية، 160–2,000 م²"
+   },
+   "sizes": [
+    [
+     "Land",
+     "9,845 m²"
+    ],
+    [
+     "Built area",
+     "38,540 m²"
+    ]
+   ],
+   "priceFromUsd": null,
+   "pricePerM2FromUsd": 3000,
+   "priceStatus": "listed",
+   "payment": {
+    "en": "Down payment and schedule shared on request",
+    "ar": "تفاصيل الدفعة الأولى والجدول عند الطلب"
+   },
+   "delivery": null,
+   "deliveryStatus": "conflict",
+   "conflictNote": "Live page says both 'ready to use' and 'planned'.",
+   "highlights": {
+    "en": [
+     "7 m ceilings",
+     "Truck ramps",
+     "1.5 t/m² floor load"
+    ],
+    "ar": [
+     "ارتفاع سقف 7 م",
+     "منحدرات للشاحنات",
+     "تحمّل أرضية 1.5 طن/م²"
+    ]
+   },
+   "source": "https://newprojeist.com/en/mostar-is-ikitelli-commercial/",
+   "verifiedOn": "2026-12-14",
+   "featured": false,
+   "published": true,
+   "image": "assets/img/mostar-is-ikitelli.webp",
+   "imageSource": "https://mostarprojeleri.com/wp-content/uploads/2025/02/render-banner-1.webp",
+   "imageNote": "developer site, used on live projects page",
+   "summary": {
+    "en": "Commercial and industrial workspaces in İkitelli, Başakşehir, built for operations, storage and trade.",
+    "ar": "مساحات عمل تجارية وصناعية في إكيتلي، باشاك شهير، مصممة للتشغيل والتخزين والتجارة."
+   },
+   "location": {
+    "en": "İkitelli, Başakşehir · European side",
+    "ar": "إكيتلي، باشاك شهير · الجانب الأوروبي"
+   },
+   "amenities": {
+    "en": [
+     "7 m floor height",
+     "Truck ramps to every floor",
+     "1.5 t/m² floor load",
+     "12 m circulation for two trucks",
+     "Natural light and ventilation"
+    ],
+    "ar": [
+     "ارتفاع طابق 7 م",
+     "منحدرات للشاحنات إلى كل طابق",
+     "تحمّل 1.5 طن/م²",
+     "ممرات 12 م تتسع لشاحنتين",
+     "إضاءة وتهوية طبيعية"
+    ]
+   },
+   "priceRange": {
+    "en": "From USD 3,000 per m². 84 units of 160–2,000 m².",
+    "ar": "من 3,000 دولار للمتر المربع. 84 وحدة بين 160 و2,000 م²."
+   },
+   "gallery": [],
+   "plans": [],
+   "map": "https://www.google.com/maps/search/?api=1&query=Mostar+İş+İkitelli"
+  },
+  {
+   "slug": "bahcekent-tim",
+   "name": "Bahçekent TİM",
+   "category": "commercial",
+   "district": {
+    "en": "Hoşdere, Esenyurt",
+    "ar": "هوشدره، إسنيورت"
+   },
+   "side": "european",
+   "units": {
+    "en": "187 commercial and logistics units in 4 buildings, 119–1,274 m²",
+    "ar": "187 وحدة تجارية ولوجستية في 4 مبانٍ، 119–1,274 م²"
+   },
+   "sizes": [
+    [
+     "Saleable area",
+     "about 57,000 m²"
+    ]
+   ],
+   "priceFromUsd": null,
+   "pricePerM2FromUsd": 1850,
+   "priceStatus": "listed",
+   "payment": {
+    "en": "Down payment and schedule shared on request",
+    "ar": "تفاصيل الدفعة الأولى والجدول عند الطلب"
+   },
+   "delivery": null,
+   "deliveryStatus": "on-request",
+   "highlights": {
+    "en": [
+     "English and Arabic catalogues available on request"
+    ],
+    "ar": [
+     "كتالوج بالعربية والإنجليزية متوفر عند الطلب"
+    ]
+   },
+   "source": "https://newprojeist.com/en/bahcekent-tim-commercial-project-esenyurt-catalog/",
+   "verifiedOn": "2026-12-14",
+   "featured": true,
+   "published": true,
+   "image": "assets/img/bahcekent-tim.webp",
+   "imageSource": "https://newprojeist.com/wp-content/uploads/2026/12/Bahcekent-TIM-Projesi-3-scaled.jpg",
+   "imageNote": "live site media library",
+   "gallery": [
+    "assets/img/bahcekent-tim-2.webp"
+   ],
+   "summary": {
+    "en": "Commercial and logistics units in Hoşdere, Esenyurt: four buildings with 187 independent units.",
+    "ar": "وحدات تجارية ولوجستية في هوشدره، أسنيورت: أربعة مبانٍ تضم 187 وحدة مستقلة."
+   },
+   "location": {
+    "en": "Hoşdere, Esenyurt · European side",
+    "ar": "هوشدره، أسنيورت · الجانب الأوروبي"
+   },
+   "priceRange": {
+    "en": "From USD 1,850 per m². Final price depends on unit and availability.",
+    "ar": "من 1,850 دولار للمتر المربع. السعر النهائي حسب الوحدة والتوفر."
+   },
+   "plans": [],
+   "map": "https://www.google.com/maps/search/?api=1&query=Bahçekent+TİM+Hoşdere+Esenyurt",
+   "catalog": [
+    {
+     "label": {
+      "en": "English catalogue (PDF)",
+      "ar": "الكتالوج بالإنجليزية (PDF)"
+     },
+     "url": "https://newprojeist.com/wp-content/uploads/2026/12/Bahcekent-TIM-English-Catalog-EN.pdf"
+    },
+    {
+     "label": {
+      "en": "Arabic catalogue (PDF)",
+      "ar": "الكتالوج بالعربية (PDF)"
+     },
+     "url": "https://newprojeist.com/wp-content/uploads/2026/12/Bahcekent-TIM-Arapca-Katalog.pdf.pdf"
+    }
+   ]
+  }
+ ]
+}
