@@ -353,7 +353,10 @@
    "priceFromUsd": null,
    "pricePerM2FromUsd": 2000,
    "priceStatus": "listed",
-   "payment": null,
+   "payment": {
+    "en": "50% down payment, then instalments over 12 months",
+    "ar": "دفعة أولى 50% ثم أقساط على 12 شهراً"
+   },
    "priceRange": {
     "en": "Prices start from USD 2,000 per m². Title deed fee: 4%. Contact us for the price of each unit and what is available.",
     "ar": "يبدأ سعر المتر المربع من 2,000 دولار. مصاريف الطابو: 4%. تواصل معنا لمعرفة سعر كل وحدة والوحدات المتاحة."
