@@ -39,12 +39,93 @@
     "ar": "قائمة المطوّر بتاريخ 15 ديسمبر 2026 للوحدات المتاحة: 2+1 من 277,475 إلى 442,000 دولار. 3+1 من 473,685 إلى 579,100 دولار. 4+1 من 577,270 إلى 1,007,000 دولار."
    },
    "payment": {
-    "en": "30% down + 18 months, or 50% down + 24 months",
-    "ar": "دفعة أولى 30% والباقي على 18 شهراً، أو 50% والباقي على 24 شهراً"
+    "en": "In US dollars: 25% down, then up to 60 months. 15% off for cash.",
+    "ar": "بالدولار: دفعة أولى 25% ثم أقساط حتى 60 شهراً. خصم 15% على الكاش."
    },
-   "delivery": null,
-   "deliveryStatus": "on-request",
-   "source": "developer files supplied by the owner (price list 2026-12-15)",
+   "paymentPlans": [
+    {
+     "currency": {
+      "en": "Paying in US dollars",
+      "ar": "الدفع بالدولار"
+     },
+     "rows": [
+      {
+       "term": {
+        "en": "Cash",
+        "ar": "كاش"
+       },
+       "detail": {
+        "en": "15% discount",
+        "ar": "خصم 15%"
+       }
+      },
+      {
+       "term": {
+        "en": "25% down payment",
+        "ar": "دفعة أولى 25%"
+       },
+       "detail": {
+        "en": "Instalments up to 60 months",
+        "ar": "أقساط حتى 60 شهراً"
+       }
+      },
+      {
+       "term": {
+        "en": "50% down payment",
+        "ar": "دفعة أولى 50%"
+       },
+       "detail": {
+        "en": "Instalments up to 36 months",
+        "ar": "أقساط حتى 36 شهراً"
+       }
+      }
+     ]
+    },
+    {
+     "currency": {
+      "en": "Paying in Turkish lira",
+      "ar": "الدفع بالليرة التركية"
+     },
+     "rows": [
+      {
+       "term": {
+        "en": "Cash",
+        "ar": "كاش"
+       },
+       "detail": {
+        "en": "15% discount",
+        "ar": "خصم 15%"
+       }
+      },
+      {
+       "term": {
+        "en": "30% down payment",
+        "ar": "دفعة أولى 30%"
+       },
+       "detail": {
+        "en": "Instalments up to 30 months",
+        "ar": "أقساط حتى 30 شهراً"
+       }
+      },
+      {
+       "term": {
+        "en": "35% down payment",
+        "ar": "دفعة أولى 35%"
+       },
+       "detail": {
+        "en": "Instalments up to 24 months",
+        "ar": "أقساط حتى 24 شهراً"
+       }
+      }
+     ]
+    }
+   ],
+   "delivery": {
+    "en": "July 2028",
+    "ar": "يوليو 2028"
+   },
+   "deliveryStatus": "scheduled",
+   "source": "developer files supplied by the owner (price list 2026-12-15); payment plans and delivery from the owner (2026-12-22)",
    "sourceType": "developer",
    "verifiedOn": "2026-12-15",
    "featured": true,
@@ -219,8 +300,8 @@
     }
    ],
    "note": {
-    "en": "Images are the developer's renders. The instalment plans come from the developer's Turkish lira payment offer (October 2026); terms for US dollar payment are confirmed on request.",
-    "ar": "الصور تصاميم ثلاثية الأبعاد من المطوّر. خطط التقسيط من عرض المطوّر للدفع بالليرة التركية (أكتوبر 2026)، ونؤكد شروط الدفع بالدولار عند الطلب."
+    "en": "Images are the developer's renders. Payment plans and the delivery date were updated on 22 December 2026.",
+    "ar": "الصور تصاميم ثلاثية الأبعاد من المطوّر. خطط الدفع وموعد التسليم محدّثة في 22 ديسمبر 2026."
    }
   },
   {

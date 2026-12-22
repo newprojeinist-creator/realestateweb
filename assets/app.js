@@ -240,6 +240,7 @@ function renderProject(p) {
     ${p.developer ? `<div class="p-sec"><h2>${esc(t('developer'))}</h2><p>${esc(p.developer.value)}</p></div>` : ''}
     ${p.sizes.length ? `<div class="p-sec"><h2>${esc(t('sizes'))}</h2><table class="sizes"><thead><tr><th>${esc(t('type'))}</th><th>${esc(t('size'))}</th></tr></thead><tbody>${p.sizes.map(([a, b]) => `<tr><td>${esc(sizeLabel(a))}</td><td><bdi>${esc(sizeVal(b))}</bdi></td></tr>`).join('')}</tbody></table></div>` : ''}
     ${p.priceRange ? `<div class="p-sec"><h2>${esc(t('priceInfo'))}</h2><p>${esc(L(p.priceRange))}</p></div>` : ''}
+    ${p.paymentPlans ? `<div class="p-sec"><h2>${esc(t('payment'))}</h2>${p.paymentPlans.map(g => `<h3>${esc(L(g.currency))}</h3><table class="sizes"><tbody>${g.rows.map(r => `<tr><td>${esc(L(r.term))}</td><td>${esc(L(r.detail))}</td></tr>`).join('')}</tbody></table>`).join('')}</div>` : ''}
     ${p.amenities ? `<div class="p-sec"><h2>${esc(t('amen'))}</h2><ul class="tick">${L(p.amenities).map(h => `<li>${esc(h)}</li>`).join('')}</ul></div>` : ''}
     ${p.highlights ? `<div class="p-sec"><h2>${esc(t('hl'))}</h2><ul class="hl">${L(p.highlights).map(h => `<li>${esc(h)}</li>`).join('')}</ul></div>` : ''}
     <div class="p-sec"><h2>${esc(t('gallery'))}</h2><div class="gal">${[p.image, ...(p.gallery || [])].map(s => `<button class="zoom" data-zoom="${esc(s)}" aria-label="${esc(t('zoom'))}">${img(s, nm(p), '', true, SIZES.gal)}</button>`).join('')}</div></div>
