@@ -265,7 +265,7 @@ function route() {
   const wasProject = !!current;
   current = p;
   $('[data-view=home]').hidden = !!p; $('[data-view=project]').hidden = !p;
-  if (p) { Q.project = p.slug; renderProject(p); toTop(); document.title = `${nm(p)} · NEWPROJEINIST`; }
+  if (p) { Q.project = p.slug; renderProject(p); toTop(); document.title = `${nm(p).replace(/^\w/, c => c.toUpperCase())} · NEWPROJEINIST`; }
   else {
     document.title = 'NEWPROJEINIST · ' + (lang === 'ar' ? 'عقارات إسطنبول' : 'Istanbul property');
     if (wasProject) { Q.project = ''; requestAnimationFrame(() => { const el = h && h !== 'home' && document.getElementById(h); el ? (window.__lenis ? window.__lenis.scrollTo(el, { offset: -70, immediate: true }) : el.scrollIntoView()) : toTop(); }); }
