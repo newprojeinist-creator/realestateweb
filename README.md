@@ -20,3 +20,7 @@ To get lead emails, set these environment variables in Netlify: `RESEND_API_KEY`
 
 ## Still to confirm with the owner
 Brand spelling, email address, the claims (11 years, 150+ clients, 23 projects), conflicting data for Bizim Evler 12, Marina Residence and Mostar İş, and the licence for the Istanbul stock photos.
+
+## Privacy policy
+
+The Arabic and English policy is the `#privacy` view in `index.html`; the footer and the form consent text link to it. It describes what the site does today, so update both languages and the "last updated" date whenever you change the form fields, browser storage, email service, fonts or hosting, or add analytics or ad pixels.
