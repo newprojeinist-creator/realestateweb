@@ -204,7 +204,7 @@
     <p><span class="ar">نتواصل معك بناءً على موافقتك في النموذج، أو لأنك راسلتنا بنفسك، وقد نحتفظ ببعض البيانات إذا ألزمنا القانون بذلك.</span><span class="en">We contact you because you agreed in the form or because you wrote to us first. We may also keep some data where the law requires it.</span></p>
   </div>
   <div class="p-sec"><h2><span class="ar">من يطّلع عليها</span><span class="en">Who can see it</span></h2>
-    <ul><li><span class="ar">فريقنا الذي يتابع طلبك.</span><span class="en">The members of our team who handle your request.</span></li><li><span class="ar">مزودو الخدمات التقنية: Netlify لاستضافة الموقع، وResend لتوصيل رسائل النموذج إلى بريدنا، وواتساب إذا اخترت مراسلتنا عليه.</span><span class="en">Our technical providers: Netlify, which hosts the site; Resend, which delivers form messages to our inbox; and WhatsApp, if you choose to message us there.</span></li><li><span class="ar">جهات تحتاجها لخدمة طلبتها، مثل المطوّر أو المستشار القانوني أو المترجم، وبالقدر اللازم فقط.</span><span class="en">Others needed for a service you asked for, such as the developer, legal adviser or translator, and only what they need.</span></li><li><span class="ar">الجهات الرسمية إذا ألزمنا القانون.</span><span class="en">Public authorities, if the law requires it.</span></li></ul>
+    <ul><li><span class="ar">فريقنا الذي يتابع طلبك.</span><span class="en">The members of our team who handle your request.</span></li><li><span class="ar">مزودو الخدمات التقنية: Netlify التي تستضيف الموقع وتحفظ طلبات النموذج وترسلها إلى بريدنا، ومزود بريدنا الإلكتروني، وواتساب إذا اخترت مراسلتنا عليه.</span><span class="en">Our technical providers: Netlify, which hosts the site, stores form requests and sends them to our inbox; our email provider; and WhatsApp, if you choose to message us there.</span></li><li><span class="ar">جهات تحتاجها لخدمة طلبتها، مثل المطوّر أو المستشار القانوني أو المترجم، وبالقدر اللازم فقط.</span><span class="en">Others needed for a service you asked for, such as the developer, legal adviser or translator, and only what they need.</span></li><li><span class="ar">الجهات الرسمية إذا ألزمنا القانون.</span><span class="en">Public authorities, if the law requires it.</span></li></ul>
     <p><span class="ar">لا نبيع بياناتك. قد يعالج بعض مزودي الخدمات البيانات على خوادم خارج تركيا.</span><span class="en">We do not sell your data. Some of these providers may process data on servers outside Türkiye.</span></p>
   </div>
   <div class="p-sec"><h2><span class="ar">التخزين في متصفحك والملفات الخارجية</span><span class="en">Browser storage and outside services</span></h2>
@@ -225,6 +225,12 @@
   </div>
 </div></section></div>
 </main>
+
+<!-- Netlify Forms reads this hidden form at deploy time; assets/app.js (sendLead) sends the real requests. Keep the field names the same in both. -->
+<form name="inquiry" method="POST" data-netlify="true" netlify-honeypot="company" hidden>
+  <input type="hidden" name="subject" value="New website request">
+  <input name="name"><input name="phone"><input name="project"><input name="goal"><input name="budget"><input name="timing"><input name="language"><input name="page"><input name="campaign"><input name="consent"><input name="company">
+</form>
 
 <footer class="foot">
   <div class="wrap fgrid">
@@ -274,6 +280,6 @@
 <script src="assets/vendor/gsap.min.js" defer></script>
 <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="assets/vendor/lenis.min.js" defer></script>
-<script type="module" src="assets/app.js?v=20261222f"></script>
+<script type="module" src="assets/app.js?v=20261222g"></script>
 </body>
 </html>

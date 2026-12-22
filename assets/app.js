@@ -40,7 +40,7 @@ const T = {
     orCall: 'أو اترك اسمك ورقمك ونتواصل معك', name: 'الاسم', phone: 'رقم واتساب أو الهاتف مع رمز الدولة', policy: 'سياسة الخصوصية', consent: 'أوافق على أن تتواصل معي نيو بروجه إن إست بخصوص طلبي وفق سياسة الخصوصية.',
     send: 'أرسلوا لي القائمة', back: 'رجوع', ctx: p => `بخصوص: ${p}`,
     trust: ['مجاني', 'دون التزام', 'رد خلال يوم عمل عادةً'],
-    doneH: 'وصلنا طلبك', doneP: 'في هذه المعاينة لا يُرسل الطلب فعلياً بعد. في الموقع المنشور يصل إلى الفريق مباشرة ويتواصل معك مستشار.', dupH: 'طلبك وصلنا قبل قليل', dupP: 'لا داعي لإرساله مجدداً. يمكنك متابعة المحادثة على واتساب الآن.',
+    doneH: 'وصلنا طلبك', doneP: 'سيتواصل معك أحد مستشارينا. إذا أردت رداً أسرع، تابع على واتساب.', demoH: 'هذه نسخة معاينة', demoP: 'لم يُرسل الطلب. في الموقع المنشور يصل إلى الفريق مباشرة.', sendErr: 'لم نتمكن من إرسال طلبك. حاول مرة أخرى أو راسلنا على واتساب.', dupH: 'طلبك وصلنا قبل قليل', dupP: 'لا داعي لإرساله مجدداً. يمكنك متابعة المحادثة على واتساب الآن.',
     cont: 'تابع على واتساب', again: 'ابدأ من جديد',
     errs: { name: 'اكتب اسمك.', phone: 'اكتب رقماً صحيحاً مع رمز الدولة.', consent: 'نحتاج موافقتك للتواصل معك.' },
     sumG: 'أبحث عن', sumB: 'الميزانية', sumW: 'التوقيت', sumP: 'المشروع',
@@ -73,7 +73,7 @@ const T = {
     orCall: 'Or leave your name and number and we will contact you', name: 'Name', phone: 'WhatsApp or phone number with country code', policy: 'privacy policy', consent: 'I agree that NEWPROJEINIST may contact me about my request, under the privacy policy.',
     send: 'Send me my shortlist', back: 'Back', ctx: p => `About: ${p}`,
     trust: ['Free', 'No obligation', 'Usually a reply within one business day'],
-    doneH: 'We have your request', doneP: 'In this preview the request is not actually sent yet. On the live site it goes straight to the team and a consultant contacts you.', dupH: 'We already have your request', dupP: 'No need to send it again. You can continue on WhatsApp now.',
+    doneH: 'We have your request', doneP: 'One of our consultants will contact you. For a faster reply, continue on WhatsApp.', demoH: 'This is a preview', demoP: 'The request was not sent. On the live site it goes straight to the team.', sendErr: 'We could not send your request. Try again or message us on WhatsApp.', dupH: 'We already have your request', dupP: 'No need to send it again. You can continue on WhatsApp now.',
     cont: 'Continue on WhatsApp', again: 'Start again',
     errs: { name: 'Please enter your name.', phone: 'Please enter a valid number with country code.', consent: 'We need your consent to contact you.' },
     sumG: 'Looking for', sumB: 'Budget', sumW: 'Timing', sumP: 'Project',
@@ -197,7 +197,7 @@ function renderQuiz(slot) {
   if (f) f.addEventListener('submit', e => submitLead(e, f, slot));
 }
 function renderAllQuizzes() { $$('[data-quiz-slot]').forEach(s => { if (!s.querySelector('.done')) renderQuiz(s); }); }
-function submitLead(e, f, slot) {
+async function submitLead(e, f, slot) {
   e.preventDefault();
   const raw = { name: f.elements.name.value, phone: f.elements.phone.value, consent: f.elements.consent.checked, company: f.elements.company.value,
     interest: GOAL_MAP[Q.goal] || 'other', budget: BUD_MAP[Q.budget] || '', project: Q.project, message: `timing: ${Q.when}`, lang, page: location.hash || '#home', utm };
@@ -211,13 +211,28 @@ function submitLead(e, f, slot) {
     return;
   }
   const key = dedupeKey(res.data), now = Date.now(), dup = sent.has(key) && now - sent.get(key) < 600000;
-  if (!dup && !res.spam) { sent.set(key, now); store.set('np-sent', [...sent].slice(-20)); }
-  // Send to the Netlify function when the site runs on Netlify; the preview host has no backend, so failures are ignored.
-  if (!dup && !res.spam && /netlify\.app$|newproje/.test(location.hostname)) fetch('/api/inquiry', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(raw) }).catch(() => {});
-  track(dup ? 'lead_duplicate' : 'lead_submit', { project: Q.project || null, goal: Q.goal, budget: Q.budget });
-  slot.innerHTML = `<div class="quiz"><div class="done" role="status" tabindex="-1"><h3>${esc(t(dup ? 'dupH' : 'doneH'))}</h3><p>${esc(t(dup ? 'dupP' : 'doneP'))}</p>
+  if (dup || res.spam) return showDone(slot, res.data, dup ? 'dup' : 'done');
+  // Only the Netlify site can receive the form; any other host is a preview and says so.
+  if (!/netlify\.app$|newproje/.test(location.hostname)) return showDone(slot, res.data, 'demo');
+  const btn = f.querySelector('[type=submit]'), err = f.querySelector('.err');
+  btn.disabled = true; err.textContent = '';
+  try { await sendLead(res.data); } catch { btn.disabled = false; err.textContent = t('sendErr'); track('lead_error'); return; }
+  sent.set(key, now); store.set('np-sent', [...sent].slice(-20));
+  showDone(slot, res.data, 'done');
+}
+// Netlify Forms stores the request and emails it. The matching hidden form is in index.html.
+async function sendLead(d) {
+  const p = projects.find(x => x.slug === d.project);
+  const body = new URLSearchParams({ 'form-name': 'inquiry', subject: `New website request: ${d.name}`, name: d.name, phone: d.phone, project: p ? p.name : 'Not chosen',
+    goal: Q.goal, budget: Q.budget, timing: Q.when, language: lang, page: d.page, campaign: Object.values(d.utm).join(' / '), consent: 'yes', company: '' });
+  const r = await fetch('/', { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded' }, body });
+  if (!r.ok) throw new Error(r.status);
+}
+function showDone(slot, data, kind) {
+  track({ dup: 'lead_duplicate', done: 'lead_submit', demo: 'lead_preview' }[kind], { project: Q.project || null, goal: Q.goal, budget: Q.budget });
+  slot.innerHTML = `<div class="quiz"><div class="done" role="status" tabindex="-1"><h3>${esc(t(kind + 'H'))}</h3><p>${esc(t(kind + 'P'))}</p>
     <div class="sum">${summary().map(([a, b]) => `${esc(a)}: <b>${esc(b)}</b>`).join(' · ')}</div>
-    <a class="btn wa lg" href="${esc(waLink(waSummary() + '\n' + res.data.name))}"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>${esc(t('cont'))}</a>
+    <a class="btn wa lg" href="${esc(waLink(waSummary() + '\n' + data.name))}"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>${esc(t('cont'))}</a>
     <div class="row"><button type="button" class="back" data-again>${esc(t('again'))}</button></div></div></div>`;
   slot.querySelector('.done').focus();
 }
