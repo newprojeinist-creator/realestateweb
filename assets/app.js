@@ -37,10 +37,10 @@ const T = {
     b: { lt250: 'أقل من 250 ألف دولار', '250-400': '250 – 400 ألف دولار', '400-700': '400 – 700 ألف دولار', gt700: 'أكثر من 700 ألف دولار' },
     w: { now: 'خلال 3 أشهر', soon: 'خلال 3 – 12 شهراً', research: 'أجمع المعلومات الآن' },
     waFirst: 'أرسل إجاباتي على واتساب', waFirstP: 'الأسرع: تفتح محادثة جاهزة مع فريقنا، وتصلك القائمة على نفس المحادثة.',
-    orCall: 'أو اترك اسمك ورقمك ونتواصل معك', name: 'الاسم', phone: 'رقم واتساب أو الهاتف مع رمز الدولة', consent: 'أوافق على أن تتواصل معي نيو بروجه إن إست بخصوص طلبي وفق سياسة الخصوصية.',
+    orCall: 'أو اترك اسمك ورقمك ونتواصل معك', name: 'الاسم', phone: 'رقم واتساب أو الهاتف مع رمز الدولة', policy: 'سياسة الخصوصية', consent: 'أوافق على أن تتواصل معي نيو بروجه إن إست بخصوص طلبي وفق سياسة الخصوصية.',
     send: 'أرسلوا لي القائمة', back: 'رجوع', ctx: p => `بخصوص: ${p}`,
     trust: ['مجاني', 'دون التزام', 'رد خلال يوم عمل عادةً'],
-    doneH: 'وصلنا طلبك', doneP: 'في هذه المعاينة لا يُرسل الطلب فعلياً بعد. في الموقع المنشور يصل إلى الفريق مباشرة ويتواصل معك مستشار.', dupH: 'طلبك وصلنا قبل قليل', dupP: 'لا داعي لإرساله مجدداً. يمكنك متابعة المحادثة على واتساب الآن.',
+    doneH: 'وصلنا طلبك', doneP: 'سيتواصل معك أحد مستشارينا. إذا أردت رداً أسرع، تابع على واتساب.', demoH: 'هذه نسخة معاينة', demoP: 'لم يُرسل الطلب. في الموقع المنشور يصل إلى الفريق مباشرة.', sendErr: 'لم نتمكن من إرسال طلبك. حاول مرة أخرى أو راسلنا على واتساب.', dupH: 'طلبك وصلنا قبل قليل', dupP: 'لا داعي لإرساله مجدداً. يمكنك متابعة المحادثة على واتساب الآن.',
     cont: 'تابع على واتساب', again: 'ابدأ من جديد',
     errs: { name: 'اكتب اسمك.', phone: 'اكتب رقماً صحيحاً مع رمز الدولة.', consent: 'نحتاج موافقتك للتواصل معك.' },
     sumG: 'أبحث عن', sumB: 'الميزانية', sumW: 'التوقيت', sumP: 'المشروع',
@@ -70,10 +70,10 @@ const T = {
     b: { lt250: 'Under USD 250,000', '250-400': 'USD 250,000 – 400,000', '400-700': 'USD 400,000 – 700,000', gt700: 'Over USD 700,000' },
     w: { now: 'Within 3 months', soon: 'In 3 – 12 months', research: "I'm researching for now" },
     waFirst: 'Send my answers on WhatsApp', waFirstP: 'Fastest: it opens a ready chat with our team, and your shortlist arrives in the same chat.',
-    orCall: 'Or leave your name and number and we will contact you', name: 'Name', phone: 'WhatsApp or phone number with country code', consent: 'I agree that NEWPROJEINIST may contact me about my request, under the privacy policy.',
+    orCall: 'Or leave your name and number and we will contact you', name: 'Name', phone: 'WhatsApp or phone number with country code', policy: 'privacy policy', consent: 'I agree that NEWPROJEINIST may contact me about my request, under the privacy policy.',
     send: 'Send me my shortlist', back: 'Back', ctx: p => `About: ${p}`,
     trust: ['Free', 'No obligation', 'Usually a reply within one business day'],
-    doneH: 'We have your request', doneP: 'In this preview the request is not actually sent yet. On the live site it goes straight to the team and a consultant contacts you.', dupH: 'We already have your request', dupP: 'No need to send it again. You can continue on WhatsApp now.',
+    doneH: 'We have your request', doneP: 'One of our consultants will contact you. For a faster reply, continue on WhatsApp.', demoH: 'This is a preview', demoP: 'The request was not sent. On the live site it goes straight to the team.', sendErr: 'We could not send your request. Try again or message us on WhatsApp.', dupH: 'We already have your request', dupP: 'No need to send it again. You can continue on WhatsApp now.',
     cont: 'Continue on WhatsApp', again: 'Start again',
     errs: { name: 'Please enter your name.', phone: 'Please enter a valid number with country code.', consent: 'We need your consent to contact you.' },
     sumG: 'Looking for', sumB: 'Budget', sumW: 'Timing', sumP: 'Project',
@@ -184,7 +184,7 @@ function renderQuiz(slot) {
       <form novalidate>
         <label class="f">${esc(t('name'))}<input type="text" name="name" autocomplete="name" maxlength="80"></label>
         <label class="f">${esc(t('phone'))}<input type="tel" name="phone" autocomplete="tel" inputmode="tel" dir="ltr" maxlength="30" placeholder="+971 50 123 4567"></label>
-        <label class="consent"><input type="checkbox" name="consent"> <span>${esc(t('consent'))}</span></label>
+        <label class="consent"><input type="checkbox" name="consent"> <span>${esc(t('consent')).replace(t('policy'), `<a href="?lang=${lang}#privacy" target="_blank" rel="noopener">$&</a>`)}</span></label>
         <input type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
         <p class="err" role="alert"></p>
         <button class="btn black" type="submit">${esc(t('send'))}</button>
@@ -197,7 +197,7 @@ function renderQuiz(slot) {
   if (f) f.addEventListener('submit', e => submitLead(e, f, slot));
 }
 function renderAllQuizzes() { $$('[data-quiz-slot]').forEach(s => { if (!s.querySelector('.done')) renderQuiz(s); }); }
-function submitLead(e, f, slot) {
+async function submitLead(e, f, slot) {
   e.preventDefault();
   const raw = { name: f.elements.name.value, phone: f.elements.phone.value, consent: f.elements.consent.checked, company: f.elements.company.value,
     interest: GOAL_MAP[Q.goal] || 'other', budget: BUD_MAP[Q.budget] || '', project: Q.project, message: `timing: ${Q.when}`, lang, page: location.hash || '#home', utm };
@@ -211,13 +211,28 @@ function submitLead(e, f, slot) {
     return;
   }
   const key = dedupeKey(res.data), now = Date.now(), dup = sent.has(key) && now - sent.get(key) < 600000;
-  if (!dup && !res.spam) { sent.set(key, now); store.set('np-sent', [...sent].slice(-20)); }
-  // Send to the Netlify function when the site runs on Netlify; the preview host has no backend, so failures are ignored.
-  if (!dup && !res.spam && /netlify\.app$|newproje/.test(location.hostname)) fetch('/api/inquiry', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(raw) }).catch(() => {});
-  track(dup ? 'lead_duplicate' : 'lead_submit', { project: Q.project || null, goal: Q.goal, budget: Q.budget });
-  slot.innerHTML = `<div class="quiz"><div class="done" role="status" tabindex="-1"><h3>${esc(t(dup ? 'dupH' : 'doneH'))}</h3><p>${esc(t(dup ? 'dupP' : 'doneP'))}</p>
+  if (dup || res.spam) return showDone(slot, res.data, dup ? 'dup' : 'done');
+  // Only the Netlify site can receive the form; any other host is a preview and says so.
+  if (!/netlify\.app$|newproje/.test(location.hostname)) return showDone(slot, res.data, 'demo');
+  const btn = f.querySelector('[type=submit]'), err = f.querySelector('.err');
+  btn.disabled = true; err.textContent = '';
+  try { await sendLead(res.data); } catch { btn.disabled = false; err.textContent = t('sendErr'); track('lead_error'); return; }
+  sent.set(key, now); store.set('np-sent', [...sent].slice(-20));
+  showDone(slot, res.data, 'done');
+}
+// Netlify Forms stores the request and emails it. The matching hidden form is in index.html.
+async function sendLead(d) {
+  const p = projects.find(x => x.slug === d.project);
+  const body = new URLSearchParams({ 'form-name': 'inquiry', subject: `New website request: ${d.name}`, name: d.name, phone: d.phone, project: p ? p.name : 'Not chosen',
+    goal: Q.goal, budget: Q.budget, timing: Q.when, language: lang, page: d.page, campaign: Object.values(d.utm).join(' / '), consent: 'yes', company: '' });
+  const r = await fetch('/', { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded' }, body });
+  if (!r.ok) throw new Error(r.status);
+}
+function showDone(slot, data, kind) {
+  track({ dup: 'lead_duplicate', done: 'lead_submit', demo: 'lead_preview' }[kind], { project: Q.project || null, goal: Q.goal, budget: Q.budget });
+  slot.innerHTML = `<div class="quiz"><div class="done" role="status" tabindex="-1"><h3>${esc(t(kind + 'H'))}</h3><p>${esc(t(kind + 'P'))}</p>
     <div class="sum">${summary().map(([a, b]) => `${esc(a)}: <b>${esc(b)}</b>`).join(' · ')}</div>
-    <a class="btn wa lg" href="${esc(waLink(waSummary() + '\n' + res.data.name))}"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>${esc(t('cont'))}</a>
+    <a class="btn wa lg" href="${esc(waLink(waSummary() + '\n' + data.name))}"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>${esc(t('cont'))}</a>
     <div class="row"><button type="button" class="back" data-again>${esc(t('again'))}</button></div></div></div>`;
   slot.querySelector('.done').focus();
 }
@@ -271,13 +286,15 @@ function applyLang() {
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
   const p = h.startsWith('p-') ? projects.find(x => x.slug === h.slice(2)) : null;
-  const wasProject = !!current;
+  const privacy = h === 'privacy';
+  const wasAway = !!current || !$('[data-view=privacy]').hidden;
   current = p;
-  $('[data-view=home]').hidden = !!p; $('[data-view=project]').hidden = !p;
+  $('[data-view=home]').hidden = !!p || privacy; $('[data-view=project]').hidden = !p; $('[data-view=privacy]').hidden = !privacy;
   if (p) { Q.project = p.slug; renderProject(p); toTop(); document.title = `${nm(p).replace(/^\w/, c => c.toUpperCase())} · NEWPROJEINIST`; }
+  else if (privacy) { Q.project = ''; toTop(); document.title = (lang === 'ar' ? 'سياسة الخصوصية' : 'Privacy policy') + ' · NEWPROJEINIST'; }
   else {
     document.title = 'NEWPROJEINIST · ' + (lang === 'ar' ? 'عقارات إسطنبول' : 'Istanbul property');
-    if (wasProject) { Q.project = ''; requestAnimationFrame(() => { const el = h && h !== 'home' && document.getElementById(h); el ? (window.__lenis ? window.__lenis.scrollTo(el, { offset: -70, immediate: true }) : el.scrollIntoView()) : toTop(); }); }
+    if (wasAway) { Q.project = ''; requestAnimationFrame(() => { const el = h && h !== 'home' && document.getElementById(h); el ? (window.__lenis ? window.__lenis.scrollTo(el, { offset: -70, immediate: true }) : el.scrollIntoView()) : toTop(); }); }
     if (h === 'home') toTop();
   }
   applyLang(); renderAllQuizzes(); refreshMotion();
@@ -373,7 +390,7 @@ function bind() {
       const y = scrollY, depth = y / Math.max(1, document.body.scrollHeight - innerHeight);
       $('.top').classList.toggle('solid', y > 40);
       $('#bar').classList.toggle('show', y > innerHeight * .6);
-      if (depth > .55 && y > innerHeight * 1.2 && !location.hash.startsWith('#p-') && !store.get('np-nudge', 0) && !current && $('#nudge').hidden && !$('#drawer').open) { $('#nudge').hidden = false; store.set('np-nudge', 1); track('nudge_shown'); }
+      if (depth > .55 && y > innerHeight * 1.2 && !location.hash.startsWith('#p-') && location.hash !== '#privacy' && !store.get('np-nudge', 0) && !current && $('#nudge').hidden && !$('#drawer').open) { $('#nudge').hidden = false; store.set('np-nudge', 1); track('nudge_shown'); }
       ticking = false;
     });
   }, { passive: true });
