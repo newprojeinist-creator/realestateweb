@@ -351,18 +351,19 @@
     ]
    ],
    "priceFromUsd": null,
-   "priceStatus": "on-request",
+   "pricePerM2FromUsd": 2000,
+   "priceStatus": "listed",
    "payment": null,
    "priceRange": {
-    "en": "Contact us for latest prices and availability. Title deed fee: 4%.",
-    "ar": "تواصل معنا لمعرفة أحدث الأسعار والوحدات المتاحة. مصاريف الطابو: 4%."
+    "en": "Prices start from USD 2,000 per m². Title deed fee: 4%. Contact us for the price of each unit and what is available.",
+    "ar": "يبدأ سعر المتر المربع من 2,000 دولار. مصاريف الطابو: 4%. تواصل معنا لمعرفة سعر كل وحدة والوحدات المتاحة."
    },
    "delivery": {
-    "en": "December 2026",
-    "ar": "ديسمبر 2026"
+    "en": "Delivered",
+    "ar": "تم التسليم"
    },
-   "deliveryStatus": "scheduled",
-   "source": "owner's message (2026-12-22); apartment and office sizes from the sales list in the owner's Drive folder (December 2025)",
+   "deliveryStatus": "completed",
+   "source": "owner's messages (2026-12-22), including delivery and the starting price per m²; apartment and office sizes from the sales list in the owner's Drive folder (December 2025)",
    "sourceType": "owner",
    "verifiedOn": "2026-12-22",
    "featured": true,
