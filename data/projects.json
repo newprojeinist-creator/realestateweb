@@ -3,7 +3,7 @@
  "projects": [
   {
    "slug": "kayasehir-basaksehir",
-   "name": "ROYS Başakşehir",
+   "name": "RUYS Başakşehir",
    "label": {
     "en": "the Kayaşehir project",
     "ar": "كاياشهير السكني"
@@ -113,8 +113,8 @@
         "ar": "دفعة أولى 35%"
        },
        "detail": {
-        "en": "Instalments up to 24 months",
-        "ar": "أقساط حتى 24 شهراً"
+        "en": "Instalments up to 36 months",
+        "ar": "أقساط حتى 36 شهراً"
        }
       }
      ]
