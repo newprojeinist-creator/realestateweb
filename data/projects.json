@@ -2,6 +2,309 @@
  "_about": "Project data for the NEWPROJEINIST site. Every fact comes from the live site (newprojeist.com) as read on verifiedOn. priceFromUsd is only set where the live site shows one consistent figure. Use status 'conflict' when sources disagree; the site then shows 'Contact us for latest prices and availability'. Set published to false to hide a project. Updated 2026-12-14 with summaries, transport, amenities, plans, galleries and map links from the live site.",
  "projects": [
   {
+   "slug": "kayasehir-basaksehir",
+   "name": "RUYS Başakşehir",
+   "label": {
+    "en": "the Kayaşehir project",
+    "ar": "كاياشهير السكني"
+   },
+   "category": "residential",
+   "district": {
+    "en": "Kayaşehir, Başakşehir",
+    "ar": "كاياشهير، باشاك شهير"
+   },
+   "side": "european",
+   "units": {
+    "en": "2+1, 3+1 and 4+1 apartments in 4 low-rise blocks",
+    "ar": "شقق 2+1 و3+1 و4+1 في 4 مبانٍ منخفضة الارتفاع"
+   },
+   "sizes": [
+    [
+     "2+1",
+     "100.5–135 m² gross, from USD 277,475"
+    ],
+    [
+     "3+1",
+     "144–176 m² gross, from USD 473,685"
+    ],
+    [
+     "4+1",
+     "183–302 m² gross, from USD 577,270"
+    ]
+   ],
+   "priceFromUsd": 277475,
+   "priceStatus": "listed",
+   "priceRange": {
+    "en": "Developer list, 15 December 2026, available units: 2+1 USD 277,475 – 442,000. 3+1 USD 473,685 – 579,100. 4+1 USD 577,270 – 1,007,000.",
+    "ar": "قائمة المطوّر بتاريخ 15 ديسمبر 2026 للوحدات المتاحة: 2+1 من 277,475 إلى 442,000 دولار. 3+1 من 473,685 إلى 579,100 دولار. 4+1 من 577,270 إلى 1,007,000 دولار."
+   },
+   "payment": {
+    "en": "In US dollars: 25% down, then up to 60 months. 15% off for cash.",
+    "ar": "بالدولار: دفعة أولى 25% ثم أقساط حتى 60 شهراً. خصم 15% على الكاش."
+   },
+   "paymentPlans": [
+    {
+     "currency": {
+      "en": "Paying in US dollars",
+      "ar": "الدفع بالدولار"
+     },
+     "rows": [
+      {
+       "term": {
+        "en": "Cash",
+        "ar": "كاش"
+       },
+       "detail": {
+        "en": "15% discount",
+        "ar": "خصم 15%"
+       }
+      },
+      {
+       "term": {
+        "en": "25% down payment",
+        "ar": "دفعة أولى 25%"
+       },
+       "detail": {
+        "en": "Instalments up to 60 months",
+        "ar": "أقساط حتى 60 شهراً"
+       }
+      },
+      {
+       "term": {
+        "en": "50% down payment",
+        "ar": "دفعة أولى 50%"
+       },
+       "detail": {
+        "en": "Instalments up to 36 months",
+        "ar": "أقساط حتى 36 شهراً"
+       }
+      }
+     ]
+    },
+    {
+     "currency": {
+      "en": "Paying in Turkish lira",
+      "ar": "الدفع بالليرة التركية"
+     },
+     "rows": [
+      {
+       "term": {
+        "en": "Cash",
+        "ar": "كاش"
+       },
+       "detail": {
+        "en": "15% discount",
+        "ar": "خصم 15%"
+       }
+      },
+      {
+       "term": {
+        "en": "30% down payment",
+        "ar": "دفعة أولى 30%"
+       },
+       "detail": {
+        "en": "Instalments up to 30 months",
+        "ar": "أقساط حتى 30 شهراً"
+       }
+      },
+      {
+       "term": {
+        "en": "35% down payment",
+        "ar": "دفعة أولى 35%"
+       },
+       "detail": {
+        "en": "Instalments up to 36 months",
+        "ar": "أقساط حتى 36 شهراً"
+       }
+      }
+     ]
+    }
+   ],
+   "delivery": {
+    "en": "July 2028",
+    "ar": "يوليو 2028"
+   },
+   "deliveryStatus": "scheduled",
+   "source": "developer files supplied by the owner (price list 2026-12-15); payment plans and delivery from the owner (2026-12-22)",
+   "sourceType": "developer",
+   "verifiedOn": "2026-12-15",
+   "featured": true,
+   "published": true,
+   "image": "assets/img/kayasehir-basaksehir.webp",
+   "heroImage": "assets/img/kayasehir-basaksehir-2.webp",
+   "imageSource": "developer files supplied by the owner",
+   "imageNote": "renders without the project name or logo",
+   "summary": {
+    "en": "Low-rise living around a landscaped courtyard, with an indoor pool, separate SPA areas and a smart-home system in every apartment.",
+    "ar": "سكن هادئ منخفض الارتفاع حول ساحة منسقة، مع مسبح داخلي ومناطق سبا منفصلة ونظام منزل ذكي في كل شقة."
+   },
+   "location": {
+    "en": "Kayaşehir, Başakşehir · European side",
+    "ar": "كاياشهير، باشاك شهير · الجانب الأوروبي"
+   },
+   "nearby": {
+    "en": [
+     "Kayaşehir National Garden",
+     "Metro",
+     "Çam and Sakura City Hospital",
+     "Northern Marmara Highway",
+     "Mall of Istanbul 8.2 km",
+     "Forum Istanbul 16 km",
+     "İstinye Park 26.3 km"
+    ],
+    "ar": [
+     "حديقة كاياشهير الوطنية",
+     "المترو",
+     "مستشفى تشام وساكورا",
+     "طريق مرمرة الشمالي السريع",
+     "مول أوف إسطنبول 8.2 كم",
+     "فوروم إسطنبول 16 كم",
+     "إستينيا بارك 26.3 كم"
+    ]
+   },
+   "amenities": {
+    "en": [
+     "Indoor swimming pool",
+     "Separate SPA areas for men and women",
+     "Fitness and Pilates studio",
+     "Cinema room",
+     "PlayStation, billiards and table tennis",
+     "Indoor and outdoor children's play areas",
+     "Padel and multi-purpose sports court",
+     "Mini golf and garden chess",
+     "Barbecue area and fire pit seating",
+     "Business room and workspaces",
+     "Private event space with kitchen",
+     "Separate prayer rooms for men and women",
+     "Private parking space for each unit",
+     "Electric vehicle charging infrastructure",
+     "Site security and lobby areas"
+    ],
+    "ar": [
+     "مسبح داخلي",
+     "مناطق سبا منفصلة للرجال والنساء",
+     "صالة رياضية واستوديو بيلاتس",
+     "قاعة سينما",
+     "بلايستيشن وبلياردو وتنس طاولة",
+     "مناطق لعب للأطفال داخلية وخارجية",
+     "ملعب بادل ورياضات متعددة",
+     "ميني غولف وشطرنج في الحديقة",
+     "منطقة شواء وجلسات حول النار",
+     "غرفة أعمال ومساحات عمل",
+     "قاعة مناسبات خاصة مع مطبخ",
+     "مصليان منفصلان للرجال والنساء",
+     "موقف سيارة خاص لكل وحدة",
+     "بنية تحتية لشحن السيارات الكهربائية",
+     "أمن للمجمع وردهات استقبال"
+    ]
+   },
+   "highlights": {
+    "en": [
+     "Site area 6,755 m², with 2,620 m² of landscaping",
+     "3.30 m gross floor height",
+     "Smart home system",
+     "Underfloor heating and central heating system",
+     "Air conditioning in all rooms",
+     "Built-in kitchen: hob, hood, oven, microwave and dishwasher",
+     "Hansgrohe fittings and Häfele handles",
+     "Electric shutters and heat-insulated glazing",
+     "Double-security steel entrance door"
+    ],
+    "ar": [
+     "مساحة الأرض 6,755 م²، منها 2,620 م² مساحات منسقة",
+     "ارتفاع الطابق 3.30 م إجمالي",
+     "نظام منزل ذكي",
+     "تدفئة أرضية ونظام تدفئة مركزي",
+     "تكييف في جميع الغرف",
+     "مطبخ مجهز: موقد وشفاط وفرن وميكروويف وغسالة صحون",
+     "خلاطات Hansgrohe ومقابض Häfele",
+     "أباجورات كهربائية وزجاج عازل للحرارة",
+     "باب مدخل فولاذي بنظام أمان مزدوج"
+    ]
+   },
+   "gallery": [
+    "assets/img/kayasehir-basaksehir-2.webp",
+    "assets/img/kayasehir-basaksehir-3.webp",
+    "assets/img/kayasehir-basaksehir-4.webp",
+    "assets/img/kayasehir-basaksehir-5.webp",
+    "assets/img/kayasehir-basaksehir-6.webp",
+    "assets/img/kayasehir-basaksehir-7.webp",
+    "assets/img/kayasehir-basaksehir-8.webp",
+    "assets/img/kayasehir-basaksehir-9.webp",
+    "assets/img/kayasehir-basaksehir-10.webp",
+    "assets/img/kayasehir-basaksehir-11.webp",
+    "assets/img/kayasehir-basaksehir-12.webp",
+    "assets/img/kayasehir-basaksehir-13.webp",
+    "assets/img/kayasehir-basaksehir-14.webp",
+    "assets/img/kayasehir-basaksehir-site.webp"
+   ],
+   "plans": [
+    {
+     "src": "assets/img/kayasehir-basaksehir-plan-1.webp",
+     "label": {
+      "en": "2+1 · 67 m² net / 100.5 m² gross",
+      "ar": "2+1 · 67 م² صافي / 100.5 م² إجمالي"
+     }
+    },
+    {
+     "src": "assets/img/kayasehir-basaksehir-plan-2.webp",
+     "label": {
+      "en": "2+1 · 88 m² net / 132 m² gross",
+      "ar": "2+1 · 88 م² صافي / 132 م² إجمالي"
+     }
+    },
+    {
+     "src": "assets/img/kayasehir-basaksehir-plan-3.webp",
+     "label": {
+      "en": "3+1 · 107 m² net / 160.5 m² gross",
+      "ar": "3+1 · 107 م² صافي / 160.5 م² إجمالي"
+     }
+    },
+    {
+     "src": "assets/img/kayasehir-basaksehir-plan-4.webp",
+     "label": {
+      "en": "3+1 · 112 m² net / 168 m² gross",
+      "ar": "3+1 · 112 م² صافي / 168 م² إجمالي"
+     }
+    },
+    {
+     "src": "assets/img/kayasehir-basaksehir-plan-5.webp",
+     "label": {
+      "en": "4+1 · 122.3 m² net / 183.45 m² gross",
+      "ar": "4+1 · 122.3 م² صافي / 183.45 م² إجمالي"
+     }
+    },
+    {
+     "src": "assets/img/kayasehir-basaksehir-plan-6.webp",
+     "label": {
+      "en": "4+1 · 157.8 m² net / 236.7 m² gross",
+      "ar": "4+1 · 157.8 م² صافي / 236.7 م² إجمالي"
+     }
+    }
+   ],
+   "map": "https://www.google.com/maps/search/?api=1&query=Kayaşehir+Başakşehir+Istanbul",
+   "catalog": [
+    {
+     "label": {
+      "en": "Arabic brochure (PDF)",
+      "ar": "البروشور بالعربية (PDF)"
+     },
+     "url": "assets/docs/kayasehir-brochure-ar.pdf"
+    },
+    {
+     "label": {
+      "en": "English brochure (PDF)",
+      "ar": "البروشور بالإنجليزية (PDF)"
+     },
+     "url": "assets/docs/kayasehir-brochure-en.pdf"
+    }
+   ],
+   "note": {
+    "en": "Images are the developer's renders. Payment plans and the delivery date were updated on 22 December 2026.",
+    "ar": "الصور تصاميم ثلاثية الأبعاد من المطوّر. خطط الدفع وموعد التسليم محدّثة في 22 ديسمبر 2026."
+   }
+  },
+  {
    "slug": "ebruli-basaksehir",
    "name": "Ebruli Başakşehir",
    "category": "residential",

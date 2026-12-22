@@ -23,6 +23,7 @@ const T = {
     tileH: 'لا تعرف أي مشروع يناسبك؟', tileP: 'أخبرنا بميزانيتك وهدفك، ونرسل لك أفضل 3 خيارات مع أسعار اليوم، مجاناً.', tileB: 'اختاروا لي',
     units: 'الوحدات', delivery: 'التسليم', payment: 'خطة الدفع', onReq: 'عند الطلب', location: 'الموقع', developer: 'المطوّر', sizes: 'المساحات', type: 'النوع', size: 'المساحة',
     hl: 'أبرز المزايا', nearby: 'القرب من الخدمات والمواصلات', amen: 'المرافق والمزايا', plans: 'مخططات الشقق', openMap: 'افتح الموقع على الخريطة', catalog: 'الكتالوج', about: 'عن المشروع', priceInfo: 'معلومات السعر', zoom: 'اضغط للتكبير', close: 'إغلاق', gallery: 'صور المشروع', related: 'مشاريع قد تعجبك', verified: d => `البيانات من موقعنا الحالي، تم التحقق منها في ${d}. الأسعار والتوفر قد تتغير.`,
+    verifiedDev: d => `البيانات من ملفات المطوّر المحدّثة في ${d}. الأسعار والتوفر قد تتغير.`,
     conflict: 'نؤكد حالياً أحدث سعر وحالة لهذا المشروع مع المطوّر. اطلب السعر وسنرسله لك.',
     statusConfirm: 'الحالة قيد التأكيد', home: 'الرئيسية', projects: 'المشاريع',
     pBoxH: 'احصل على سعر اليوم وخطة الدفع', pBoxP: p => `نرسل لك أحدث سعر ووحدات ${p} المتاحة على واتساب.`,
@@ -55,6 +56,7 @@ const T = {
     tileH: 'Not sure which project fits?', tileP: "Tell us your budget and goal and we send you the best 3 options with today's prices, free.", tileB: 'Pick for me',
     units: 'Units', delivery: 'Delivery', payment: 'Payment plan', onReq: 'On request', location: 'Location', developer: 'Developer', sizes: 'Sizes', type: 'Type', size: 'Size',
     hl: 'Highlights', nearby: 'Nearby and transport', amen: 'Facilities and features', plans: 'Floor plans', openMap: 'Open on Google Maps', catalog: 'Catalogue', about: 'About the project', priceInfo: 'Price details', zoom: 'Tap to enlarge', close: 'Close', gallery: 'Project images', related: 'You may also like', verified: d => `Data from our current site, checked on ${d}. Prices and availability may change.`,
+    verifiedDev: d => `Data from the developer's files, updated on ${d}. Prices and availability may change.`,
     conflict: "We are confirming this project's latest price and status with the developer. Ask for the price and we will send it to you.",
     statusConfirm: 'Status being confirmed', home: 'Home', projects: 'Projects',
     pBoxH: "Get today's price and payment plan", pBoxP: p => `We send you the latest price and available units at ${p} on WhatsApp.`,
@@ -81,6 +83,8 @@ const T = {
 };
 const t = k => T[lang][k];
 const L = o => (o && typeof o === 'object' && !Array.isArray(o) ? (o[lang] ?? o.en) : o);
+// Some projects show their name once only: `label` replaces it everywhere except the card and page headings.
+const nm = p => L(p.label) || p.name;
 const usd = n => 'USD ' + Number(n).toLocaleString('en-US');
 const waLink = text => `https://wa.me/${WA}?text=${encodeURIComponent(text)}`;
 const fmtDate = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString(lang === 'ar' ? 'ar' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' }); };
@@ -103,13 +107,13 @@ function card(p) {
   const pr = price(p);
   const status = ['completed', 'under-construction'].includes(p.deliveryStatus) ? `<span class="tag">${esc(t(p.deliveryStatus))}</span>` : '';
   return `<article class="card rv">
-    <a href="#p-${esc(p.slug)}" class="ph" aria-label="${esc(p.name)}">${img(p.image, p.name)}<div class="tags"><span class="tag g">${esc(t(p.category))}</span>${status}</div>
+    <a href="#p-${esc(p.slug)}" class="ph" aria-label="${esc(nm(p))}">${img(p.image, nm(p))}<div class="tags"><span class="tag g">${esc(t(p.category))}</span>${status}</div>
       <div class="over"><h3>${esc(p.name)}</h3><span class="where">${esc(L(p.district))} · ${esc(t(p.side))}</span></div></a>
     ${p.summary ? `<p class="sum">${esc(L(p.summary))}</p>` : ''}
     <div class="facts">${p.plans && p.plans.length ? `<span>${esc(lang === 'ar' ? p.plans.length + ' مخططات' : p.plans.length + ' floor plans')}</span>` : ''}${(p.gallery || []).length ? `<span>${esc(lang === 'ar' ? (p.gallery.length + 1) + ' صور' : (p.gallery.length + 1) + ' photos')}</span>` : ''}${p.nearby ? `<span>${esc(lang === 'ar' ? 'المواصلات' : 'Transport')}</span>` : ''}${p.amenities ? `<span>${esc(lang === 'ar' ? 'المرافق' : 'Facilities')}</span>` : ''}</div>
     <div class="meta">
       ${pr ? `<span class="price"><small>${esc(pr.sub)}</small>${esc(pr.main)}</span>` : `<span class="price ask"><small>${esc(L(p.units))}</small>${esc(t('ask'))}</span>`}
-      <a class="btn wa go" data-track="wa_card" data-project="${esc(p.slug)}" href="${esc(waLink(t('waAbout')(p.name)))}"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>${esc(t('getPrice'))}</a>
+      <a class="btn wa go" data-track="wa_card" data-project="${esc(p.slug)}" href="${esc(waLink(t('waAbout')(nm(p))))}"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>${esc(t('getPrice'))}</a>
     </div></article>`;
 }
 const tile = () => `<div class="cta-tile rv"><div><h3>${esc(t('tileH'))}</h3><p>${esc(t('tileP'))}</p></div><button class="btn gold" type="button" data-quiz>${esc(t('tileB'))}<i class="arr" aria-hidden="true"></i></button></div>`;
@@ -140,7 +144,7 @@ function renderStatic() {
   $('#contact-lines').innerHTML = `<li>${ic('phone')}<span>${esc(t('phoneL'))}<b dir="ltr"><a href="tel:+905369220402">${PHONE}</a></b></span></li><li>${ic('mail')}<span>${esc(t('emailL'))}<b dir="ltr"><a href="mailto:${EMAIL}">${EMAIL}</a></b></span></li><li>${ic('visit')}<span>${esc(t('office'))}<b><a href="https://www.google.com/maps/search/?api=1&query=Park+Mavera+1+Ba%C5%9Fak%C5%9Fehir+Istanbul" target="_blank" rel="noopener">${esc(t('officeV'))}</a></b></span></li><li>${ic('clock')}<span>${esc(t('reply'))}</span></li>`;
   const ds = [...new Set(projects.map(p => L(p.district).split(/[،,]\s*/).pop()))];
   $('#marquee').innerHTML = [...ds, ...ds].map(d => `<span>${esc(d)}</span>`).join('');
-  $('#spot-track').innerHTML = projects.filter(p => p.featured).map(p => `<a class="spot-card" href="#p-${esc(p.slug)}">${img(p.image, p.name, '', true, SIZES.spot)}<div class="cap"><h3>${esc(p.name)}</h3><span>${esc(L(p.district))}</span></div></a>`).join('');
+  $('#spot-track').innerHTML = projects.filter(p => p.featured).map(p => `<a class="spot-card" href="#p-${esc(p.slug)}">${img(p.image, nm(p), '', true, SIZES.spot)}<div class="cap"><h3>${esc(nm(p))}</h3><span>${esc(L(p.district))}</span></div></a>`).join('');
   $('#n-proj').textContent = $('#n-proj-en').textContent = projects.length;
 }
 
@@ -151,12 +155,12 @@ const GOAL_MAP = { live: 'apartment', invest: 'investment', commercial: 'commerc
 const sent = new Map(store.get('np-sent', []));
 function summary() {
   const p = projects.find(x => x.slug === Q.project);
-  const rows = [[t('sumG'), t('g')[Q.goal]], [t('sumB'), t('b')[Q.budget]], [t('sumW'), t('w')[Q.when]], [t('sumP'), p?.name]].filter(r => r[1]);
+  const rows = [[t('sumG'), t('g')[Q.goal]], [t('sumB'), t('b')[Q.budget]], [t('sumW'), t('w')[Q.when]], [t('sumP'), p && nm(p)]].filter(r => r[1]);
   return rows;
 }
 function waSummary() {
   const p = projects.find(x => x.slug === Q.project);
-  return (p ? t('waAbout')(p.name) : t('waHello')) + '\n' + summary().filter(r => r[0] !== t('sumP')).map(([a, b]) => `${a}: ${b}`).join('\n');
+  return (p ? t('waAbout')(nm(p)) : t('waHello')) + '\n' + summary().filter(r => r[0] !== t('sumP')).map(([a, b]) => `${a}: ${b}`).join('\n');
 }
 function renderQuiz(slot) {
   const n = 4, s = Q.step, p = projects.find(x => x.slug === Q.project);
@@ -177,7 +181,7 @@ function renderQuiz(slot) {
         <p class="err" role="alert"></p>
         <button class="btn black" type="submit">${esc(t('send'))}</button>
       </form></details>`;
-  slot.innerHTML = `<div class="quiz">${p ? `<p class="ctx">${esc(t('ctx')(p.name))}</p>` : ''}<div class="prog"><i style="width:${((s + 1) / n) * 100}%"></i></div>
+  slot.innerHTML = `<div class="quiz">${p ? `<p class="ctx">${esc(t('ctx')(nm(p)))}</p>` : ''}<div class="prog"><i style="width:${((s + 1) / n) * 100}%"></i></div>
     <span class="step-n">${esc(t('qStep')(s + 1, n))}</span>${body}
     <div class="row">${s > 0 ? `<button type="button" class="back" data-back>${esc(t('back'))}</button>` : '<span></span>'}</div>
     <div class="trust">${t('trust').map(x => `<span>${esc(x)}</span>`).join('')}</div></div>`;
@@ -225,27 +229,28 @@ function renderProject(p) {
   const delivery = p.deliveryStatus === 'conflict' ? t('statusConfirm') : (L(p.delivery) || t('onReq'));
   const rel = projects.filter(x => x !== p).map(x => [x, (x.category === p.category) * 2 + (x.side === p.side)]).sort((a, b) => b[1] - a[1]).slice(0, 3).map(x => x[0]);
   $('#project').innerHTML = `
-  <section class="p-hero">${img(p.image, p.name, '', false, SIZES.full)}<div class="wrap">
+  <section class="p-hero">${img(p.heroImage || p.image, nm(p), '', false, SIZES.full)}<div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="#home">${esc(t('home'))}</a><span aria-hidden="true">/</span><a href="#projects">${esc(t('projects'))}</a></nav>
     <h1>${esc(p.name)}</h1><p class="lede">${esc(p.location ? L(p.location) : L(p.district) + ' · ' + t(p.side))} · ${esc(t(p.category))}</p>${p.summary ? `<p class="p-sum">${esc(L(p.summary))}</p>` : ''}
     <dl class="kv">${kv(pr ? pr.sub : t('getPrice'), pr ? pr.main : t('ask'), true)}${kv(t('units'), L(p.units))}${kv(t('delivery'), delivery)}${kv(t('payment'), L(p.payment) || t('onReq'))}</dl>
-    <div class="ctas"><a class="btn wa lg" data-track="wa_project" href="${esc(waLink(t('waAbout')(p.name)))}"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>${esc(t('pBoxH'))}</a></div>
+    <div class="ctas"><a class="btn wa lg" data-track="wa_project" href="${esc(waLink(t('waAbout')(nm(p))))}"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>${esc(t('pBoxH'))}</a></div>
   </div></section>
   <section class="band dark"><div class="wrap p-body"><div>
     ${p.priceStatus === 'conflict' || p.deliveryStatus === 'conflict' ? `<div class="notice">${esc(t('conflict'))}</div>` : ''}
     ${p.developer ? `<div class="p-sec"><h2>${esc(t('developer'))}</h2><p>${esc(p.developer.value)}</p></div>` : ''}
     ${p.sizes.length ? `<div class="p-sec"><h2>${esc(t('sizes'))}</h2><table class="sizes"><thead><tr><th>${esc(t('type'))}</th><th>${esc(t('size'))}</th></tr></thead><tbody>${p.sizes.map(([a, b]) => `<tr><td>${esc(sizeLabel(a))}</td><td><bdi>${esc(sizeVal(b))}</bdi></td></tr>`).join('')}</tbody></table></div>` : ''}
     ${p.priceRange ? `<div class="p-sec"><h2>${esc(t('priceInfo'))}</h2><p>${esc(L(p.priceRange))}</p></div>` : ''}
+    ${p.paymentPlans ? `<div class="p-sec"><h2>${esc(t('payment'))}</h2>${p.paymentPlans.map(g => `<h3>${esc(L(g.currency))}</h3><table class="sizes"><tbody>${g.rows.map(r => `<tr><td>${esc(L(r.term))}</td><td>${esc(L(r.detail))}</td></tr>`).join('')}</tbody></table>`).join('')}</div>` : ''}
     ${p.amenities ? `<div class="p-sec"><h2>${esc(t('amen'))}</h2><ul class="tick">${L(p.amenities).map(h => `<li>${esc(h)}</li>`).join('')}</ul></div>` : ''}
     ${p.highlights ? `<div class="p-sec"><h2>${esc(t('hl'))}</h2><ul class="hl">${L(p.highlights).map(h => `<li>${esc(h)}</li>`).join('')}</ul></div>` : ''}
-    <div class="p-sec"><h2>${esc(t('gallery'))}</h2><div class="gal">${[p.image, ...(p.gallery || [])].map(s => `<button class="zoom" data-zoom="${esc(s)}" aria-label="${esc(t('zoom'))}">${img(s, p.name, '', true, SIZES.gal)}</button>`).join('')}</div></div>
+    <div class="p-sec"><h2>${esc(t('gallery'))}</h2><div class="gal">${[p.image, ...(p.gallery || [])].map(s => `<button class="zoom" data-zoom="${esc(s)}" aria-label="${esc(t('zoom'))}">${img(s, nm(p), '', true, SIZES.gal)}</button>`).join('')}</div></div>
     ${p.plans && p.plans.length ? `<div class="p-sec"><h2>${esc(t('plans'))}</h2><div class="plans">${p.plans.map(pl => `<figure><button class="zoom" data-zoom="${esc(pl.src)}" aria-label="${esc(t('zoom'))}">${img(pl.src, L(pl.label), '', true, SIZES.gal)}</button><figcaption><bdi>${esc(L(pl.label))}</bdi></figcaption></figure>`).join('')}</div><p class="fine">${esc(lang === 'ar' ? 'المخططات توضيحية من المطوّر وقد تختلف حسب الوحدة.' : 'Plans are illustrative, from the developer, and may vary by unit.')}</p></div>` : ''}
     <div class="p-sec"><h2>${esc(t('location'))}</h2><p>${esc(p.location ? L(p.location) : L(p.district) + ' · ' + t(p.side))}, ${lang === 'ar' ? 'إسطنبول' : 'Istanbul'}</p>
       ${p.nearby ? `<h3>${esc(t('nearby'))}</h3><ul class="near">${L(p.nearby).map(h => `<li><bdi>${esc(h)}</bdi></li>`).join('')}</ul>` : ''}
       ${p.map ? `<a class="btn line" href="${esc(p.map)}" target="_blank" rel="noopener" data-track="map">${esc(t('openMap'))}</a>` : ''}</div>
     ${p.catalog ? `<div class="p-sec"><h2>${esc(t('catalog'))}</h2><div class="ctas">${p.catalog.map(c => `<a class="btn line" href="${esc(c.url)}" target="_blank" rel="noopener" data-track="catalog">${esc(L(c.label))}</a>`).join('')}</div></div>` : ''}
     ${p.note ? `<p class="fine">${esc(L(p.note))}</p>` : ''}
-    <p class="fine">${esc(t('verified')(fmtDate(p.verifiedOn)))}</p>
+    <p class="fine">${esc(t(p.sourceType === 'developer' ? 'verifiedDev' : 'verified')(fmtDate(p.verifiedOn)))}</p>
   </div><aside><div data-quiz-slot="project"></div></aside></div></section>
   <section class="band ivory"><div class="wrap"><h2>${esc(t('related'))}</h2><div class="grid">${rel.map(card).join('')}</div></div></section>`;
 }
@@ -253,7 +258,7 @@ function renderProject(p) {
 // ---------- language & routing ----------
 function applyLang() {
   const h = document.documentElement; h.lang = lang; h.dir = lang === 'ar' ? 'rtl' : 'ltr';
-  $$('a[data-wa]').forEach(a => a.href = waLink(current ? t('waAbout')(current.name) : t('waHello')));
+  $$('a[data-wa]').forEach(a => a.href = waLink(current ? t('waAbout')(nm(current)) : t('waHello')));
 }
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
@@ -261,7 +266,7 @@ function route() {
   const wasProject = !!current;
   current = p;
   $('[data-view=home]').hidden = !!p; $('[data-view=project]').hidden = !p;
-  if (p) { Q.project = p.slug; renderProject(p); toTop(); document.title = `${p.name} · NEWPROJEINIST`; }
+  if (p) { Q.project = p.slug; renderProject(p); toTop(); document.title = `${nm(p).replace(/^\w/, c => c.toUpperCase())} · NEWPROJEINIST`; }
   else {
     document.title = 'NEWPROJEINIST · ' + (lang === 'ar' ? 'عقارات إسطنبول' : 'Istanbul property');
     if (wasProject) { Q.project = ''; requestAnimationFrame(() => { const el = h && h !== 'home' && document.getElementById(h); el ? (window.__lenis ? window.__lenis.scrollTo(el, { offset: -70, immediate: true }) : el.scrollIntoView()) : toTop(); }); }
