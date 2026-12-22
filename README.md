@@ -3,7 +3,9 @@
 Bilingual (Arabic default, English) site for an Istanbul property consultancy. Static HTML, CSS and JS with no build step.
 
 - `index.html`, `assets/` (styles, app, WebGL hero `hero3d.js`, GSAP, ScrollTrigger, Lenis in `assets/vendor/`)
-- `data/projects.json`: all 16 projects. Every fact comes from the current site. Edit here to change prices or details.
+- `data/projects.json`: all 17 projects. Facts come from the previous site or, where `sourceType` is `developer`, from developer files. Edit here to change prices or details. An optional `label` replaces the project name everywhere except the card and page headings.
+- `assets/docs/`: brochures that can be downloaded from project pages.
+- Assets are cached for a year, so raise the `?v=` on `app.js` in `index.html` when you change it.
 - `assets/img/`: project images in three sizes (`-480`, `-960`, full). Sources are listed in `IMAGE_SOURCES.tsv`.
 - `netlify/functions/inquiry.mjs`: the lead form endpoint at `/api/inquiry`.
 
