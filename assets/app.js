@@ -22,7 +22,8 @@ const T = {
     getPrice: 'سعر اليوم', details: 'التفاصيل', chipAll: 'كل المشاريع', chipRes: 'سكني', chipCom: 'تجاري ومختلط', chipEu: 'أوروبي', chipAs: 'آسيوي',
     tileH: 'لا تعرف أي مشروع يناسبك؟', tileP: 'أخبرنا بميزانيتك وهدفك، ونرسل لك أفضل 3 خيارات مع أسعار اليوم، مجاناً.', tileB: 'اختاروا لي',
     units: 'الوحدات', delivery: 'التسليم', payment: 'خطة الدفع', onReq: 'عند الطلب', location: 'الموقع', developer: 'المطوّر', sizes: 'المساحات', type: 'النوع', size: 'المساحة',
-    hl: 'أبرز المزايا', nearby: 'القرب من الخدمات والمواصلات', amen: 'المرافق والمزايا', plans: 'مخططات الشقق', openMap: 'افتح الموقع على الخريطة', catalog: 'الكتالوج', about: 'عن المشروع', priceInfo: 'معلومات السعر', zoom: 'اضغط للتكبير', close: 'إغلاق', gallery: 'صور المشروع', related: 'مشاريع قد تعجبك', verified: d => `البيانات من موقعنا الحالي، تم التحقق منها في ${d}. الأسعار والتوفر قد تتغير.`,
+    hl: 'أبرز المزايا', nearby: 'القرب من الخدمات والمواصلات', amen: 'المرافق والمزايا', plans: 'مخططات الوحدات', openMap: 'افتح الموقع على الخريطة', catalog: 'الكتالوج', about: 'عن المشروع', priceInfo: 'معلومات السعر', zoom: 'اضغط للتكبير', close: 'إغلاق', gallery: 'صور المشروع', related: 'مشاريع قد تعجبك', verified: d => `البيانات من موقعنا الحالي، تم التحقق منها في ${d}. الأسعار والتوفر قد تتغير.`,
+    verifiedOwner: d => `البيانات من فريق NEWPROJEINIST بتاريخ ${d}. الأسعار والتوفر قد تتغير.`,
     verifiedDev: d => `البيانات من ملفات المطوّر المحدّثة في ${d}. الأسعار والتوفر قد تتغير.`,
     conflict: 'نؤكد حالياً أحدث سعر وحالة لهذا المشروع مع المطوّر. اطلب السعر وسنرسله لك.',
     statusConfirm: 'الحالة قيد التأكيد', home: 'الرئيسية', projects: 'المشاريع',
@@ -56,6 +57,7 @@ const T = {
     tileH: 'Not sure which project fits?', tileP: "Tell us your budget and goal and we send you the best 3 options with today's prices, free.", tileB: 'Pick for me',
     units: 'Units', delivery: 'Delivery', payment: 'Payment plan', onReq: 'On request', location: 'Location', developer: 'Developer', sizes: 'Sizes', type: 'Type', size: 'Size',
     hl: 'Highlights', nearby: 'Nearby and transport', amen: 'Facilities and features', plans: 'Floor plans', openMap: 'Open on Google Maps', catalog: 'Catalogue', about: 'About the project', priceInfo: 'Price details', zoom: 'Tap to enlarge', close: 'Close', gallery: 'Project images', related: 'You may also like', verified: d => `Data from our current site, checked on ${d}. Prices and availability may change.`,
+    verifiedOwner: d => `Data from the NEWPROJEINIST team, ${d}. Prices and availability may change.`,
     verifiedDev: d => `Data from the developer's files, updated on ${d}. Prices and availability may change.`,
     conflict: "We are confirming this project's latest price and status with the developer. Ask for the price and we will send it to you.",
     statusConfirm: 'Status being confirmed', home: 'Home', projects: 'Projects',
@@ -88,7 +90,7 @@ const nm = p => L(p.label) || p.name;
 const usd = n => 'USD ' + Number(n).toLocaleString('en-US');
 const waLink = text => `https://wa.me/${WA}?text=${encodeURIComponent(text)}`;
 const fmtDate = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString(lang === 'ar' ? 'ar' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' }); };
-const SIZE_AR = { Penthouse: 'بنتهاوس', Land: 'مساحة الأرض', 'Built area': 'مساحة البناء', 'Saleable area': 'المساحة القابلة للبيع', 'Villa 4+1': 'فيلا 4+1', '3+2 duplex': 'دوبلكس 3+2', '5+2 duplex': 'دوبلكس 5+2' };
+const SIZE_AR = { Offices: 'مكاتب', Shops: 'محلات تجارية', Penthouse: 'بنتهاوس', Land: 'مساحة الأرض', 'Built area': 'مساحة البناء', 'Saleable area': 'المساحة القابلة للبيع', 'Villa 4+1': 'فيلا 4+1', '3+2 duplex': 'دوبلكس 3+2', '5+2 duplex': 'دوبلكس 5+2' };
 const sizeLabel = s => (lang === 'ar' && SIZE_AR[s]) || s;
 const sizeVal = s => s === 'on-request' ? t('onReq') : lang === 'ar' ? s.replace(/^about /, 'نحو ').replace(/, about /g, '، نحو ').replace(/from USD/g, 'من USD').replace(/\bnet\b/, 'صافي').replace(/\bgross\b/, 'إجمالي').replace(/m²/g, 'م²') : s;
 
@@ -250,7 +252,7 @@ function renderProject(p) {
       ${p.map ? `<a class="btn line" href="${esc(p.map)}" target="_blank" rel="noopener" data-track="map">${esc(t('openMap'))}</a>` : ''}</div>
     ${p.catalog ? `<div class="p-sec"><h2>${esc(t('catalog'))}</h2><div class="ctas">${p.catalog.map(c => `<a class="btn line" href="${esc(c.url)}" target="_blank" rel="noopener" data-track="catalog">${esc(L(c.label))}</a>`).join('')}</div></div>` : ''}
     ${p.note ? `<p class="fine">${esc(L(p.note))}</p>` : ''}
-    <p class="fine">${esc(t(p.sourceType === 'developer' ? 'verifiedDev' : 'verified')(fmtDate(p.verifiedOn)))}</p>
+    <p class="fine">${esc(t({ developer: 'verifiedDev', owner: 'verifiedOwner' }[p.sourceType] || 'verified')(fmtDate(p.verifiedOn)))}</p>
   </div><aside><div data-quiz-slot="project"></div></aside></div></section>
   <section class="band ivory"><div class="wrap"><h2>${esc(t('related'))}</h2><div class="grid">${rel.map(card).join('')}</div></div></section>`;
 }
