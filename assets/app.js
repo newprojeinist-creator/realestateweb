@@ -37,7 +37,7 @@ const T = {
     b: { lt250: 'أقل من 250 ألف دولار', '250-400': '250 – 400 ألف دولار', '400-700': '400 – 700 ألف دولار', gt700: 'أكثر من 700 ألف دولار' },
     w: { now: 'خلال 3 أشهر', soon: 'خلال 3 – 12 شهراً', research: 'أجمع المعلومات الآن' },
     waFirst: 'أرسل إجاباتي على واتساب', waFirstP: 'الأسرع: تفتح محادثة جاهزة مع فريقنا، وتصلك القائمة على نفس المحادثة.',
-    orCall: 'أو اترك اسمك ورقمك ونتواصل معك', name: 'الاسم', phone: 'رقم واتساب أو الهاتف مع رمز الدولة', consent: 'أوافق على أن تتواصل معي نيو بروجه إن إست بخصوص طلبي وفق سياسة الخصوصية.',
+    orCall: 'أو اترك اسمك ورقمك ونتواصل معك', name: 'الاسم', phone: 'رقم واتساب أو الهاتف مع رمز الدولة', policy: 'سياسة الخصوصية', consent: 'أوافق على أن تتواصل معي نيو بروجه إن إست بخصوص طلبي وفق سياسة الخصوصية.',
     send: 'أرسلوا لي القائمة', back: 'رجوع', ctx: p => `بخصوص: ${p}`,
     trust: ['مجاني', 'دون التزام', 'رد خلال يوم عمل عادةً'],
     doneH: 'وصلنا طلبك', doneP: 'في هذه المعاينة لا يُرسل الطلب فعلياً بعد. في الموقع المنشور يصل إلى الفريق مباشرة ويتواصل معك مستشار.', dupH: 'طلبك وصلنا قبل قليل', dupP: 'لا داعي لإرساله مجدداً. يمكنك متابعة المحادثة على واتساب الآن.',
@@ -70,7 +70,7 @@ const T = {
     b: { lt250: 'Under USD 250,000', '250-400': 'USD 250,000 – 400,000', '400-700': 'USD 400,000 – 700,000', gt700: 'Over USD 700,000' },
     w: { now: 'Within 3 months', soon: 'In 3 – 12 months', research: "I'm researching for now" },
     waFirst: 'Send my answers on WhatsApp', waFirstP: 'Fastest: it opens a ready chat with our team, and your shortlist arrives in the same chat.',
-    orCall: 'Or leave your name and number and we will contact you', name: 'Name', phone: 'WhatsApp or phone number with country code', consent: 'I agree that NEWPROJEINIST may contact me about my request, under the privacy policy.',
+    orCall: 'Or leave your name and number and we will contact you', name: 'Name', phone: 'WhatsApp or phone number with country code', policy: 'privacy policy', consent: 'I agree that NEWPROJEINIST may contact me about my request, under the privacy policy.',
     send: 'Send me my shortlist', back: 'Back', ctx: p => `About: ${p}`,
     trust: ['Free', 'No obligation', 'Usually a reply within one business day'],
     doneH: 'We have your request', doneP: 'In this preview the request is not actually sent yet. On the live site it goes straight to the team and a consultant contacts you.', dupH: 'We already have your request', dupP: 'No need to send it again. You can continue on WhatsApp now.',
@@ -184,7 +184,7 @@ function renderQuiz(slot) {
       <form novalidate>
         <label class="f">${esc(t('name'))}<input type="text" name="name" autocomplete="name" maxlength="80"></label>
         <label class="f">${esc(t('phone'))}<input type="tel" name="phone" autocomplete="tel" inputmode="tel" dir="ltr" maxlength="30" placeholder="+971 50 123 4567"></label>
-        <label class="consent"><input type="checkbox" name="consent"> <span>${esc(t('consent'))}</span></label>
+        <label class="consent"><input type="checkbox" name="consent"> <span>${esc(t('consent')).replace(t('policy'), `<a href="?lang=${lang}#privacy" target="_blank" rel="noopener">$&</a>`)}</span></label>
         <input type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
         <p class="err" role="alert"></p>
         <button class="btn black" type="submit">${esc(t('send'))}</button>
@@ -271,13 +271,15 @@ function applyLang() {
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
   const p = h.startsWith('p-') ? projects.find(x => x.slug === h.slice(2)) : null;
-  const wasProject = !!current;
+  const privacy = h === 'privacy';
+  const wasAway = !!current || !$('[data-view=privacy]').hidden;
   current = p;
-  $('[data-view=home]').hidden = !!p; $('[data-view=project]').hidden = !p;
+  $('[data-view=home]').hidden = !!p || privacy; $('[data-view=project]').hidden = !p; $('[data-view=privacy]').hidden = !privacy;
   if (p) { Q.project = p.slug; renderProject(p); toTop(); document.title = `${nm(p).replace(/^\w/, c => c.toUpperCase())} · NEWPROJEINIST`; }
+  else if (privacy) { Q.project = ''; toTop(); document.title = (lang === 'ar' ? 'سياسة الخصوصية' : 'Privacy policy') + ' · NEWPROJEINIST'; }
   else {
     document.title = 'NEWPROJEINIST · ' + (lang === 'ar' ? 'عقارات إسطنبول' : 'Istanbul property');
-    if (wasProject) { Q.project = ''; requestAnimationFrame(() => { const el = h && h !== 'home' && document.getElementById(h); el ? (window.__lenis ? window.__lenis.scrollTo(el, { offset: -70, immediate: true }) : el.scrollIntoView()) : toTop(); }); }
+    if (wasAway) { Q.project = ''; requestAnimationFrame(() => { const el = h && h !== 'home' && document.getElementById(h); el ? (window.__lenis ? window.__lenis.scrollTo(el, { offset: -70, immediate: true }) : el.scrollIntoView()) : toTop(); }); }
     if (h === 'home') toTop();
   }
   applyLang(); renderAllQuizzes(); refreshMotion();
@@ -373,7 +375,7 @@ function bind() {
       const y = scrollY, depth = y / Math.max(1, document.body.scrollHeight - innerHeight);
       $('.top').classList.toggle('solid', y > 40);
       $('#bar').classList.toggle('show', y > innerHeight * .6);
-      if (depth > .55 && y > innerHeight * 1.2 && !location.hash.startsWith('#p-') && !store.get('np-nudge', 0) && !current && $('#nudge').hidden && !$('#drawer').open) { $('#nudge').hidden = false; store.set('np-nudge', 1); track('nudge_shown'); }
+      if (depth > .55 && y > innerHeight * 1.2 && !location.hash.startsWith('#p-') && location.hash !== '#privacy' && !store.get('np-nudge', 0) && !current && $('#nudge').hidden && !$('#drawer').open) { $('#nudge').hidden = false; store.set('np-nudge', 1); track('nudge_shown'); }
       ticking = false;
     });
   }, { passive: true });
