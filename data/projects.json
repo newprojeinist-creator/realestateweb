@@ -642,7 +642,23 @@
    },
    "gallery": [],
    "plans": [],
-   "map": "https://www.google.com/maps/search/?api=1&query=Ebruli+Başakşehir+Istanbul"
+   "map": "https://www.google.com/maps/search/?api=1&query=Ebruli+Başakşehir+Istanbul",
+   "catalog": [
+    {
+     "label": {
+      "en": "Arabic brochure (PDF)",
+      "ar": "البروشور بالعربية (PDF)"
+     },
+     "url": "assets/docs/ebruli-basaksehir-brochure-ar.pdf"
+    },
+    {
+     "label": {
+      "en": "English brochure (PDF)",
+      "ar": "البروشور بالإنجليزية (PDF)"
+     },
+     "url": "assets/docs/ebruli-basaksehir-brochure-en.pdf"
+    }
+   ]
   },
   {
    "slug": "etro-residences-maslak",
@@ -650,7 +666,7 @@
    "category": "residential",
    "district": {
     "en": "Maslak, Sarıyer",
-    "ar": "مسلك، صاريار"
+    "ar": "مسلك، صاري ير"
    },
    "side": "european",
    "units": {
@@ -692,7 +708,7 @@
      "Tunnel link to İTÜ Ayazağa metro station"
     ],
     "ar": [
-     "نفق يصل إلى محطة مترو İTÜ Ayazağa"
+     "نفق يصل إلى محطة مترو أيازاغا (İTÜ Ayazağa)"
     ]
    },
    "source": "https://newprojeist.com/en/maslak-residence-property/",
@@ -715,7 +731,7 @@
      "Pedestrian tunnel straight to İTÜ Ayazağa metro station"
     ],
     "ar": [
-     "نفق مشاة يصل مباشرة إلى محطة مترو İTÜ أيازاغا"
+     "نفق مشاة يصل مباشرة إلى محطة مترو أيازاغا (İTÜ Ayazağa)"
     ]
    },
    "priceRange": {
@@ -743,7 +759,23 @@
      }
     }
    ],
-   "map": "https://www.google.com/maps/search/?api=1&query=ETRO+Residences+Maslak+Istanbul"
+   "map": "https://www.google.com/maps/search/?api=1&query=ETRO+Residences+Maslak+Istanbul",
+   "catalog": [
+    {
+     "label": {
+      "en": "Arabic brochure (PDF)",
+      "ar": "البروشور بالعربية (PDF)"
+     },
+     "url": "assets/docs/etro-residences-maslak-brochure-ar.pdf"
+    },
+    {
+     "label": {
+      "en": "English brochure (PDF)",
+      "ar": "البروشور بالإنجليزية (PDF)"
+     },
+     "url": "assets/docs/etro-residences-maslak-brochure-en.pdf"
+    }
+   ]
   },
   {
    "slug": "rams-park-house-maslak",
@@ -751,7 +783,7 @@
    "category": "residential",
    "district": {
     "en": "Ayazağa, Sarıyer",
-    "ar": "أيازاغا، صاريار"
+    "ar": "أيازاغا، صاري ير"
    },
    "side": "european",
    "units": {
@@ -810,7 +842,7 @@
      "Metro and minibus stops within walking distance"
     ],
     "ar": [
-     "جامعة İTÜ نحو 10 دقائق",
+     "جامعة إسطنبول التقنية (İTÜ) نحو 10 دقائق",
      "ملعب RAMS Park نحو 5 دقائق",
      "محطات المترو والميني باص على مسافة مشي"
     ]
@@ -840,7 +872,23 @@
      }
     }
    ],
-   "map": "https://www.google.com/maps/search/?api=1&query=RAMS+Park+House+Maslak+Istanbul"
+   "map": "https://www.google.com/maps/search/?api=1&query=RAMS+Park+House+Maslak+Istanbul",
+   "catalog": [
+    {
+     "label": {
+      "en": "Arabic brochure (PDF)",
+      "ar": "البروشور بالعربية (PDF)"
+     },
+     "url": "assets/docs/rams-park-house-maslak-brochure-ar.pdf"
+    },
+    {
+     "label": {
+      "en": "English brochure (PDF)",
+      "ar": "البروشور بالإنجليزية (PDF)"
+     },
+     "url": "assets/docs/rams-park-house-maslak-brochure-en.pdf"
+    }
+   ]
   },
   {
    "slug": "city-modern-atasehir",
@@ -924,7 +972,23 @@
      }
     }
    ],
-   "map": "https://www.google.com/maps/search/?api=1&query=City+Modern+Ataşehir+Istanbul"
+   "map": "https://www.google.com/maps/search/?api=1&query=City+Modern+Ataşehir+Istanbul",
+   "catalog": [
+    {
+     "label": {
+      "en": "Arabic brochure (PDF)",
+      "ar": "البروشور بالعربية (PDF)"
+     },
+     "url": "assets/docs/city-modern-atasehir-brochure-ar.pdf"
+    },
+    {
+     "label": {
+      "en": "English brochure (PDF)",
+      "ar": "البروشور بالإنجليزية (PDF)"
+     },
+     "url": "assets/docs/city-modern-atasehir-brochure-en.pdf"
+    }
+   ]
   },
   {
    "slug": "kuzey-adalar-kartal",
@@ -1016,7 +1080,23 @@
      }
     }
    ],
-   "map": "https://www.google.com/maps/search/?api=1&query=Kuzey+Adalar+Kartal+Istanbul"
+   "map": "https://www.google.com/maps/search/?api=1&query=Kuzey+Adalar+Kartal+Istanbul",
+   "catalog": [
+    {
+     "label": {
+      "en": "Arabic brochure (PDF)",
+      "ar": "البروشور بالعربية (PDF)"
+     },
+     "url": "assets/docs/kuzey-adalar-kartal-brochure-ar.pdf"
+    },
+    {
+     "label": {
+      "en": "English brochure (PDF)",
+      "ar": "البروشور بالإنجليزية (PDF)"
+     },
+     "url": "assets/docs/kuzey-adalar-kartal-brochure-en.pdf"
+    }
+   ]
   },
   {
    "slug": "bizim-evler-12",
@@ -1024,7 +1104,7 @@
    "category": "residential",
    "district": {
     "en": "Ispartakule, Avcılar",
-    "ar": "إسبارطة كوله، أفجلار"
+    "ar": "إسبارطة كولي، أفجلار"
    },
    "side": "european",
    "units": {
@@ -1099,7 +1179,23 @@
      }
     }
    ],
-   "map": "https://www.google.com/maps/search/?api=1&query=Bizim+Evler+12+Ispartakule"
+   "map": "https://www.google.com/maps/search/?api=1&query=Bizim+Evler+12+Ispartakule",
+   "catalog": [
+    {
+     "label": {
+      "en": "Arabic brochure (PDF)",
+      "ar": "البروشور بالعربية (PDF)"
+     },
+     "url": "assets/docs/bizim-evler-12-brochure-ar.pdf"
+    },
+    {
+     "label": {
+      "en": "English brochure (PDF)",
+      "ar": "البروشور بالإنجليزية (PDF)"
+     },
+     "url": "assets/docs/bizim-evler-12-brochure-en.pdf"
+    }
+   ]
   },
   {
    "slug": "marina-residence-beylikduzu",
@@ -1169,7 +1265,23 @@
    },
    "gallery": [],
    "plans": [],
-   "map": "https://www.google.com/maps/search/?api=1&query=West+Istanbul+Marina+Beylikdüzü"
+   "map": "https://www.google.com/maps/search/?api=1&query=West+Istanbul+Marina+Beylikdüzü",
+   "catalog": [
+    {
+     "label": {
+      "en": "Arabic brochure (PDF)",
+      "ar": "البروشور بالعربية (PDF)"
+     },
+     "url": "assets/docs/marina-residence-beylikduzu-brochure-ar.pdf"
+    },
+    {
+     "label": {
+      "en": "English brochure (PDF)",
+      "ar": "البروشور بالإنجليزية (PDF)"
+     },
+     "url": "assets/docs/marina-residence-beylikduzu-brochure-en.pdf"
+    }
+   ]
   },
   {
    "slug": "luxera-topkapi",
@@ -1177,7 +1289,7 @@
    "category": "mixed",
    "district": {
     "en": "Topkapı, Zeytinburnu",
-    "ar": "طوب قابي، زيتون بورنو"
+    "ar": "طوب قابي، زيتين بورنو"
    },
    "side": "european",
    "units": {
@@ -1242,7 +1354,23 @@
      }
     }
    ],
-   "map": "https://www.google.com/maps/search/?api=1&query=Luxera+Topkapı+Zeytinburnu"
+   "map": "https://www.google.com/maps/search/?api=1&query=Luxera+Topkapı+Zeytinburnu",
+   "catalog": [
+    {
+     "label": {
+      "en": "Arabic brochure (PDF)",
+      "ar": "البروشور بالعربية (PDF)"
+     },
+     "url": "assets/docs/luxera-topkapi-brochure-ar.pdf"
+    },
+    {
+     "label": {
+      "en": "English brochure (PDF)",
+      "ar": "البروشور بالإنجليزية (PDF)"
+     },
+     "url": "assets/docs/luxera-topkapi-brochure-en.pdf"
+    }
+   ]
   },
   {
    "slug": "lilium-bahce-kayabasi",
@@ -1336,7 +1464,23 @@
     "assets/img/lilium-bahce-kayabasi-3.webp"
    ],
    "plans": [],
-   "map": "https://www.google.com/maps/search/?api=1&query=Lilium+Bahçe+Kayabaşı+Başakşehir"
+   "map": "https://www.google.com/maps/search/?api=1&query=Lilium+Bahçe+Kayabaşı+Başakşehir",
+   "catalog": [
+    {
+     "label": {
+      "en": "Arabic brochure (PDF)",
+      "ar": "البروشور بالعربية (PDF)"
+     },
+     "url": "assets/docs/lilium-bahce-kayabasi-brochure-ar.pdf"
+    },
+    {
+     "label": {
+      "en": "English brochure (PDF)",
+      "ar": "البروشور بالإنجليزية (PDF)"
+     },
+     "url": "assets/docs/lilium-bahce-kayabasi-brochure-en.pdf"
+    }
+   ]
   },
   {
    "slug": "parkway-beylikduzu",
@@ -1431,7 +1575,23 @@
     "assets/img/parkway-beylikduzu-4.webp"
    ],
    "plans": [],
-   "map": "https://www.google.com/maps/search/?api=1&query=Parkway+Beylikdüzü+Adnan+Kahveci"
+   "map": "https://www.google.com/maps/search/?api=1&query=Parkway+Beylikdüzü+Adnan+Kahveci",
+   "catalog": [
+    {
+     "label": {
+      "en": "Arabic brochure (PDF)",
+      "ar": "البروشور بالعربية (PDF)"
+     },
+     "url": "assets/docs/parkway-beylikduzu-brochure-ar.pdf"
+    },
+    {
+     "label": {
+      "en": "English brochure (PDF)",
+      "ar": "البروشور بالإنجليزية (PDF)"
+     },
+     "url": "assets/docs/parkway-beylikduzu-brochure-en.pdf"
+    }
+   ]
   },
   {
    "slug": "yeni-levent",
@@ -1439,7 +1599,7 @@
    "category": "residential",
    "district": {
     "en": "Levent–Maslak, Sarıyer",
-    "ar": "ليفنت–مسلك، صاريار"
+    "ar": "ليفنت–مسلك، صاري ير"
    },
    "side": "european",
    "units": {
@@ -1501,7 +1661,23 @@
    },
    "gallery": [],
    "plans": [],
-   "map": "https://www.google.com/maps/search/?api=1&query=Yeni+Levent+Sarıyer+Istanbul"
+   "map": "https://www.google.com/maps/search/?api=1&query=Yeni+Levent+Sarıyer+Istanbul",
+   "catalog": [
+    {
+     "label": {
+      "en": "Arabic brochure (PDF)",
+      "ar": "البروشور بالعربية (PDF)"
+     },
+     "url": "assets/docs/yeni-levent-brochure-ar.pdf"
+    },
+    {
+     "label": {
+      "en": "English brochure (PDF)",
+      "ar": "البروشور بالإنجليزية (PDF)"
+     },
+     "url": "assets/docs/yeni-levent-brochure-en.pdf"
+    }
+   ]
   },
   {
    "slug": "bahceada",
@@ -1509,7 +1685,7 @@
    "category": "mixed",
    "district": {
     "en": "Bahçeşehir, Esenyurt",
-    "ar": "باهتشه شهير، إسنيورت"
+    "ar": "بهتشه شهير، إسنيورت"
    },
    "side": "european",
    "units": {
@@ -1538,7 +1714,7 @@
    },
    "location": {
     "en": "Bahçeşehir area, Esenyurt · near the TEM highway",
-    "ar": "منطقة بهتشه شهير، أسنيورت · قرب طريق TEM"
+    "ar": "منطقة بهتشه شهير، إسنيورت · قرب طريق TEM"
    },
    "amenities": {
     "en": [
@@ -1560,7 +1736,23 @@
    },
    "gallery": [],
    "plans": [],
-   "map": "https://www.google.com/maps/search/?api=1&query=Bahçeada+Esenyurt+Istanbul"
+   "map": "https://www.google.com/maps/search/?api=1&query=Bahçeada+Esenyurt+Istanbul",
+   "catalog": [
+    {
+     "label": {
+      "en": "Arabic brochure (PDF)",
+      "ar": "البروشور بالعربية (PDF)"
+     },
+     "url": "assets/docs/bahceada-brochure-ar.pdf"
+    },
+    {
+     "label": {
+      "en": "English brochure (PDF)",
+      "ar": "البروشور بالإنجليزية (PDF)"
+     },
+     "url": "assets/docs/bahceada-brochure-en.pdf"
+    }
+   ]
   },
   {
    "slug": "sancak-flora",
@@ -1568,7 +1760,7 @@
    "category": "residential",
    "district": {
     "en": "Samandıra, Sancaktepe",
-    "ar": "ساماندرة، سنجق تبه"
+    "ar": "سامانديرا، سنجق تبه"
    },
    "side": "asian",
    "units": {
@@ -1629,7 +1821,23 @@
    },
    "gallery": [],
    "plans": [],
-   "map": "https://www.google.com/maps/search/?api=1&query=Sancak+Flora+Sancaktepe"
+   "map": "https://www.google.com/maps/search/?api=1&query=Sancak+Flora+Sancaktepe",
+   "catalog": [
+    {
+     "label": {
+      "en": "Arabic brochure (PDF)",
+      "ar": "البروشور بالعربية (PDF)"
+     },
+     "url": "assets/docs/sancak-flora-brochure-ar.pdf"
+    },
+    {
+     "label": {
+      "en": "English brochure (PDF)",
+      "ar": "البروشور بالإنجليزية (PDF)"
+     },
+     "url": "assets/docs/sancak-flora-brochure-en.pdf"
+    }
+   ]
   },
   {
    "slug": "avrupa-residence-sisli-2",
@@ -1682,7 +1890,23 @@
    },
    "gallery": [],
    "plans": [],
-   "map": "https://www.google.com/maps/search/?api=1&query=Avrupa+Residence+Şişli+2+Mecidiyeköy"
+   "map": "https://www.google.com/maps/search/?api=1&query=Avrupa+Residence+Şişli+2+Mecidiyeköy",
+   "catalog": [
+    {
+     "label": {
+      "en": "Arabic brochure (PDF)",
+      "ar": "البروشور بالعربية (PDF)"
+     },
+     "url": "assets/docs/avrupa-residence-sisli-2-brochure-ar.pdf"
+    },
+    {
+     "label": {
+      "en": "English brochure (PDF)",
+      "ar": "البروشور بالإنجليزية (PDF)"
+     },
+     "url": "assets/docs/avrupa-residence-sisli-2-brochure-en.pdf"
+    }
+   ]
   },
   {
    "slug": "mostar-is-ikitelli",
@@ -1738,11 +1962,11 @@
    "imageNote": "developer site, used on live projects page",
    "summary": {
     "en": "Commercial and industrial workspaces in İkitelli, Başakşehir, built for operations, storage and trade.",
-    "ar": "مساحات عمل تجارية وصناعية في إكيتلي، باشاك شهير، مصممة للتشغيل والتخزين والتجارة."
+    "ar": "مساحات عمل تجارية وصناعية في إيكيتلي، باشاك شهير، مصممة للتشغيل والتخزين والتجارة."
    },
    "location": {
     "en": "İkitelli, Başakşehir · European side",
-    "ar": "إكيتلي، باشاك شهير · الجانب الأوروبي"
+    "ar": "إيكيتلي، باشاك شهير · الجانب الأوروبي"
    },
    "amenities": {
     "en": [
@@ -1766,7 +1990,23 @@
    },
    "gallery": [],
    "plans": [],
-   "map": "https://www.google.com/maps/search/?api=1&query=Mostar+İş+İkitelli"
+   "map": "https://www.google.com/maps/search/?api=1&query=Mostar+İş+İkitelli",
+   "catalog": [
+    {
+     "label": {
+      "en": "Arabic brochure (PDF)",
+      "ar": "البروشور بالعربية (PDF)"
+     },
+     "url": "assets/docs/mostar-is-ikitelli-brochure-ar.pdf"
+    },
+    {
+     "label": {
+      "en": "English brochure (PDF)",
+      "ar": "البروشور بالإنجليزية (PDF)"
+     },
+     "url": "assets/docs/mostar-is-ikitelli-brochure-en.pdf"
+    }
+   ]
   },
   {
    "slug": "bahcekent-tim",
@@ -1796,14 +2036,6 @@
    },
    "delivery": null,
    "deliveryStatus": "on-request",
-   "highlights": {
-    "en": [
-     "English and Arabic catalogues available on request"
-    ],
-    "ar": [
-     "كتالوج بالعربية والإنجليزية متوفر عند الطلب"
-    ]
-   },
    "source": "https://newprojeist.com/en/bahcekent-tim-commercial-project-esenyurt-catalog/",
    "verifiedOn": "2026-12-14",
    "featured": true,
@@ -1816,11 +2048,11 @@
    ],
    "summary": {
     "en": "Commercial and logistics units in Hoşdere, Esenyurt: four buildings with 187 independent units.",
-    "ar": "وحدات تجارية ولوجستية في هوشدره، أسنيورت: أربعة مبانٍ تضم 187 وحدة مستقلة."
+    "ar": "وحدات تجارية ولوجستية في هوشدره، إسنيورت: أربعة مبانٍ تضم 187 وحدة مستقلة."
    },
    "location": {
     "en": "Hoşdere, Esenyurt · European side",
-    "ar": "هوشدره، أسنيورت · الجانب الأوروبي"
+    "ar": "هوشدره، إسنيورت · الجانب الأوروبي"
    },
    "priceRange": {
     "en": "From USD 1,850 per m². Final price depends on unit and availability.",
@@ -1831,17 +2063,17 @@
    "catalog": [
     {
      "label": {
-      "en": "English catalogue (PDF)",
-      "ar": "الكتالوج بالإنجليزية (PDF)"
+      "en": "Arabic brochure (PDF)",
+      "ar": "البروشور بالعربية (PDF)"
      },
-     "url": "https://newprojeist.com/wp-content/uploads/2026/12/Bahcekent-TIM-English-Catalog-EN.pdf"
+     "url": "assets/docs/bahcekent-tim-brochure-ar.pdf"
     },
     {
      "label": {
-      "en": "Arabic catalogue (PDF)",
-      "ar": "الكتالوج بالعربية (PDF)"
+      "en": "English brochure (PDF)",
+      "ar": "البروشور بالإنجليزية (PDF)"
      },
-     "url": "https://newprojeist.com/wp-content/uploads/2026/12/Bahcekent-TIM-Arapca-Katalog.pdf.pdf"
+     "url": "assets/docs/bahcekent-tim-brochure-en.pdf"
     }
    ]
   }

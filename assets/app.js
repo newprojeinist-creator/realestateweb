@@ -9,7 +9,9 @@ const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const track = (event, data = {}) => { (window.dataLayer = window.dataLayer || []).push({ event, ...data }); };
 const utm = {}; try { const sp = new URLSearchParams(location.search); for (const k of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content']) if (sp.get(k)) utm[k] = sp.get(k); } catch {}
 
-let lang = store.get('np-lang', 'ar');
+// ?lang=en or ?lang=ar in a shared link opens the site in that language.
+const urlLang = new URLSearchParams(location.search).get('lang');
+let lang = ['ar', 'en'].includes(urlLang) ? urlLang : store.get('np-lang', 'ar');
 let projects = [];
 let filter = 'all';
 let current = null;
@@ -84,15 +86,19 @@ const T = {
   }
 };
 const t = k => T[lang][k];
-const L = o => (o && typeof o === 'object' && !Array.isArray(o) ? (o[lang] ?? o.en) : o);
+// Inside Arabic text the browser would show "5+1" as "1+5", so unit types are isolated as left-to-right.
+// The mark before " · " keeps a Latin code and the number after it in Arabic reading order.
+const ltrUnits = v => Array.isArray(v) ? v.map(ltrUnits) : typeof v === 'string' ? v.replace(/\d+(?:\.\d+)?\+\d+/g, '\u2066$&\u2069').replace(/ · /g, '\u200f · ') : v;
+const L = o => { const v = o && typeof o === 'object' && !Array.isArray(o) ? (o[lang] ?? o.en) : o; return lang === 'ar' ? ltrUnits(v) : v; };
+const arCount = (n, one, two, few, many) => n === 1 ? one : n === 2 ? two : `${n} ${n < 11 ? few : many}`;
 // Some projects show their name once only: `label` replaces it everywhere except the card and page headings.
 const nm = p => L(p.label) || p.name;
 const usd = n => 'USD ' + Number(n).toLocaleString('en-US');
 const waLink = text => `https://wa.me/${WA}?text=${encodeURIComponent(text)}`;
 const fmtDate = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString(lang === 'ar' ? 'ar' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' }); };
 const SIZE_AR = { Offices: 'مكاتب', Shops: 'محلات تجارية', Penthouse: 'بنتهاوس', Land: 'مساحة الأرض', 'Built area': 'مساحة البناء', 'Saleable area': 'المساحة القابلة للبيع', 'Villa 4+1': 'فيلا 4+1', '3+2 duplex': 'دوبلكس 3+2', '5+2 duplex': 'دوبلكس 5+2' };
-const sizeLabel = s => (lang === 'ar' && SIZE_AR[s]) || s;
-const sizeVal = s => s === 'on-request' ? t('onReq') : lang === 'ar' ? s.replace(/^about /, 'نحو ').replace(/, about /g, '، نحو ').replace(/from USD/g, 'من USD').replace(/\bnet\b/, 'صافي').replace(/\bgross\b/, 'إجمالي').replace(/m²/g, 'م²') : s;
+const sizeLabel = s => L((lang === 'ar' && SIZE_AR[s]) || s);
+const sizeVal = s => s === 'on-request' ? t('onReq') : lang === 'ar' ? s.replace(/^about /, 'نحو ').replace(/, about /g, '، نحو ').replace(/^area varies by phase$/, 'تختلف المساحة حسب المرحلة').replace(/from USD ([\d,]+)/g, 'من $1 دولار').replace(/USD ([\d,]+)–([\d,]+)/g, 'من $1 إلى $2 دولار').replace(/^from /, 'من ').replace(/, /g, '، ').replace(/\bnet\b/, 'صافي').replace(/\bgross\b/, 'إجمالي').replace(/m²/g, 'م²') : s;
 
 function price(p) {
   if (p.priceStatus === 'conflict') return null;
@@ -112,7 +118,7 @@ function card(p) {
     <a href="#p-${esc(p.slug)}" class="ph" aria-label="${esc(nm(p))}">${img(p.image, nm(p))}<div class="tags"><span class="tag g">${esc(t(p.category))}</span>${status}</div>
       <div class="over"><h3>${esc(p.name)}</h3><span class="where">${esc(L(p.district))} · ${esc(t(p.side))}</span></div></a>
     ${p.summary ? `<p class="sum">${esc(L(p.summary))}</p>` : ''}
-    <div class="facts">${p.plans && p.plans.length ? `<span>${esc(lang === 'ar' ? p.plans.length + ' مخططات' : p.plans.length + ' floor plans')}</span>` : ''}${(p.gallery || []).length ? `<span>${esc(lang === 'ar' ? (p.gallery.length + 1) + ' صور' : (p.gallery.length + 1) + ' photos')}</span>` : ''}${p.nearby ? `<span>${esc(lang === 'ar' ? 'المواصلات' : 'Transport')}</span>` : ''}${p.amenities ? `<span>${esc(lang === 'ar' ? 'المرافق' : 'Facilities')}</span>` : ''}</div>
+    <div class="facts">${p.plans && p.plans.length ? `<span>${esc(lang === 'ar' ? arCount(p.plans.length, 'مخطط واحد', 'مخططان', 'مخططات', 'مخططاً') : p.plans.length + ' floor plans')}</span>` : ''}${(p.gallery || []).length ? `<span>${esc(lang === 'ar' ? arCount(p.gallery.length + 1, 'صورة واحدة', 'صورتان', 'صور', 'صورة') : (p.gallery.length + 1) + ' photos')}</span>` : ''}${p.nearby ? `<span>${esc(lang === 'ar' ? 'المواصلات' : 'Transport')}</span>` : ''}${p.amenities ? `<span>${esc(lang === 'ar' ? 'المرافق' : 'Facilities')}</span>` : ''}</div>
     <div class="meta">
       ${pr ? `<span class="price"><small>${esc(pr.sub)}</small>${esc(pr.main)}</span>` : `<span class="price ask"><small>${esc(L(p.units))}</small>${esc(t('ask'))}</span>`}
       <a class="btn wa go" data-track="wa_card" data-project="${esc(p.slug)}" href="${esc(waLink(t('waAbout')(nm(p))))}"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>${esc(t('getPrice'))}</a>
@@ -339,7 +345,7 @@ function refreshMotion() {
 
 // ---------- interactions ----------
 function bind() {
-  $('#lang').onclick = () => { lang = lang === 'ar' ? 'en' : 'ar'; store.set('np-lang', lang); applyLang(); renderStatic(); renderGrid(); if (current) renderProject(current); renderAllQuizzes(); if (motionOn) { ST.getAll().forEach(s => s.vars.pin && s.refresh()); ST.refresh(); } };
+  $('#lang').onclick = () => { lang = lang === 'ar' ? 'en' : 'ar'; store.set('np-lang', lang); if (urlLang) { const u = new URL(location.href); u.searchParams.set('lang', lang); history.replaceState(history.state, '', u); } applyLang(); renderStatic(); renderGrid(); if (current) renderProject(current); renderAllQuizzes(); if (motionOn) { ST.getAll().forEach(s => s.vars.pin && s.refresh()); ST.refresh(); } };
   $('#menu').onclick = () => { const o = $('#nav').classList.toggle('open'); $('#menu').setAttribute('aria-expanded', o); };
   $('#drawer-x').onclick = () => $('#drawer').close();
   $('#lightbox').addEventListener('click', () => $('#lightbox').close());
