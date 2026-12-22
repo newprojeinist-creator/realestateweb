@@ -305,6 +305,231 @@
    }
   },
   {
+   "slug": "bolevard-istanbul",
+   "name": "BOLEVARD ISTANBUL",
+   "category": "mixed",
+   "district": {
+    "en": "Beykent, Beylikdüzü",
+    "ar": "بيكنت، بيليك دوزو"
+   },
+   "side": "european",
+   "units": {
+    "en": "111 apartments, 128 offices and 17 shops",
+    "ar": "111 شقة و128 مكتباً و17 محلاً تجارياً"
+   },
+   "developer": {
+    "value": "FARAZ GROUP"
+   },
+   "sizes": [
+    [
+     "0+1",
+     "61.75–87.76 m²"
+    ],
+    [
+     "1+1",
+     "65–97.77 m²"
+    ],
+    [
+     "1.5+1",
+     "132.75–133.03 m²"
+    ],
+    [
+     "2+1",
+     "109.89–151.46 m²"
+    ],
+    [
+     "3+1",
+     "174.49–199.10 m²"
+    ],
+    [
+     "Offices",
+     "91.07–328.20 m²"
+    ],
+    [
+     "Shops",
+     "91–371 m²"
+    ]
+   ],
+   "priceFromUsd": null,
+   "priceStatus": "on-request",
+   "payment": null,
+   "priceRange": {
+    "en": "Contact us for latest prices and availability. Title deed fee: 4%.",
+    "ar": "تواصل معنا لمعرفة أحدث الأسعار والوحدات المتاحة. مصاريف الطابو: 4%."
+   },
+   "delivery": {
+    "en": "December 2026",
+    "ar": "ديسمبر 2026"
+   },
+   "deliveryStatus": "scheduled",
+   "source": "owner's message (2026-12-22); apartment and office sizes from the sales list in the owner's Drive folder (December 2025)",
+   "sourceType": "owner",
+   "verifiedOn": "2026-12-22",
+   "featured": true,
+   "published": true,
+   "image": "assets/img/bolevard-istanbul.webp",
+   "heroImage": "assets/img/bolevard-istanbul-2.webp",
+   "imageSource": "project files supplied by the owner",
+   "imageNote": "renders; project and company logos removed from the floor plans",
+   "summary": {
+    "en": "Apartments, offices and shops in one 7-storey building in Beykent, with sea and lake views, opposite a shopping mall and Beykent University.",
+    "ar": "شقق ومكاتب ومحلات تجارية في مبنى واحد من 7 طوابق في بيكنت، بإطلالات على البحر والبحيرة، مقابل مول تجاري وجامعة بيكنت."
+   },
+   "location": {
+    "en": "Beykent, Beylikdüzü · European side",
+    "ar": "بيكنت، بيليك دوزو · الجانب الأوروبي"
+   },
+   "nearby": {
+    "en": [
+     "Shopping mall, opposite the project: 1 minute",
+     "Beykent University, opposite the project: 1 minute",
+     "Hospital: 2 minutes",
+     "E-5 highway and Metrobus: 5 minutes",
+     "Marmara Sea coast, İDO ferry terminal and West Marina: 10 minutes",
+     "Istanbul Airport: 35 minutes"
+    ],
+    "ar": [
+     "مول تجاري مقابل المشروع: دقيقة واحدة",
+     "جامعة بيكنت مقابل المشروع: دقيقة واحدة",
+     "المستشفى: دقيقتان",
+     "طريق E5 والمتروبوس: 5 دقائق",
+     "ساحل بحر مرمرة ومحطة İDO وويست مارينا: 10 دقائق",
+     "مطار إسطنبول: 35 دقيقة"
+    ]
+   },
+   "highlights": {
+    "en": [
+     "Sea and lake views",
+     "Residential, office and commercial units in one project",
+     "Total project area 9,600 m²",
+     "One block, 7 floors",
+     "Offices from the 1st to the 4th floor",
+     "17 shops from 91 to 371 m²",
+     "Title deed ready",
+     "Security 24/7",
+     "Suitable for Turkish citizenship and residence applications. We check the conditions for your unit before you buy."
+    ],
+    "ar": [
+     "إطلالات على البحر والبحيرة",
+     "وحدات سكنية ومكتبية وتجارية في مشروع واحد",
+     "المساحة الإجمالية للمشروع 9,600 م²",
+     "بلوك واحد بارتفاع 7 طوابق",
+     "مكاتب من الطابق الأول إلى الطابق الرابع",
+     "17 محلاً تجارياً بمساحات من 91 إلى 371 م²",
+     "الطابو جاهز",
+     "حماية وأمن 24/7",
+     "مناسب لطلبات الجنسية التركية والإقامة. نتحقق معك من الشروط للوحدة التي تختارها قبل الشراء."
+    ]
+   },
+   "gallery": [
+    "assets/img/bolevard-istanbul-2.webp",
+    "assets/img/bolevard-istanbul-3.webp",
+    "assets/img/bolevard-istanbul-4.webp",
+    "assets/img/bolevard-istanbul-5.webp",
+    "assets/img/bolevard-istanbul-6.webp",
+    "assets/img/bolevard-istanbul-7.webp",
+    "assets/img/bolevard-istanbul-8.webp",
+    "assets/img/bolevard-istanbul-9.webp",
+    "assets/img/bolevard-istanbul-10.webp",
+    "assets/img/bolevard-istanbul-11.webp",
+    "assets/img/bolevard-istanbul-12.webp",
+    "assets/img/bolevard-istanbul-13.webp",
+    "assets/img/bolevard-istanbul-14.webp",
+    "assets/img/bolevard-istanbul-15.webp",
+    "assets/img/bolevard-istanbul-16.webp",
+    "assets/img/bolevard-istanbul-17.webp",
+    "assets/img/bolevard-istanbul-18.webp",
+    "assets/img/bolevard-istanbul-19.webp",
+    "assets/img/bolevard-istanbul-20.webp"
+   ],
+   "plans": [
+    {
+     "src": "assets/img/bolevard-istanbul-plan-1.webp",
+     "label": {
+      "en": "0+1 · 49 m² net / 56.9 m² gross",
+      "ar": "0+1 · 49 م² صافي / 56.9 م² إجمالي"
+     }
+    },
+    {
+     "src": "assets/img/bolevard-istanbul-plan-2.webp",
+     "label": {
+      "en": "1+1 · 49.9 m² net / 57.6 m² gross",
+      "ar": "1+1 · 49.9 م² صافي / 57.6 م² إجمالي"
+     }
+    },
+    {
+     "src": "assets/img/bolevard-istanbul-plan-3.webp",
+     "label": {
+      "en": "1+1 with terrace garden · 44 m² net / 74.7 m² gross",
+      "ar": "1+1 مع حديقة طابقية · 44 م² صافي / 74.7 م² إجمالي"
+     }
+    },
+    {
+     "src": "assets/img/bolevard-istanbul-plan-4.webp",
+     "label": {
+      "en": "1.5+1 · 75.7 m² net / 85.7 m² gross",
+      "ar": "1.5+1 · 75.7 م² صافي / 85.7 م² إجمالي"
+     }
+    },
+    {
+     "src": "assets/img/bolevard-istanbul-plan-5.webp",
+     "label": {
+      "en": "2+1 · 61.9 m² net / 71.7 m² gross",
+      "ar": "2+1 · 61.9 م² صافي / 71.7 م² إجمالي"
+     }
+    },
+    {
+     "src": "assets/img/bolevard-istanbul-plan-6.webp",
+     "label": {
+      "en": "2+1 with terrace garden · 61.9 m² net / 99.4 m² gross",
+      "ar": "2+1 مع حديقة طابقية · 61.9 م² صافي / 99.4 م² إجمالي"
+     }
+    },
+    {
+     "src": "assets/img/bolevard-istanbul-plan-7.webp",
+     "label": {
+      "en": "3+1 · 99.5 m² net / 112.3 m² gross",
+      "ar": "3+1 · 99.5 م² صافي / 112.3 م² إجمالي"
+     }
+    },
+    {
+     "src": "assets/img/bolevard-istanbul-plan-8.webp",
+     "label": {
+      "en": "Office · 66.8 m²",
+      "ar": "مكتب · 66.8 م²"
+     }
+    },
+    {
+     "src": "assets/img/bolevard-istanbul-plan-9.webp",
+     "label": {
+      "en": "Office · 113.8 m²",
+      "ar": "مكتب · 113.8 م²"
+     }
+    }
+   ],
+   "map": "https://www.google.com/maps/search/?api=1&query=Beykent+Beylikdüzü+Istanbul",
+   "catalog": [
+    {
+     "label": {
+      "en": "Arabic brochure (PDF)",
+      "ar": "البروشور بالعربية (PDF)"
+     },
+     "url": "assets/docs/bolevard-istanbul-brochure-ar.pdf"
+    },
+    {
+     "label": {
+      "en": "English brochure (PDF)",
+      "ar": "البروشور بالإنجليزية (PDF)"
+     },
+     "url": "assets/docs/bolevard-istanbul-brochure-en.pdf"
+    }
+   ],
+   "note": {
+    "en": "Images are 3D renders from the project files. Apartment and office sizes are from the December 2025 sales list and are larger than the areas on the floor plans, so ask us for the exact area of your unit.",
+    "ar": "الصور تصاميم ثلاثية الأبعاد من ملفات المشروع. مساحات الشقق والمكاتب من قائمة المبيعات بتاريخ ديسمبر 2025، وهي أكبر من المساحات المكتوبة على المخططات، لذلك اسألنا عن المساحة الدقيقة للوحدة التي تختارها."
+   }
+  },
+  {
    "slug": "ebruli-basaksehir",
    "name": "Ebruli Başakşehir",
    "category": "residential",
