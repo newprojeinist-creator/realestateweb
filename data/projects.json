@@ -142,8 +142,8 @@
     }
    ],
    "delivery": {
-    "en": "Under construction. Ask us for the handover date",
-    "ar": "قيد الإنشاء. اسألنا عن موعد التسليم"
+    "en": "Handover starts in May 2027",
+    "ar": "يبدأ التسليم في مايو 2027"
    },
    "deliveryStatus": "under-construction",
    "source": "owner's Drive folder: project text (31 October 2026), catalogue (30 September), cash and instalment offers (20 November 2026), drone video of the site (14 December 2026)",
@@ -453,8 +453,8 @@
       "ar": "هل المشروع جاهز للسكن؟"
      },
      "a": {
-      "en": "No, it is under construction. In the drone footage of 14 December 2026 the concrete frames of the blocks are standing and wall work has started on the lower floors. Ask us for the current handover date.",
-      "ar": "لا، المشروع قيد الإنشاء. يظهر في التصوير الجوي بتاريخ 14 ديسمبر 2026 الهيكل الخرساني للمباني قائماً، مع بدء أعمال الجدران في الطوابق السفلية. اسألنا عن موعد التسليم الحالي."
+      "en": "No, it is under construction. In the drone footage of 14 December 2026 the concrete frames of the blocks are standing and wall work has started on the lower floors. Handover starts in May 2027.",
+      "ar": "لا، المشروع قيد الإنشاء. يظهر في التصوير الجوي بتاريخ 14 ديسمبر 2026 الهيكل الخرساني للمباني قائماً، مع بدء أعمال الجدران في الطوابق السفلية. يبدأ التسليم في مايو 2027."
      }
     },
     {
@@ -464,7 +464,7 @@
      },
      "a": {
       "en": "Yes, the sales offers state that the title deed is ready. We go through the deed details and the contract with you before any payment.",
-      "ar": "نعم، الطابو جاهز بحسب عروض البيع. نراجع معك تفاصيل الطابو والعقد قبل أي دفعة."
+      "ar": "نعم، الطابو جاهز، ولا يدفع المشتري رسوم الطابو ضمن العروض النقدية المعلنة. نراجع معك تفاصيل الطابو والعقد قبل أي دفعة."
      }
     },
     {
@@ -473,8 +473,8 @@
       "ar": "هل يمكن التقديم على الجنسية التركية عند الشراء في المشروع؟"
      },
      "a": {
-      "en": "The sales offers describe the project as suitable for citizenship. The law requires property worth at least USD 400,000 and a commitment not to sell for 3 years, and one or more properties can count. The decision is made by the Turkish authorities, so check your case with a lawyer before you pay.",
-      "ar": "تذكر عروض البيع أن المشروع مناسب لطلب الجنسية. يشترط القانون عقاراً بقيمة 400,000 دولار على الأقل مع التعهد بعدم البيع لمدة 3 سنوات، ويمكن جمع أكثر من عقار. القرار بيد الجهات التركية الرسمية، لذلك راجع حالتك مع محامٍ قبل الدفع."
+      "en": "The project is suitable for a Turkish citizenship application when the purchase reaches USD 400,000 or more. A single flat at USD 250,000 or USD 385,000 is below that amount, but two units together count, and the two-unit offers start from USD 420,000. The law also asks for a commitment not to sell for 3 years. The decision is made by the Turkish authorities, so check your case with a lawyer before you pay.",
+      "ar": "المشروع مناسب لطلب الجنسية التركية عندما تبلغ قيمة الشراء 400,000 دولار أو أكثر. شقة واحدة بسعر 250,000 أو 385,000 دولار لا تكفي وحدها، لكن يمكن جمع وحدتين، وتبدأ عروض الوحدتين معاً من 420,000 دولار. يشترط القانون أيضاً التعهد بعدم البيع لمدة 3 سنوات. القرار بيد الجهات التركية الرسمية، لذلك راجع حالتك مع محامٍ قبل الدفع."
      }
     },
     {

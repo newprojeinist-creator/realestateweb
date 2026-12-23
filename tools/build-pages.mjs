@@ -17,12 +17,12 @@ const T = {
   ar: { home: 'الرئيسية', projects: 'المشاريع', shortlist: 'القائمة المجانية', why: 'لماذا نحن', contact: 'تواصل', other: 'EN', skip: 'تخطَّ إلى المحتوى', menu: 'القائمة',
     facts: 'معلومات سريعة', about: 'عن المشروع', units: 'أنواع الشقق ومساحاتها', type: 'النوع', size: 'المساحة الإجمالية', prices: 'الأسعار وخطة الدفع', amen: 'المرافق داخل المجمع', loc: 'الموقع والقرب من الخدمات', map: 'افتح الموقع على الخريطة', plans: 'مخططات الشقق', gallery: 'صور المشروع', progress: 'مرحلة البناء', faq: 'أسئلة شائعة', docs: 'البروشور', zoom: 'تكبير', close: 'إغلاق',
     wa: 'اطلب سعر اليوم على واتساب', form: 'أو املأ نموذج الطلب', waText: n => `مرحباً، أريد سعر اليوم والوحدات المتاحة وخطة الدفع لمشروع ${n}.`, updated: d => `آخر تحديث للمعلومات: ${d}`,
-    f: { price: 'السعر يبدأ من', place: 'الموقع', units: 'الوحدات', status: 'الحالة', pay: 'الدفع', deed: 'الطابو' }, status: 'قيد الإنشاء', deed: 'جاهز', price: '250,000 دولار نقداً (2+1)',
+    f: { price: 'السعر يبدأ من', place: 'الموقع', units: 'الوحدات', status: 'الحالة', pay: 'الدفع', deed: 'الطابو' }, status: 'قيد الإنشاء', handover: 'التسليم', deed: 'جاهز', price: '250,000 دولار نقداً (2+1)',
     privacy: 'سياسة الخصوصية', legal: 'الأسعار والتوفر وشروط البيع قد تتغير. المعلومات المنشورة للمقارنة فقط وليست عرضاً ملزماً. لا نعد بعائد أو ارتفاع في القيمة أو أهلية للجنسية.', bar: 'واتساب', bar2: 'نموذج الطلب', tag: 'إرشاد عقاري في إسطنبول للمشترين الدوليين.', city: 'إسطنبول', agency: 'استشارات عقارية في إسطنبول للمشترين الدوليين', m2: 'م²' },
   en: { home: 'Home', projects: 'Projects', shortlist: 'Free shortlist', why: 'Why us', contact: 'Contact', other: 'عربي', skip: 'Skip to content', menu: 'Menu',
     facts: 'Quick facts', about: 'About the project', units: 'Apartment types and sizes', type: 'Type', size: 'Gross area', prices: 'Prices and payment plan', amen: 'Facilities in the complex', loc: 'Location and nearby', map: 'Open on Google Maps', plans: 'Floor plans', gallery: 'Project images', progress: 'Construction status', faq: 'Common questions', docs: 'Brochure', zoom: 'Enlarge', close: 'Close',
     wa: "Get today's price on WhatsApp", form: 'Or fill in the request form', waText: n => `Hello, I would like today's price, available units and the payment plan for ${n}.`, updated: d => `Information last updated: ${d}`,
-    f: { price: 'Price from', place: 'Location', units: 'Units', status: 'Status', pay: 'Payment', deed: 'Title deed' }, status: 'Under construction', deed: 'Ready', price: 'USD 250,000 cash (2+1)',
+    f: { price: 'Price from', place: 'Location', units: 'Units', status: 'Status', pay: 'Payment', deed: 'Title deed' }, status: 'Under construction', handover: 'Handover', deed: 'Ready', price: 'USD 250,000 cash (2+1)',
     privacy: 'Privacy policy', legal: 'Prices, availability and sale terms may change. Published information is for comparison only and is not a binding offer. We make no promise of returns, appreciation or citizenship eligibility.', bar: 'WhatsApp', bar2: 'Request form', tag: 'Property guidance in Istanbul for international buyers.', city: 'Istanbul', agency: 'Istanbul property consultancy for international buyers', m2: 'm²' }
 };
 const SIZE_AR = { '3+1 garden': '3+1 مع حديقة', '3+2 duplex': 'دوبلكس 3+2' };
@@ -99,7 +99,7 @@ function page(p, c, lang) {
   <div class="ctas"><a class="btn wa lg" href="${wa}">${waIcon}${t.wa}</a></div>
 </div></div>
 <div class="band dark"><div class="wrap p-body"><article>
-${sec('facts', t.facts, `<table class="sizes">${rows([[t.f.price, t.price], [t.f.place, `${L(p.location)}، ${t.city}`.replace('،', lang === 'ar' ? '،' : ',')], [t.f.units, L(p.units)], [t.f.status, t.status], [t.f.deed, t.deed], [t.f.pay, L(p.payment)]])}</table>`)}
+${sec('facts', t.facts, `<table class="sizes">${rows([[t.f.price, t.price], [t.f.place, `${L(p.location)}، ${t.city}`.replace('،', lang === 'ar' ? '،' : ',')], [t.f.units, L(p.units)], [t.f.status, t.status], [t.handover, L(p.delivery)], [t.f.deed, t.deed], [t.f.pay, L(p.payment)]])}</table>`)}
 ${sec('about', t.about, x.about.map(s => `<p>${E(s)}</p>`).join('') + ul('hl', L(p.highlights)))}
 ${sec('units', t.units, `<p>${E(x.unitsIntro)}</p><table class="sizes"><thead><tr><th scope="col">${t.type}</th><th scope="col">${t.size}</th></tr></thead>${rows(sizes)}</table>`)}
 ${sec('plans', t.plans, `<div class="plans">${p.plans.map(pl => `<figure><button class="zoom" type="button" data-zoom="${UP}${pl.src}" aria-label="${esc(`${t.zoom}: ${L(pl.label)}`)}">${img(pl.src, `${name}: ${L(pl.label)}`, '(max-width:900px) 92vw, 30vw')}</button><figcaption>${E(L(pl.label))}</figcaption></figure>`).join('')}</div>`)}
