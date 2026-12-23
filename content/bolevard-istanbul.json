@@ -1,0 +1,52 @@
+{
+  "published": "2026-12-23",
+  "modified": "2026-12-23",
+  "alternateNames": [
+    "BOULEVARD ISTANBUL",
+    "بوليفارد إسطنبول"
+  ],
+  "ar": {
+    "title": "بوليفارد إسطنبول | شقق ومكاتب للبيع في بيليك دوزو",
+    "description": "BOLEVARD ISTANBUL: شقق ومكاتب ومحلات جاهزة للبيع في بيكنت، بيليك دوزو، مقابل جامعة بيكنت. سعر المتر من 2,000 دولار، ودفعة أولى 50% والباقي على 12 شهراً.",
+    "h1": "BOLEVARD ISTANBUL: شقق ومكاتب ومحلات للبيع في بيليك دوزو",
+    "lead": "بوليفارد إسطنبول (BOLEVARD ISTANBUL) مشروع جاهز تم تسليمه في بيكنت بمنطقة بيليك دوزو، في الجانب الأوروبي من إسطنبول. يضم 111 شقة و128 مكتباً و17 محلاً تجارياً في مبنى واحد من 7 طوابق، ويبدأ سعر المتر المربع من 2,000 دولار.",
+    "about": [
+      "يجمع المشروع السكن والعمل والتجارة في مبنى واحد: المكاتب من الطابق الأول إلى الرابع، والمحلات بمساحات من 91 إلى 371 م²، وشقق من 0+1 إلى 3+1 بإطلالات على البحر والبحيرة.",
+      "يقع مقابل جامعة بيكنت ومول تجاري، لذلك يناسب من يريد شقة صغيرة قرب الجامعة، أو مكتباً، أو محلاً تجارياً. الطابو جاهز، ومصاريف الطابو 4%."
+    ],
+    "locationText": "بيكنت حي جامعي في بيليك دوزو. المول والجامعة على بعد دقيقة واحدة، وطريق E5 والمتروبوس على بعد 5 دقائق، وساحل بحر مرمرة على بعد 10 دقائق.",
+    "delivery": "نعم، المشروع تم تسليمه والطابو جاهز. نرسل لك الوحدات المتاحة حالياً وسعر كل وحدة.",
+    "faq": [
+      [
+        "هل يوجد تقسيط؟",
+        "نعم، دفعة أولى 50% والباقي أقساط على 12 شهراً."
+      ],
+      [
+        "هل توجد محلات ومكاتب للبيع؟",
+        "نعم، 128 مكتباً من 91 إلى 328 م² و17 محلاً من 91 إلى 371 م². اسألنا عن المتاح منها اليوم."
+      ]
+    ]
+  },
+  "en": {
+    "title": "BOLEVARD ISTANBUL | Apartments and Offices in Beylikdüzü",
+    "description": "Ready apartments, offices and shops for sale in Beykent, Beylikdüzü, opposite Beykent University. From USD 2,000 per m², 50% down and the rest over 12 months.",
+    "h1": "BOLEVARD ISTANBUL: apartments, offices and shops for sale in Beylikdüzü",
+    "lead": "BOLEVARD ISTANBUL is a delivered project in Beykent, Beylikdüzü, on the European side of Istanbul. It has 111 apartments, 128 offices and 17 shops in one 7-storey building, with prices from USD 2,000 per m².",
+    "about": [
+      "The project puts homes, work and retail in one building: offices from the 1st to the 4th floor, shops from 91 to 371 m², and apartments from 0+1 to 3+1 with sea and lake views.",
+      "It stands opposite Beykent University and a shopping mall, so it suits someone who wants a small apartment near the university, an office or a shop. The title deed is ready and the title deed fee is 4%."
+    ],
+    "locationText": "Beykent is a university neighbourhood in Beylikdüzü. The mall and the university are 1 minute away, the E-5 highway and Metrobus 5 minutes, and the Marmara coast 10 minutes.",
+    "delivery": "Yes, the project is delivered and the title deed is ready. We send you the units available now and the price of each.",
+    "faq": [
+      [
+        "Can I pay in instalments?",
+        "Yes, 50% down and the rest in instalments over 12 months."
+      ],
+      [
+        "Are there shops and offices for sale?",
+        "Yes, 128 offices from 91 to 328 m² and 17 shops from 91 to 371 m². Ask us which are available today."
+      ]
+    ]
+  }
+}

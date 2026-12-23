@@ -1,0 +1,45 @@
+{
+  "published": "2026-12-23",
+  "modified": "2026-12-23",
+  "alternateNames": [
+    "Lilium Bahçe",
+    "Lilium Bahce Kayabasi",
+    "ليليوم بهتشه كاياباشي"
+  ],
+  "ar": {
+    "title": "ليليوم بهتشه كاياباشي | شقق وفلل للبيع في باشاك شهير",
+    "description": "ليليوم بهتشه (Lilium Bahçe) في كاياباشي، باشاك شهير: شقق 3+1 من 365,000 دولار و4+1 من 528,000 وفلل من 1,408,000. المترو على بعد 5 دقائق.",
+    "h1": "ليليوم بهتشه كاياباشي: شقق وفلل للبيع في باشاك شهير",
+    "lead": "ليليوم بهتشه (Lilium Bahçe Kayabaşı) مجمع سكني قيد الإنشاء في كاياباشي بمنطقة باشاك شهير، في الجانب الأوروبي من إسطنبول. فيه شقق 3+1 من 365,000 دولار، وشقق 4+1 من 528,000 دولار، وفلل 4+1 من 1,408,000 دولار، والتسليم مستهدف في ديسمبر 2027.",
+    "about": [
+      "من المشاريع القليلة في قائمتنا التي تجمع الشقق والفلل في مجمع واحد. مساحة شقة 3+1 نحو 147 م²، وشقة 4+1 نحو 225 م²، والفيلا نحو 527 م².",
+      "تتوسط المجمع حدائق مشتركة وملاعب للأطفال ومنطقة مسبح، وله مدخل مُحكم مع كشك أمن."
+    ],
+    "locationText": "المترو وطريق مرمرة الشمالي ومحمية شاملار الطبيعية على بعد 5 دقائق، ومستشفى تشام وساكورا 8 دقائق، ومطار إسطنبول 20 دقيقة.",
+    "delivery": "لا، المشروع قيد الإنشاء والتسليم مستهدف في ديسمبر 2027.",
+    "faq": [
+      [
+        "هل توجد فلل للبيع في المشروع؟",
+        "نعم، فلل 4+1 بمساحة نحو 527 م²، من 1,408,000 دولار."
+      ]
+    ]
+  },
+  "en": {
+    "title": "Lilium Bahçe Kayabaşı | Apartments and Villas, Başakşehir",
+    "description": "Lilium Bahçe in Kayabaşı, Başakşehir: 3+1 apartments from USD 365,000, 4+1 from USD 528,000 and villas from USD 1,408,000. The metro is 5 minutes away.",
+    "h1": "Lilium Bahçe Kayabaşı: apartments and villas for sale in Başakşehir",
+    "lead": "Lilium Bahçe Kayabaşı is a residential complex under construction in Kayabaşı, Başakşehir, on the European side of Istanbul. It has 3+1 apartments from USD 365,000, 4+1 apartments from USD 528,000 and 4+1 villas from USD 1,408,000, with handover targeted for December 2027.",
+    "about": [
+      "It is one of the few projects on our list with apartments and villas in the same complex. A 3+1 is about 147 m², a 4+1 about 225 m² and a villa about 527 m².",
+      "Shared gardens, playgrounds and a pool area sit at the centre, behind a gated entrance with a security booth."
+    ],
+    "locationText": "The metro, the North Marmara Highway and Şamlar Nature Park are 5 minutes away, Çam and Sakura City Hospital 8 minutes and Istanbul Airport 20 minutes.",
+    "delivery": "No, the project is under construction and handover is targeted for December 2027.",
+    "faq": [
+      [
+        "Are there villas for sale in the project?",
+        "Yes, 4+1 villas of about 527 m², from USD 1,408,000."
+      ]
+    ]
+  }
+}

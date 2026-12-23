@@ -1,0 +1,44 @@
+{
+  "published": "2026-12-23",
+  "modified": "2026-12-23",
+  "alternateNames": [
+    "Mostar Is Ikitelli",
+    "موستار إيش إيكيتلي"
+  ],
+  "ar": {
+    "title": "موستار إيش إيكيتلي | مستودعات ووحدات صناعية للبيع",
+    "description": "موستار إيش (Mostar İş) في إيكيتلي، إسطنبول: 84 وحدة صناعية وتجارية للبيع من 160 إلى 2,000 م²، بسقف 7 أمتار ومنحدرات للشاحنات. من 3,000 دولار للمتر.",
+    "h1": "موستار إيش إيكيتلي: وحدات صناعية وتجارية للبيع في إسطنبول",
+    "lead": "موستار إيش إيكيتلي (Mostar İş İkitelli) مشروع وحدات صناعية وتجارية في إيكيتلي بمنطقة باشاك شهير، في الجانب الأوروبي من إسطنبول. يضم 84 وحدة من 160 إلى 2,000 م²، ويبدأ سعر المتر المربع من 3,000 دولار.",
+    "about": [
+      "صُمم المشروع للورش والمستودعات والشركات: ارتفاع الطابق 7 أمتار، وتحمّل الأرضية 1.5 طن للمتر المربع، ومنحدرات تصل بالشاحنات إلى كل طابق.",
+      "الممرات بعرض 12 متراً تتسع لشاحنتين معاً، فلا يتعطل التحميل. تبلغ مساحة البناء 38,540 م² على أرض مساحتها 9,845 م²."
+    ],
+    "locationText": "إيكيتلي من أكبر مناطق الصناعة والتجارة في الجانب الأوروبي من إسطنبول، وتتبع منطقة باشاك شهير.",
+    "delivery": "نؤكد حالياً حالة التسليم مع المطوّر. اسألنا قبل أن تعتمد على موعد معين.",
+    "faq": [
+      [
+        "هل تدخل الشاحنات إلى الوحدات؟",
+        "تصل المنحدرات بالشاحنات إلى كل طابق، وعرض الممرات 12 متراً يتسع لشاحنتين."
+      ]
+    ]
+  },
+  "en": {
+    "title": "Mostar İş İkitelli | Industrial and Warehouse Units for Sale",
+    "description": "Mostar İş in İkitelli, Istanbul: 84 industrial and commercial units for sale, 160 to 2,000 m², with 7 m ceilings and truck ramps. From USD 3,000 per m².",
+    "h1": "Mostar İş İkitelli: industrial and commercial units for sale in Istanbul",
+    "lead": "Mostar İş İkitelli is an industrial and commercial project in İkitelli, Başakşehir, on the European side of Istanbul. It has 84 units from 160 to 2,000 m², with prices from USD 3,000 per m².",
+    "about": [
+      "It is built for workshops, storage and trading companies: 7 m floor height, a floor load of 1.5 tonnes per m², and ramps that bring trucks to every floor.",
+      "The 12 m wide lanes fit two trucks side by side, so loading does not block traffic. The built area is 38,540 m² on 9,845 m² of land."
+    ],
+    "locationText": "İkitelli is one of the largest industrial and trading areas on the European side of Istanbul, part of Başakşehir.",
+    "delivery": "We are confirming the handover status with the developer. Ask us before you rely on a date.",
+    "faq": [
+      [
+        "Can trucks reach the units?",
+        "Ramps bring trucks to every floor, and the 12 m lanes fit two trucks."
+      ]
+    ]
+  }
+}

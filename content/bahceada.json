@@ -1,0 +1,33 @@
+{
+  "published": "2026-12-23",
+  "modified": "2026-12-23",
+  "alternateNames": [
+    "Bahceada",
+    "بهتشه أدا",
+    "بهجة أدا"
+  ],
+  "ar": {
+    "title": "بهتشه أدا إسطنبول | شقق للبيع في بهتشه شهير، إسنيورت",
+    "description": "بهتشه أدا (Bahçeada) في منطقة بهتشه شهير، إسنيورت: من استوديو إلى 3+1، في مجمع من 2,457 شقة على 4 مراحل، مع مسابح وروضة أطفال. اطلب سعر اليوم.",
+    "h1": "بهتشه أدا: شقق للبيع في منطقة بهتشه شهير، إسنيورت",
+    "lead": "بهتشه أدا (Bahçeada) مجمع سكني كبير في منطقة بهتشه شهير بإسنيورت، قرب طريق TEM في الجانب الأوروبي من إسطنبول. يضم 2,457 شقة و15 محلاً على 4 مراحل، من الاستوديو إلى 3+1.",
+    "about": [
+      "بهذا الحجم يعمل المجمع كحي متكامل: مسابح وصالة رياضية وملاعب ومحلات وروضة أطفال داخل المشروع.",
+      "تنوع الأنواع من الاستوديو إلى 3+1 على أربع مراحل يعني أن السعر والتسليم يختلفان من مرحلة إلى أخرى، لذلك نؤكدهما لك للوحدة التي تختارها."
+    ],
+    "locationText": "يقع في منطقة بهتشه شهير التابعة لإسنيورت، غرب إسطنبول الأوروبية، وقرب طريق TEM السريع.",
+    "delivery": "يختلف موعد التسليم حسب المرحلة. أخبرنا بنوع الشقة ونرسل لك موعد المرحلة المتاحة."
+  },
+  "en": {
+    "title": "Bahçeada Istanbul | Apartments in Bahçeşehir, Esenyurt",
+    "description": "Bahçeada in the Bahçeşehir area of Esenyurt, Istanbul: studio to 3+1 homes in a community of 2,457 homes with pools and a kindergarten. Ask for prices.",
+    "h1": "Bahçeada: apartments for sale in the Bahçeşehir area, Esenyurt",
+    "lead": "Bahçeada is a large residential community in the Bahçeşehir area of Esenyurt, near the TEM highway on the European side of Istanbul. It has 2,457 homes and 15 shops in 4 phases, from studios to 3+1.",
+    "about": [
+      "At this size it works like a neighbourhood of its own, with pools, a fitness centre, sports courts, shops and a kindergarten on site.",
+      "Homes run from studio to 3+1 over four phases, so price and handover differ between phases. We confirm both for the unit you choose."
+    ],
+    "locationText": "It is in the Bahçeşehir area of Esenyurt, in the west of European Istanbul, near the TEM highway.",
+    "delivery": "Handover depends on the phase. Tell us the apartment type and we send you the date for the available phase."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "published": "2026-12-23",
+  "modified": "2026-12-23",
+  "alternateNames": [
+    "Parkway Beylikduzu",
+    "بارك واي بيليك دوزو"
+  ],
+  "ar": {
+    "title": "بارك واي بيليك دوزو | شقق للبيع من 155,000 دولار",
+    "description": "بارك واي (Parkway) في عدنان كهوجي، بيليك دوزو، إسطنبول: شقق 2+1 من 155,000 دولار و3+1 من 260,000 ودوبلكس من 385,000. التسليم في فبراير 2027.",
+    "h1": "بارك واي بيليك دوزو: شقق ودوبلكس للبيع من 155,000 دولار",
+    "lead": "بارك واي بيليك دوزو (Parkway Beylikdüzü) مشروع سكني قيد الإنشاء في حي عدنان كهوجي، في الجانب الأوروبي من إسطنبول. تتراوح أسعار شقق 2+1 المنشورة بين 155,000 و220,000 دولار، والتسليم في فبراير 2027.",
+    "about": [
+      "هذا أقل سعر بداية لشقة 2+1 بين المشاريع التي ننشر أسعارها. مساحة شقة 2+1 هي 89 م²، وشقة 3+1 هي 122 م².",
+      "للعائلات الأكبر دوبلكس 3+2 بمساحة 171 م² ودوبلكس 5+2 بمساحة 270 م². وفي المجمع مسبح وصالة رياضية ومنطقة ألعاب للأطفال وموقف سيارات وأمن على مدار الساعة."
+    ],
+    "locationText": "عدنان كهوجي حي سكني في بيليك دوزو، في غرب إسطنبول الأوروبية.",
+    "delivery": "لا، التسليم المعلن في فبراير 2027."
+  },
+  "en": {
+    "title": "Parkway Beylikdüzü | Apartments for Sale from USD 155,000",
+    "description": "Parkway in Adnan Kahveci, Beylikdüzü, Istanbul: 2+1 apartments from USD 155,000, 3+1 from USD 260,000 and duplexes from USD 385,000. Handover in February 2027.",
+    "h1": "Parkway Beylikdüzü: apartments and duplexes from USD 155,000",
+    "lead": "Parkway Beylikdüzü is a residential project under construction in the Adnan Kahveci neighbourhood, on the European side of Istanbul. Published 2+1 prices run from USD 155,000 to 220,000, and handover is in February 2027.",
+    "about": [
+      "It has the lowest starting price for a 2+1 among the projects whose prices we publish. A 2+1 is 89 m² and a 3+1 is 122 m².",
+      "Larger families can choose a 171 m² 3+2 duplex or a 270 m² 5+2 duplex. The complex has a pool, a fitness centre, a play area, parking and 24-hour security."
+    ],
+    "locationText": "Adnan Kahveci is a residential neighbourhood of Beylikdüzü, in the west of European Istanbul.",
+    "delivery": "No, the stated handover is in February 2027."
+  }
+}
