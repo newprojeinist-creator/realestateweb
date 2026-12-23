@@ -24,7 +24,7 @@ const T = {
     getPrice: 'سعر اليوم', details: 'التفاصيل', chipAll: 'كل المشاريع', chipRes: 'سكني', chipCom: 'تجاري ومختلط', chipEu: 'أوروبي', chipAs: 'آسيوي',
     tileH: 'لا تعرف أي مشروع يناسبك؟', tileP: 'أخبرنا بميزانيتك وهدفك، ونرسل لك أفضل 3 خيارات مع أسعار اليوم، مجاناً.', tileB: 'اختاروا لي',
     units: 'الوحدات', delivery: 'التسليم', payment: 'خطة الدفع', onReq: 'عند الطلب', location: 'الموقع', developer: 'المطوّر', sizes: 'المساحات', type: 'النوع', size: 'المساحة',
-    hl: 'أبرز المزايا', nearby: 'القرب من الخدمات والمواصلات', amen: 'المرافق والمزايا', plans: 'مخططات الوحدات', openMap: 'افتح الموقع على الخريطة', catalog: 'الكتالوج', about: 'عن المشروع', priceInfo: 'معلومات السعر', zoom: 'اضغط للتكبير', close: 'إغلاق', gallery: 'صور المشروع', related: 'مشاريع قد تعجبك', verified: d => `البيانات من موقعنا الحالي، تم التحقق منها في ${d}. الأسعار والتوفر قد تتغير.`,
+    hl: 'أبرز المزايا', nearby: 'القرب من الخدمات والمواصلات', amen: 'المرافق والمزايا', plans: 'مخططات الوحدات', openMap: 'افتح الموقع على الخريطة', catalog: 'الكتالوج', about: 'عن المشروع', priceInfo: 'معلومات السعر', zoom: 'اضغط للتكبير', close: 'إغلاق', gallery: 'صور المشروع', faqH: 'أسئلة شائعة عن المشروع', guide: 'اقرأ دليل المشروع الكامل', related: 'مشاريع قد تعجبك', verified: d => `البيانات من موقعنا الحالي، تم التحقق منها في ${d}. الأسعار والتوفر قد تتغير.`,
     verifiedOwner: d => `البيانات من فريق NEWPROJEINIST بتاريخ ${d}. الأسعار والتوفر قد تتغير.`,
     verifiedDev: d => `البيانات من ملفات المطوّر المحدّثة في ${d}. الأسعار والتوفر قد تتغير.`,
     conflict: 'نؤكد حالياً أحدث سعر وحالة لهذا المشروع مع المطوّر. اطلب السعر وسنرسله لك.',
@@ -58,7 +58,7 @@ const T = {
     getPrice: "Today's price", details: 'Details', chipAll: 'All projects', chipRes: 'Residential', chipCom: 'Commercial & mixed', chipEu: 'European side', chipAs: 'Asian side',
     tileH: 'Not sure which project fits?', tileP: "Tell us your budget and goal and we send you the best 3 options with today's prices, free.", tileB: 'Pick for me',
     units: 'Units', delivery: 'Delivery', payment: 'Payment plan', onReq: 'On request', location: 'Location', developer: 'Developer', sizes: 'Sizes', type: 'Type', size: 'Size',
-    hl: 'Highlights', nearby: 'Nearby and transport', amen: 'Facilities and features', plans: 'Floor plans', openMap: 'Open on Google Maps', catalog: 'Catalogue', about: 'About the project', priceInfo: 'Price details', zoom: 'Tap to enlarge', close: 'Close', gallery: 'Project images', related: 'You may also like', verified: d => `Data from our current site, checked on ${d}. Prices and availability may change.`,
+    hl: 'Highlights', nearby: 'Nearby and transport', amen: 'Facilities and features', plans: 'Floor plans', openMap: 'Open on Google Maps', catalog: 'Catalogue', about: 'About the project', priceInfo: 'Price details', zoom: 'Tap to enlarge', close: 'Close', gallery: 'Project images', faqH: 'Questions about this project', guide: 'Read the full project guide', related: 'You may also like', verified: d => `Data from our current site, checked on ${d}. Prices and availability may change.`,
     verifiedOwner: d => `Data from the NEWPROJEINIST team, ${d}. Prices and availability may change.`,
     verifiedDev: d => `Data from the developer's files, updated on ${d}. Prices and availability may change.`,
     conflict: "We are confirming this project's latest price and status with the developer. Ask for the price and we will send it to you.",
@@ -92,11 +92,11 @@ const ltrUnits = v => Array.isArray(v) ? v.map(ltrUnits) : typeof v === 'string'
 const L = o => { const v = o && typeof o === 'object' && !Array.isArray(o) ? (o[lang] ?? o.en) : o; return lang === 'ar' ? ltrUnits(v) : v; };
 const arCount = (n, one, two, few, many) => n === 1 ? one : n === 2 ? two : `${n} ${n < 11 ? few : many}`;
 // Some projects show their name once only: `label` replaces it everywhere except the card and page headings.
-const nm = p => L(p.label) || p.name;
+const nm = p => L(p.label) || L(p.name);
 const usd = n => 'USD ' + Number(n).toLocaleString('en-US');
 const waLink = text => `https://wa.me/${WA}?text=${encodeURIComponent(text)}`;
 const fmtDate = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString(lang === 'ar' ? 'ar' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' }); };
-const SIZE_AR = { Offices: 'مكاتب', Shops: 'محلات تجارية', Penthouse: 'بنتهاوس', Land: 'مساحة الأرض', 'Built area': 'مساحة البناء', 'Saleable area': 'المساحة القابلة للبيع', 'Villa 4+1': 'فيلا 4+1', '3+2 duplex': 'دوبلكس 3+2', '5+2 duplex': 'دوبلكس 5+2' };
+const SIZE_AR = { Offices: 'مكاتب', Shops: 'محلات تجارية', Penthouse: 'بنتهاوس', Land: 'مساحة الأرض', 'Built area': 'مساحة البناء', 'Saleable area': 'المساحة القابلة للبيع', 'Villa 4+1': 'فيلا 4+1', '3+2 duplex': 'دوبلكس 3+2', '3+1 garden': '3+1 مع حديقة', '5+2 duplex': 'دوبلكس 5+2' };
 const sizeLabel = s => L((lang === 'ar' && SIZE_AR[s]) || s);
 const sizeVal = s => s === 'on-request' ? t('onReq') : lang === 'ar' ? s.replace(/^about /, 'نحو ').replace(/, about /g, '، نحو ').replace(/^area varies by phase$/, 'تختلف المساحة حسب المرحلة').replace(/from USD ([\d,]+)/g, 'من $1 دولار').replace(/USD ([\d,]+)–([\d,]+)/g, 'من $1 إلى $2 دولار').replace(/^from /, 'من ').replace(/, /g, '، ').replace(/\bnet\b/, 'صافي').replace(/\bgross\b/, 'إجمالي').replace(/m²/g, 'م²') : s;
 
@@ -116,7 +116,7 @@ function card(p) {
   const status = ['completed', 'under-construction'].includes(p.deliveryStatus) ? `<span class="tag">${esc(t(p.deliveryStatus))}</span>` : '';
   return `<article class="card rv">
     <a href="#p-${esc(p.slug)}" class="ph" aria-label="${esc(nm(p))}">${img(p.image, nm(p))}<div class="tags"><span class="tag g">${esc(t(p.category))}</span>${status}</div>
-      <div class="over"><h3>${esc(p.name)}</h3><span class="where">${esc(L(p.district))} · ${esc(t(p.side))}</span></div></a>
+      <div class="over"><h3>${esc(L(p.name))}</h3><span class="where">${esc(L(p.district))} · ${esc(t(p.side))}</span></div></a>
     ${p.summary ? `<p class="sum">${esc(L(p.summary))}</p>` : ''}
     <div class="facts">${p.plans && p.plans.length ? `<span>${esc(lang === 'ar' ? arCount(p.plans.length, 'مخطط واحد', 'مخططان', 'مخططات', 'مخططاً') : p.plans.length + ' floor plans')}</span>` : ''}${(p.gallery || []).length ? `<span>${esc(lang === 'ar' ? arCount(p.gallery.length + 1, 'صورة واحدة', 'صورتان', 'صور', 'صورة') : (p.gallery.length + 1) + ' photos')}</span>` : ''}${p.nearby ? `<span>${esc(lang === 'ar' ? 'المواصلات' : 'Transport')}</span>` : ''}${p.amenities ? `<span>${esc(lang === 'ar' ? 'المرافق' : 'Facilities')}</span>` : ''}</div>
     <div class="meta">
@@ -223,7 +223,7 @@ async function submitLead(e, f, slot) {
 // Netlify Forms stores the request and emails it. The matching hidden form is in index.html.
 async function sendLead(d) {
   const p = projects.find(x => x.slug === d.project);
-  const body = new URLSearchParams({ 'form-name': 'inquiry', subject: `New website request: ${d.name}`, name: d.name, phone: d.phone, project: p ? p.name : 'Not chosen',
+  const body = new URLSearchParams({ 'form-name': 'inquiry', subject: `New website request: ${d.name}`, name: d.name, phone: d.phone, project: p ? p.name.en || p.name : 'Not chosen',
     goal: Q.goal, budget: Q.budget, timing: Q.when, language: lang, page: d.page, campaign: Object.values(d.utm).join(' / '), consent: 'yes', company: '' });
   const r = await fetch('/', { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded' }, body });
   if (!r.ok) throw new Error(r.status);
@@ -254,7 +254,7 @@ function renderProject(p) {
   $('#project').innerHTML = `
   <section class="p-hero">${img(p.heroImage || p.image, nm(p), '', false, SIZES.full)}<div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="#home">${esc(t('home'))}</a><span aria-hidden="true">/</span><a href="#projects">${esc(t('projects'))}</a></nav>
-    <h1>${esc(p.name)}</h1><p class="lede">${esc(p.location ? L(p.location) : L(p.district) + ' · ' + t(p.side))} · ${esc(t(p.category))}</p>${p.summary ? `<p class="p-sum">${esc(L(p.summary))}</p>` : ''}
+    <h1>${esc(L(p.name))}</h1><p class="lede">${esc(p.location ? L(p.location) : L(p.district) + ' · ' + t(p.side))} · ${esc(t(p.category))}</p>${p.summary ? `<p class="p-sum">${esc(L(p.summary))}</p>` : ''}
     <dl class="kv">${kv(pr ? pr.sub : t('getPrice'), pr ? pr.main : t('ask'), true)}${kv(t('units'), L(p.units))}${kv(t('delivery'), delivery)}${kv(t('payment'), L(p.payment) || t('onReq'))}</dl>
     <div class="ctas"><a class="btn wa lg" data-track="wa_project" href="${esc(waLink(t('waAbout')(nm(p))))}"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>${esc(t('pBoxH'))}</a></div>
   </div></section>
@@ -266,12 +266,14 @@ function renderProject(p) {
     ${p.paymentPlans ? `<div class="p-sec"><h2>${esc(t('payment'))}</h2>${p.paymentPlans.map(g => `<h3>${esc(L(g.currency))}</h3><table class="sizes"><tbody>${g.rows.map(r => `<tr><td>${esc(L(r.term))}</td><td>${esc(L(r.detail))}</td></tr>`).join('')}</tbody></table>`).join('')}</div>` : ''}
     ${p.amenities ? `<div class="p-sec"><h2>${esc(t('amen'))}</h2><ul class="tick">${L(p.amenities).map(h => `<li>${esc(h)}</li>`).join('')}</ul></div>` : ''}
     ${p.highlights ? `<div class="p-sec"><h2>${esc(t('hl'))}</h2><ul class="hl">${L(p.highlights).map(h => `<li>${esc(h)}</li>`).join('')}</ul></div>` : ''}
-    <div class="p-sec"><h2>${esc(t('gallery'))}</h2><div class="gal">${[p.image, ...(p.gallery || [])].map(s => `<button class="zoom" data-zoom="${esc(s)}" aria-label="${esc(t('zoom'))}">${img(s, nm(p), '', true, SIZES.gal)}</button>`).join('')}</div></div>
+    <div class="p-sec"><h2>${esc(t('gallery'))}</h2><div class="gal">${[p.image, ...(p.gallery || [])].map((s, i) => { const c = p.captions?.[i] ? L(p.captions[i]) : ''; return `<button class="zoom" data-zoom="${esc(s)}" aria-label="${esc((c ? c + '. ' : '') + t('zoom'))}">${img(s, c ? `${nm(p)}: ${c}` : nm(p), '', true, SIZES.gal)}</button>`; }).join('')}</div></div>
     ${p.plans && p.plans.length ? `<div class="p-sec"><h2>${esc(t('plans'))}</h2><div class="plans">${p.plans.map(pl => `<figure><button class="zoom" data-zoom="${esc(pl.src)}" aria-label="${esc(t('zoom'))}">${img(pl.src, L(pl.label), '', true, SIZES.gal)}</button><figcaption><bdi>${esc(L(pl.label))}</bdi></figcaption></figure>`).join('')}</div><p class="fine">${esc(lang === 'ar' ? 'المخططات توضيحية من المطوّر وقد تختلف حسب الوحدة.' : 'Plans are illustrative, from the developer, and may vary by unit.')}</p></div>` : ''}
     <div class="p-sec"><h2>${esc(t('location'))}</h2><p>${esc(p.location ? L(p.location) : L(p.district) + ' · ' + t(p.side))}, ${lang === 'ar' ? 'إسطنبول' : 'Istanbul'}</p>
       ${p.nearby ? `<h3>${esc(t('nearby'))}</h3><ul class="near">${L(p.nearby).map(h => `<li><bdi>${esc(h)}</bdi></li>`).join('')}</ul>` : ''}
       ${p.map ? `<a class="btn line" href="${esc(p.map)}" target="_blank" rel="noopener" data-track="map">${esc(t('openMap'))}</a>` : ''}</div>
     ${p.catalog ? `<div class="p-sec"><h2>${esc(t('catalog'))}</h2><div class="ctas">${p.catalog.map(c => `<a class="btn line" href="${esc(c.url)}" target="_blank" rel="noopener" data-track="catalog">${esc(L(c.label))}</a>`).join('')}</div></div>` : ''}
+    ${p.faq ? `<div class="p-sec"><h2>${esc(t('faqH'))}</h2><div class="faq">${p.faq.map(f => `<details><summary>${esc(L(f.q))}</summary><p>${esc(L(f.a))}</p></details>`).join('')}</div></div>` : ''}
+    ${p.page ? `<div class="p-sec"><a class="btn line" href="${lang}/projects/${esc(p.slug)}/" data-track="guide">${esc(t('guide'))}</a></div>` : ''}
     ${p.note ? `<p class="fine">${esc(L(p.note))}</p>` : ''}
     <p class="fine">${esc(t({ developer: 'verifiedDev', owner: 'verifiedOwner' }[p.sourceType] || 'verified')(fmtDate(p.verifiedOn)))}</p>
   </div><aside><div data-quiz-slot="project"></div></aside></div></section>

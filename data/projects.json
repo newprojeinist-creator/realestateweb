@@ -2,6 +2,504 @@
  "_about": "Project data for the NEWPROJEINIST site. Every fact comes from the live site (newprojeist.com) as read on verifiedOn. priceFromUsd is only set where the live site shows one consistent figure. Use status 'conflict' when sources disagree; the site then shows 'Contact us for latest prices and availability'. Set published to false to hide a project. Updated 2026-12-14 with summaries, transport, amenities, plans, galleries and map links from the live site.",
  "projects": [
   {
+   "slug": "basak-evleri-gunesli",
+   "name": {
+    "en": "Başak Evleri Güneşli",
+    "ar": "باشاك افلاري جونيشلي"
+   },
+   "category": "mixed",
+   "district": {
+    "en": "Güneşli, Bağcılar",
+    "ar": "جونيشلي، باغجلار"
+   },
+   "side": "european",
+   "units": {
+    "en": "619 apartments and 19 shops in 6 blocks",
+    "ar": "619 شقة و19 محلاً تجارياً في 6 مبانٍ"
+   },
+   "sizes": [
+    [
+     "1+1",
+     "78 m²"
+    ],
+    [
+     "2+1",
+     "98–137 m²"
+    ],
+    [
+     "3+1",
+     "160 m²"
+    ],
+    [
+     "3+1 garden",
+     "218.58 m²"
+    ],
+    [
+     "3+2 duplex",
+     "248.47 m²"
+    ]
+   ],
+   "priceFromUsd": 250000,
+   "priceLabel": {
+    "en": "2+1, cash price from",
+    "ar": "شقة 2+1 نقداً من"
+   },
+   "priceStatus": "listed",
+   "payment": {
+    "en": "Cash in USD, or 40% down and up to 36 months in lira",
+    "ar": "نقداً بالدولار، أو دفعة أولى 40% وأقساط حتى 36 شهراً بالليرة"
+   },
+   "priceRange": {
+    "en": "A 2+1 of 98 m² is USD 250,000 cash and a 3+1 of 160 m² is USD 385,000 cash. The offer includes no title deed fee, no valuation fee and 1% VAT. These are the November 2026 offers, so ask us for today's price and the available units.",
+    "ar": "سعر الشقة 2+1 بمساحة 98 م² هو 250,000 دولار نقداً، وسعر الشقة 3+1 بمساحة 160 م² هو 385,000 دولار نقداً. يشمل العرض الإعفاء من رسوم الطابو ومن رسوم التقييم العقاري، وضريبة القيمة المضافة 1%. هذه عروض نوفمبر 2026، لذلك اسألنا عن سعر اليوم والوحدات المتاحة."
+   },
+   "paymentPlans": [
+    {
+     "currency": {
+      "en": "Cash offers in US dollars (November 2026)",
+      "ar": "العروض النقدية بالدولار (نوفمبر 2026)"
+     },
+     "rows": [
+      {
+       "term": {
+        "en": "2+1, 98 m²",
+        "ar": "2+1 بمساحة 98 م²"
+       },
+       "detail": {
+        "en": "USD 250,000",
+        "ar": "250,000 دولار"
+       }
+      },
+      {
+       "term": {
+        "en": "3+1, 160 m²",
+        "ar": "3+1 بمساحة 160 م²"
+       },
+       "detail": {
+        "en": "USD 385,000",
+        "ar": "385,000 دولار"
+       }
+      },
+      {
+       "term": {
+        "en": "Two units together: 1+1 and 2+1",
+        "ar": "وحدتان معاً: 1+1 و2+1"
+       },
+       "detail": {
+        "en": "USD 420,000",
+        "ar": "420,000 دولار"
+       }
+      },
+      {
+       "term": {
+        "en": "Two garden-floor 2+1 units",
+        "ar": "وحدتان 2+1 في الطابق الأرضي مع حديقة"
+       },
+       "detail": {
+        "en": "USD 460,000",
+        "ar": "460,000 دولار"
+       }
+      },
+      {
+       "term": {
+        "en": "Two 2+1 units",
+        "ar": "وحدتان 2+1"
+       },
+       "detail": {
+        "en": "USD 485,000",
+        "ar": "485,000 دولار"
+       }
+      }
+     ]
+    },
+    {
+     "currency": {
+      "en": "Instalments in Turkish lira (2+1 offer)",
+      "ar": "التقسيط بالليرة التركية (عرض 2+1)"
+     },
+     "rows": [
+      {
+       "term": {
+        "en": "Down payment",
+        "ar": "الدفعة الأولى"
+       },
+       "detail": {
+        "en": "40%",
+        "ar": "40%"
+       }
+      },
+      {
+       "term": {
+        "en": "Remaining 60%",
+        "ar": "المتبقي 60%"
+       },
+       "detail": {
+        "en": "Up to 36 months",
+        "ar": "حتى 36 شهراً"
+       }
+      }
+     ]
+    }
+   ],
+   "delivery": {
+    "en": "Under construction. Ask us for the handover date",
+    "ar": "قيد الإنشاء. اسألنا عن موعد التسليم"
+   },
+   "deliveryStatus": "under-construction",
+   "source": "owner's Drive folder: project text (31 October 2026), catalogue (30 September), cash and instalment offers (20 November 2026), drone video of the site (14 December 2026)",
+   "sourceType": "owner",
+   "verifiedOn": "2026-12-23",
+   "featured": true,
+   "published": true,
+   "image": "assets/img/basak-evleri-gunesli.webp",
+   "heroImage": "assets/img/basak-evleri-gunesli-2.webp",
+   "imageSource": "project files supplied by the owner",
+   "imageNote": "renders, with company logos removed; images 22 and 23 are drone frames of the site, 14 December 2026",
+   "page": true,
+   "summary": {
+    "en": "A complex of 6 blocks in Güneşli, Bağcılar, with 1+1 to 3+1 apartments, garden homes and duplexes, an indoor pool and shops. The metro is 5 minutes away.",
+    "ar": "مجمع سكني من 6 مبانٍ في جونيشلي، باغجلار. يضم شققاً من 1+1 إلى 3+1 وشققاً بحديقة ودوبلكس، مع مسبح داخلي ومحلات تجارية. المترو على بعد 5 دقائق."
+   },
+   "location": {
+    "en": "Güneşli, Bağcılar · European side",
+    "ar": "جونيشلي، باغجلار · الجانب الأوروبي"
+   },
+   "nearby": {
+    "en": [
+     "Erdem Hospital: 3 minutes",
+     "Metro station: 5 minutes",
+     "ArenaPark shopping mall: 6 minutes",
+     "212 shopping mall: 7 minutes",
+     "Altınbaş University: 8 minutes",
+     "Mall of Istanbul: 12 minutes",
+     "TEM highway: 12 minutes",
+     "Atatürk Olympic Stadium: 15 minutes",
+     "Istanbul Airport: 25 to 40 minutes, depending on traffic"
+    ],
+    "ar": [
+     "مستشفى إرديم: 3 دقائق",
+     "محطة المترو: 5 دقائق",
+     "مول أرينا بارك: 6 دقائق",
+     "مول 212: 7 دقائق",
+     "جامعة ألتن باش: 8 دقائق",
+     "مول أوف إسطنبول: 12 دقيقة",
+     "طريق TEM السريع: 12 دقيقة",
+     "ملعب أتاتورك الأولمبي: 15 دقيقة",
+     "مطار إسطنبول: من 25 إلى 40 دقيقة حسب حركة المرور"
+    ]
+   },
+   "amenities": {
+    "en": [
+     "Indoor swimming pool",
+     "Fitness centre",
+     "Turkish bath, sauna and changing rooms",
+     "Children's playgrounds",
+     "Walking paths and landscaped gardens",
+     "Decorative pools and fountains",
+     "Library",
+     "Games room, table tennis and billiards",
+     "Lounge and sitting areas",
+     "Meeting room",
+     "Indoor car park",
+     "Electric car charging",
+     "19 shops in the project"
+    ],
+    "ar": [
+     "مسبح داخلي",
+     "مركز لياقة بدنية",
+     "حمام تركي وساونا وغرف تبديل ملابس",
+     "مناطق ألعاب للأطفال",
+     "مسارات للمشي وحدائق منسقة",
+     "أحواض مائية ونوافير للزينة",
+     "مكتبة",
+     "غرفة ألعاب وتنس طاولة وبلياردو",
+     "صالات جلوس واستراحة",
+     "غرفة اجتماعات",
+     "موقف سيارات مغلق",
+     "شحن للسيارات الكهربائية",
+     "19 محلاً تجارياً داخل المشروع"
+    ]
+   },
+   "highlights": {
+    "en": [
+     "16,000 m² of land",
+     "5,300 m² of green space",
+     "90,000 m² of construction",
+     "6 blocks",
+     "Title deed ready",
+     "Garden-floor apartments",
+     "3+2 duplexes"
+    ],
+    "ar": [
+     "أرض بمساحة 16,000 م²",
+     "5,300 م² مساحات خضراء",
+     "90,000 م² مساحة إنشائية",
+     "6 مبانٍ",
+     "الطابو جاهز",
+     "شقق أرضية بحديقة",
+     "دوبلكس 3+2"
+    ]
+   },
+   "gallery": [
+    "assets/img/basak-evleri-gunesli-2.webp",
+    "assets/img/basak-evleri-gunesli-3.webp",
+    "assets/img/basak-evleri-gunesli-4.webp",
+    "assets/img/basak-evleri-gunesli-5.webp",
+    "assets/img/basak-evleri-gunesli-6.webp",
+    "assets/img/basak-evleri-gunesli-7.webp",
+    "assets/img/basak-evleri-gunesli-8.webp",
+    "assets/img/basak-evleri-gunesli-9.webp",
+    "assets/img/basak-evleri-gunesli-10.webp",
+    "assets/img/basak-evleri-gunesli-11.webp",
+    "assets/img/basak-evleri-gunesli-12.webp",
+    "assets/img/basak-evleri-gunesli-13.webp",
+    "assets/img/basak-evleri-gunesli-14.webp",
+    "assets/img/basak-evleri-gunesli-15.webp",
+    "assets/img/basak-evleri-gunesli-16.webp",
+    "assets/img/basak-evleri-gunesli-17.webp",
+    "assets/img/basak-evleri-gunesli-18.webp",
+    "assets/img/basak-evleri-gunesli-19.webp",
+    "assets/img/basak-evleri-gunesli-20.webp",
+    "assets/img/basak-evleri-gunesli-21.webp",
+    "assets/img/basak-evleri-gunesli-22.webp",
+    "assets/img/basak-evleri-gunesli-23.webp"
+   ],
+   "plans": [
+    {
+     "src": "assets/img/basak-evleri-gunesli-plan-1.webp",
+     "label": {
+      "en": "1+1 · 47.46 m² net / 78.35 m² gross",
+      "ar": "1+1 · 47.46 م² صافي / 78.35 م² إجمالي"
+     }
+    },
+    {
+     "src": "assets/img/basak-evleri-gunesli-plan-2.webp",
+     "label": {
+      "en": "2+1 · 68.27 m² net / 109.90 m² gross",
+      "ar": "2+1 · 68.27 م² صافي / 109.90 م² إجمالي"
+     }
+    },
+    {
+     "src": "assets/img/basak-evleri-gunesli-plan-3.webp",
+     "label": {
+      "en": "2+1 · 85.79 m² net / 137 m² gross",
+      "ar": "2+1 · 85.79 م² صافي / 137 م² إجمالي"
+     }
+    },
+    {
+     "src": "assets/img/basak-evleri-gunesli-plan-4.webp",
+     "label": {
+      "en": "3+2 duplex · 158.18 m² net / 248.47 m² gross",
+      "ar": "دوبلكس 3+2 · 158.18 م² صافي / 248.47 م² إجمالي"
+     }
+    },
+    {
+     "src": "assets/img/basak-evleri-gunesli-plan-5.webp",
+     "label": {
+      "en": "3+1 with garden · 108.55 m² net / 218.58 m² gross",
+      "ar": "3+1 مع حديقة · 108.55 م² صافي / 218.58 م² إجمالي"
+     }
+    }
+   ],
+   "map": "https://www.google.com/maps/search/?api=1&query=G%C3%BCne%C5%9Fli+Mahallesi+Ba%C4%9Fc%C4%B1lar+Istanbul",
+   "catalog": [
+    {
+     "label": {
+      "en": "Arabic brochure (PDF)",
+      "ar": "البروشور بالعربية (PDF)"
+     },
+     "url": "assets/docs/basak-evleri-gunesli-brochure-ar.pdf"
+    },
+    {
+     "label": {
+      "en": "English brochure (PDF)",
+      "ar": "البروشور بالإنجليزية (PDF)"
+     },
+     "url": "assets/docs/basak-evleri-gunesli-brochure-en.pdf"
+    }
+   ],
+   "note": {
+    "en": "The exterior and interior images are 3D renders and the greenery around the buildings is illustrative. The last two images are real drone views of the site from 14 December 2026. Sizes are gross sales areas, and the final areas are those in the contract.",
+    "ar": "صور المباني والشقق تصاميم ثلاثية الأبعاد، والمساحات الخضراء المحيطة بالمباني فيها توضيحية. آخر صورتين حقيقيتان من تصوير جوي للموقع بتاريخ 14 ديسمبر 2026. المساحات المذكورة إجمالية (مساحة البيع)، والمساحة النهائية هي المكتوبة في العقد."
+   },
+   "captions": [
+    {
+     "en": "Aerial render of the six blocks around the garden",
+     "ar": "منظر جوي للمباني الستة حول الحديقة"
+    },
+    {
+     "en": "Street front of the apartment blocks",
+     "ar": "واجهة المباني السكنية على الشارع"
+    },
+    {
+     "en": "Main entrance side of the complex",
+     "ar": "جهة المدخل الرئيسي للمجمع"
+    },
+    {
+     "en": "Walkway between the blocks",
+     "ar": "ممر المشي بين المباني"
+    },
+    {
+     "en": "Inner courtyard and children's playground",
+     "ar": "الساحة الداخلية ومنطقة ألعاب الأطفال"
+    },
+    {
+     "en": "Garden and blocks from the courtyard",
+     "ar": "الحديقة والمباني من الساحة الداخلية"
+    },
+    {
+     "en": "Landscaped garden with seating",
+     "ar": "حديقة منسقة مع جلسات"
+    },
+    {
+     "en": "Second aerial render of the complex",
+     "ar": "منظر جوي ثانٍ للمجمع"
+    },
+    {
+     "en": "Garden pergola and walking path",
+     "ar": "جلسة خشبية وممر في الحديقة"
+    },
+    {
+     "en": "Sitting area by the decorative pool",
+     "ar": "جلسة بجانب الحوض المائي"
+    },
+    {
+     "en": "Terrace of a garden-floor apartment",
+     "ar": "تراس شقة أرضية بحديقة"
+    },
+    {
+     "en": "Shops on the street side",
+     "ar": "المحلات التجارية على الشارع"
+    },
+    {
+     "en": "Living room of the sample apartment",
+     "ar": "غرفة الجلوس في الشقة النموذجية"
+    },
+    {
+     "en": "Dining area",
+     "ar": "ركن الطعام"
+    },
+    {
+     "en": "Kitchen",
+     "ar": "المطبخ"
+    },
+    {
+     "en": "Main bedroom",
+     "ar": "غرفة النوم الرئيسية"
+    },
+    {
+     "en": "Second bedroom with a desk",
+     "ar": "غرفة نوم ثانية مع مكتب"
+    },
+    {
+     "en": "Children's bedroom",
+     "ar": "غرفة نوم للأطفال"
+    },
+    {
+     "en": "Bathroom with a laundry space",
+     "ar": "حمام مع مكان للغسالة"
+    },
+    {
+     "en": "Bathroom with a shower",
+     "ar": "حمام مع كابينة دش"
+    },
+    {
+     "en": "Apartment hallway",
+     "ar": "ممر الشقة"
+    },
+    {
+     "en": "Construction progress, 14 December 2026",
+     "ar": "تقدم البناء، 14 ديسمبر 2026"
+    },
+    {
+     "en": "The site and its neighbourhood, 14 December 2026",
+     "ar": "الموقع والحي المحيط به، 14 ديسمبر 2026"
+    }
+   ],
+   "faq": [
+    {
+     "q": {
+      "en": "Where is Başak Evleri Güneşli?",
+      "ar": "أين يقع مشروع باشاك افلاري جونيشلي؟"
+     },
+     "a": {
+      "en": "It is in the Güneşli neighbourhood of Bağcılar, on the European side of Istanbul. The metro station is about 5 minutes away and Mall of Istanbul about 12 minutes.",
+      "ar": "يقع في حي جونيشلي التابع لمنطقة باغجلار في الجانب الأوروبي من إسطنبول. تبعد محطة المترو نحو 5 دقائق، ومول أوف إسطنبول نحو 12 دقيقة."
+     }
+    },
+    {
+     "q": {
+      "en": "How much do the apartments cost?",
+      "ar": "كم أسعار الشقق في باشاك افلاري جونيشلي؟"
+     },
+     "a": {
+      "en": "In the November 2026 cash offers, a 2+1 of 98 m² is USD 250,000 and a 3+1 of 160 m² is USD 385,000. Prices change, so ask us for today's price before you decide.",
+      "ar": "في العروض النقدية لشهر نوفمبر 2026، سعر الشقة 2+1 بمساحة 98 م² هو 250,000 دولار، وسعر الشقة 3+1 بمساحة 160 م² هو 385,000 دولار. الأسعار تتغير، لذلك اطلب منا سعر اليوم قبل القرار."
+     }
+    },
+    {
+     "q": {
+      "en": "Can I pay in instalments?",
+      "ar": "هل يوجد تقسيط؟"
+     },
+     "a": {
+      "en": "Yes. The current 2+1 instalment offer is in Turkish lira: 40% down, then up to 36 months. We confirm the terms for the unit you choose.",
+      "ar": "نعم. عرض التقسيط الحالي لشقق 2+1 بالليرة التركية: دفعة أولى 40% ثم أقساط حتى 36 شهراً. نؤكد لك الشروط للوحدة التي تختارها."
+     }
+    },
+    {
+     "q": {
+      "en": "Is the project ready to move in?",
+      "ar": "هل المشروع جاهز للسكن؟"
+     },
+     "a": {
+      "en": "No, it is under construction. In the drone footage of 14 December 2026 the concrete frames of the blocks are standing and wall work has started on the lower floors. Ask us for the current handover date.",
+      "ar": "لا، المشروع قيد الإنشاء. يظهر في التصوير الجوي بتاريخ 14 ديسمبر 2026 الهيكل الخرساني للمباني قائماً، مع بدء أعمال الجدران في الطوابق السفلية. اسألنا عن موعد التسليم الحالي."
+     }
+    },
+    {
+     "q": {
+      "en": "Is the title deed ready?",
+      "ar": "هل الطابو جاهز؟"
+     },
+     "a": {
+      "en": "Yes, the sales offers state that the title deed is ready. We go through the deed details and the contract with you before any payment.",
+      "ar": "نعم، الطابو جاهز بحسب عروض البيع. نراجع معك تفاصيل الطابو والعقد قبل أي دفعة."
+     }
+    },
+    {
+     "q": {
+      "en": "Can I apply for Turkish citizenship by buying here?",
+      "ar": "هل يمكن التقديم على الجنسية التركية عند الشراء في المشروع؟"
+     },
+     "a": {
+      "en": "The sales offers describe the project as suitable for citizenship. The law requires property worth at least USD 400,000 and a commitment not to sell for 3 years, and one or more properties can count. The decision is made by the Turkish authorities, so check your case with a lawyer before you pay.",
+      "ar": "تذكر عروض البيع أن المشروع مناسب لطلب الجنسية. يشترط القانون عقاراً بقيمة 400,000 دولار على الأقل مع التعهد بعدم البيع لمدة 3 سنوات، ويمكن جمع أكثر من عقار. القرار بيد الجهات التركية الرسمية، لذلك راجع حالتك مع محامٍ قبل الدفع."
+     }
+    },
+    {
+     "q": {
+      "en": "What sizes are available?",
+      "ar": "ما مساحات الشقق المتوفرة؟"
+     },
+     "a": {
+      "en": "By gross sales area, 1+1 apartments are about 78 m², 2+1 from 98 to 137 m², and 3+1 160 m². There are also garden homes and duplexes of up to about 248 m². Net areas are smaller and are shown on each floor plan.",
+      "ar": "بحسب المساحة الإجمالية للبيع: شقق 1+1 نحو 78 م²، وشقق 2+1 من 98 إلى 137 م²، وشقق 3+1 بمساحة 160 م². وتوجد أيضاً شقق بحديقة ودوبلكس حتى نحو 248 م². المساحة الصافية أصغر، وهي مكتوبة على كل مخطط."
+     }
+    },
+    {
+     "q": {
+      "en": "What facilities does the complex have?",
+      "ar": "ما المرافق الموجودة في المجمع؟"
+     },
+     "a": {
+      "en": "An indoor pool, fitness centre, Turkish bath and sauna, playgrounds, a library, games and meeting rooms, an indoor car park, electric car charging and 19 shops, around 5,300 m² of green space.",
+      "ar": "مسبح داخلي ومركز لياقة وحمام تركي وساونا ومناطق ألعاب للأطفال ومكتبة وغرفة ألعاب وغرفة اجتماعات وموقف سيارات مغلق وشحن للسيارات الكهربائية و19 محلاً تجارياً، حول مساحات خضراء تبلغ 5,300 م²."
+     }
+    }
+   ]
+  },
+  {
    "slug": "kayasehir-basaksehir",
    "name": "RUYS Başakşehir",
    "label": {
