@@ -137,6 +137,72 @@
   to = "/sitemap.xml"
   status = 301
 
+# Arabic project pages of the previous site that Google still lists (Search Console, 23 December 2026)
+[[redirects]]
+  from = "/%D8%A8%D9%87%D8%AC%D8%A9%D9%83%D9%86%D8%AA-%D8%AA%D9%8A%D9%85-%D9%83%D8%AA%D8%A7%D9%84%D9%88%D8%AC-%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A-%D9%81%D9%8A/*"
+  to = "/ar/projects/bahcekent-tim/"
+  status = 301
+
+[[redirects]]
+  from = "/mostar-is-ikitelli-commercial-ar/*"
+  to = "/ar/projects/mostar-is-ikitelli/"
+  status = 301
+
+[[redirects]]
+  from = "/%D8%A8%D8%A7%D8%B1%D9%83%D9%88%D8%A7%D9%8A-%D8%A8%D9%8A%D9%84%D9%8A%D9%83-%D8%AF%D9%88%D8%B2%D9%88-%D8%B4%D9%82%D9%82-%D9%81%D9%8A-%D8%B9%D8%AF%D9%86%D8%A7%D9%86-%D9%82%D9%87%D9%88%D8%AC%D9%8A/*"
+  to = "/ar/projects/parkway-beylikduzu/"
+  status = 301
+
+[[redirects]]
+  from = "/%D8%B4%D9%82%D9%82-%D8%B9%D8%A7%D8%A6%D9%84%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A5%D8%B3%D8%A8%D8%A7%D8%B1%D8%AA%D8%A7%D9%83%D9%88%D9%84%D9%87-%D9%82%D8%B1%D8%A8-%D8%A8%D9%87%D8%AC%D8%A9-%D8%B4%D9%87%D9%8A/*"
+  to = "/ar/projects/bizim-evler-12/"
+  status = 301
+
+[[redirects]]
+  from = "/%D8%B3%D9%83%D9%86-%D8%B9%D8%A7%D8%A6%D9%84%D9%8A-%D9%81%D9%8A-%D9%83%D8%A7%D9%8A%D8%A7%D8%A8%D8%A7%D8%B4%D9%8A-%D8%A8%D8%A7%D8%B4%D8%A7%D9%83-%D8%B4%D9%87%D9%8A%D8%B1/*"
+  to = "/ar/projects/lilium-bahce-kayabasi/"
+  status = 301
+
+[[redirects]]
+  from = "/atasehir-residence-details/*"
+  to = "/ar/projects/city-modern-atasehir/"
+  status = 301
+
+[[redirects]]
+  from = "/basaksehir-residences-details/*"
+  to = "/ar/projects/ebruli-basaksehir/"
+  status = 301
+
+[[redirects]]
+  from = "/zeytinburnu-residences-details/*"
+  to = "/ar/projects/luxera-topkapi/"
+  status = 301
+
+[[redirects]]
+  from = "/maslak-apartments-details/*"
+  to = "/ar/projects/rams-park-house-maslak/"
+  status = 301
+
+[[redirects]]
+  from = "/maslak-residence-details/*"
+  to = "/ar/projects/etro-residences-maslak/"
+  status = 301
+
+[[redirects]]
+  from = "/residences-near-bahcesehir-details/*"
+  to = "/ar/projects/bizim-evler-12/"
+  status = 301
+
+[[redirects]]
+  from = "/kartal-coastal-residences-details/*"
+  to = "/ar/projects/kuzey-adalar-kartal/"
+  status = 301
+
+[[redirects]]
+  from = "/residences-near-marina-details/*"
+  to = "/ar/projects/marina-residence-beylikduzu/"
+  status = 301
+
 [[headers]]
   for = "/assets/*"
   [headers.values]
