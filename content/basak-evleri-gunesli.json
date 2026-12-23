@@ -1,8 +1,18 @@
 {
   "published": "2026-12-23",
   "modified": "2026-12-23",
-  "alternateNames": ["Başak Evleri Güneşli", "Basak Evleri Gunesli", "باشاك افلاري جونيشلي", "باشاك إفلري غونشلي"],
-  "address": { "street": "Güneşli Mahallesi", "locality": "Bağcılar", "region": "İstanbul", "country": "TR" },
+  "alternateNames": [
+    "Başak Evleri Güneşli",
+    "Basak Evleri Gunesli",
+    "باشاك افلاري جونيشلي",
+    "باشاك إفلري غونشلي"
+  ],
+  "address": {
+    "street": "Güneşli Mahallesi",
+    "locality": "Bağcılar",
+    "region": "İstanbul",
+    "country": "TR"
+  },
   "units": 619,
   "ar": {
     "title": "باشاك افلاري جونيشلي إسطنبول | أسعار الشقق والمخططات",
@@ -19,10 +29,22 @@
     "progress": "المشروع قيد الإنشاء. يُظهر تصوير جوي للموقع بتاريخ 14 ديسمبر 2026 الهيكل الخرساني للمباني قائماً، مع بدء أعمال الجدران في الطوابق السفلية. يبدأ تسليم الشقق في مايو 2027.",
     "fitHead": "لمن يناسب هذا المشروع؟",
     "fit": [
-      ["للعائلات", "شقق 2+1 و3+1، ومناطق لعب وحديقة داخل المجمع، ومستشفى على بعد 3 دقائق."],
-      ["لمن يعمل أو يدرس في غرب إسطنبول", "المترو على بعد 5 دقائق، وجامعة ألتن باش على بعد 8 دقائق."],
-      ["لمن يشتري قبل التسليم", "سعر نقدي معلن بالدولار، أو تقسيط بالليرة حتى 36 شهراً. يبدأ التسليم في مايو 2027."],
-      ["قد لا يناسبك", "إذا كنت تريد الانتقال فوراً، فاطلب منا قائمة بالمشاريع الجاهزة للسكن."]
+      [
+        "للعائلات",
+        "شقق 2+1 و3+1، ومناطق لعب وحديقة داخل المجمع، ومستشفى على بعد 3 دقائق."
+      ],
+      [
+        "لمن يعمل أو يدرس في غرب إسطنبول",
+        "المترو على بعد 5 دقائق، وجامعة ألتن باش على بعد 8 دقائق."
+      ],
+      [
+        "لمن يشتري قبل التسليم",
+        "سعر نقدي معلن بالدولار، أو تقسيط بالليرة حتى 36 شهراً. يبدأ التسليم في مايو 2027."
+      ],
+      [
+        "قد لا يناسبك",
+        "إذا كنت تريد الانتقال فوراً، فاطلب منا قائمة بالمشاريع الجاهزة للسكن."
+      ]
     ],
     "citizenHead": "الجنسية التركية عند الشراء",
     "citizen": [
@@ -30,7 +52,9 @@
       "العبرة بالقيمة المقبولة رسمياً، والقرار بيد الجهات التركية المختصة. ننسق لك استشارة قانونية لمراجعة حالتك قبل أن تدفع أي مبلغ."
     ],
     "ctaHead": "اطلب سعر اليوم والوحدات المتاحة",
-    "cta": "أرسل لنا نوع الشقة وميزانيتك على واتساب، ونرد عليك بالوحدات المتاحة وأسعارها وخطة الدفع. نرد عادةً خلال يوم عمل واحد."
+    "cta": "أرسل لنا نوع الشقة وميزانيتك على واتساب، ونرد عليك بالوحدات المتاحة وأسعارها وخطة الدفع. نرد عادةً خلال يوم عمل واحد.",
+    "priceFact": "250,000 دولار نقداً (2+1)",
+    "deed": "جاهز"
   },
   "en": {
     "title": "Başak Evleri Güneşli, Istanbul | Prices and Floor Plans",
@@ -47,10 +71,22 @@
     "progress": "The project is under construction. Drone footage of the site from 14 December 2026 shows the concrete frames of the blocks standing and wall work started on the lower floors. Handover of the apartments starts in May 2027.",
     "fitHead": "Who does this project suit?",
     "fit": [
-      ["Families", "2+1 and 3+1 apartments, playgrounds and a garden inside the complex, and a hospital 3 minutes away."],
-      ["People working or studying in western Istanbul", "The metro is 5 minutes away and Altınbaş University 8 minutes."],
-      ["Buyers happy to buy before handover", "A published cash price in dollars, or lira instalments over up to 36 months. Handover starts in May 2027."],
-      ["It may not suit you", "If you want to move in straight away, ask us for a list of projects that are ready."]
+      [
+        "Families",
+        "2+1 and 3+1 apartments, playgrounds and a garden inside the complex, and a hospital 3 minutes away."
+      ],
+      [
+        "People working or studying in western Istanbul",
+        "The metro is 5 minutes away and Altınbaş University 8 minutes."
+      ],
+      [
+        "Buyers happy to buy before handover",
+        "A published cash price in dollars, or lira instalments over up to 36 months. Handover starts in May 2027."
+      ],
+      [
+        "It may not suit you",
+        "If you want to move in straight away, ask us for a list of projects that are ready."
+      ]
     ],
     "citizenHead": "Turkish citizenship when you buy",
     "citizen": [
@@ -58,6 +94,8 @@
       "What counts is the officially accepted value, and the decision belongs to the Turkish authorities. We arrange a legal consultation to review your case before you pay anything."
     ],
     "ctaHead": "Ask for today's price and available units",
-    "cta": "Send us the apartment type and your budget on WhatsApp. We reply with available units, prices and the payment plan, usually within one business day."
+    "cta": "Send us the apartment type and your budget on WhatsApp. We reply with available units, prices and the payment plan, usually within one business day.",
+    "priceFact": "USD 250,000 cash (2+1)",
+    "deed": "Ready"
   }
 }

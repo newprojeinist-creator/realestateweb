@@ -16,6 +16,127 @@
   to = "/?lang=ar#privacy"
   status = 301
 
+# Other pages of the previous site, so old Google results and shared links still work
+[[redirects]]
+  from = "/en/basaksehir-residences-property/*"
+  to = "/en/projects/ebruli-basaksehir/"
+  status = 301
+
+[[redirects]]
+  from = "/en/maslak-residence-property/*"
+  to = "/en/projects/etro-residences-maslak/"
+  status = 301
+
+[[redirects]]
+  from = "/en/maslak-apartments-property/*"
+  to = "/en/projects/rams-park-house-maslak/"
+  status = 301
+
+[[redirects]]
+  from = "/en/atasehir-residence-property/*"
+  to = "/en/projects/city-modern-atasehir/"
+  status = 301
+
+[[redirects]]
+  from = "/en/kartal-coastal-residences-property/*"
+  to = "/en/projects/kuzey-adalar-kartal/"
+  status = 301
+
+[[redirects]]
+  from = "/en/family-apartments-in-ispartakule-near-bahcesehir/*"
+  to = "/en/projects/bizim-evler-12/"
+  status = 301
+
+[[redirects]]
+  from = "/en/residences-near-bahcesehir-property/*"
+  to = "/en/projects/bizim-evler-12/"
+  status = 301
+
+[[redirects]]
+  from = "/en/residences-near-marina-property/*"
+  to = "/en/projects/marina-residence-beylikduzu/"
+  status = 301
+
+[[redirects]]
+  from = "/en/zeytinburnu-residences-property/*"
+  to = "/en/projects/luxera-topkapi/"
+  status = 301
+
+[[redirects]]
+  from = "/en/family-apartments-and-villas-in-kayabasi-basaksehir/*"
+  to = "/en/projects/lilium-bahce-kayabasi/"
+  status = 301
+
+[[redirects]]
+  from = "/en/parkway-beylikduzu-apartments-in-adnan-kahveci/*"
+  to = "/en/projects/parkway-beylikduzu/"
+  status = 301
+
+[[redirects]]
+  from = "/en/mostar-is-ikitelli-commercial/*"
+  to = "/en/projects/mostar-is-ikitelli/"
+  status = 301
+
+[[redirects]]
+  from = "/en/bahcekent-tim-commercial-project-esenyurt-catalog/*"
+  to = "/en/projects/bahcekent-tim/"
+  status = 301
+
+[[redirects]]
+  from = "/en/projects-en/*"
+  to = "/en/projects/"
+  status = 301
+
+[[redirects]]
+  from = "/projects/*"
+  to = "/ar/projects/"
+  status = 301
+
+[[redirects]]
+  from = "/en/apartment-layouts-en/*"
+  to = "/en/projects/"
+  status = 301
+
+[[redirects]]
+  from = "/apartment-layouts/*"
+  to = "/ar/projects/"
+  status = 301
+
+[[redirects]]
+  from = "/en/home-en/*"
+  to = "/?lang=en"
+  status = 301
+
+[[redirects]]
+  from = "/en/about/*"
+  to = "/?lang=en#why"
+  status = 301
+
+[[redirects]]
+  from = "/about-ar/*"
+  to = "/?lang=ar#why"
+  status = 301
+
+[[redirects]]
+  from = "/en/contact-en/*"
+  to = "/?lang=en#contact"
+  status = 301
+
+[[redirects]]
+  from = "/contact/*"
+  to = "/?lang=ar#contact"
+  status = 301
+
+[[redirects]]
+  from = "/privacy-policy-ar/*"
+  to = "/?lang=ar#privacy"
+  status = 301
+
+[[redirects]]
+  from = "/sitemap_index.xml"
+  to = "/sitemap.xml"
+  status = 301
+
 [[headers]]
   for = "/assets/*"
   [headers.values]

@@ -1,6 +1,6 @@
 import { validate, dedupeKey } from './validate.mjs';
 
-const WA = '905369220402', PHONE = '+90 536 922 0402', EMAIL = 'info@newprojeinist.com';
+const WA = '905369220402', PHONE = '+90 536 922 0402';
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -49,7 +49,7 @@ const T = {
     steps: [['حدّد احتياجك', 'المنطقة ونوع العقار والميزانية والمخطط المناسب. يكفي أن تجيب عن 3 أسئلة.'], ['قارن الخيارات', 'نرسل لك قائمة مختصرة بالمشاريع وأسعارها وخطط الدفع، لتقارن براحتك.'], ['استفسر وزُر المشروع', 'نجيب عن أسئلتك وننسق زيارة الموقع حين تكون جاهزاً.']],
     stepBtn: 'ابدأ الآن',
     faq: [['هل أحتاج أن أكون في إسطنبول؟', 'لا. نقارن لك المشاريع ونرسل الأسعار والتفاصيل على واتساب، وتزور المشاريع التي اخترتها عندما تكون جاهزاً.'], ['هل الأسعار المعروضة نهائية؟', 'لا. الأسعار والتوفر وشروط البيع تتغير، والمعلومات المنشورة للمقارنة فقط. لذلك نرسل لك أسعار اليوم قبل أي قرار.'], ['هل تساعدون في الإجراءات القانونية وسند الملكية؟', 'نعم. ننسق الاستشارة القانونية والترجمة وتصديق الوثائق، ونتابع معك سند الملكية (الطابو) وخدمات ما بعد البيع.'], ['هل يمكنني التحدث بالعربية؟', 'نعم، نتواصل معك بالعربية أو الإنجليزية.'], ['كم يستغرق الرد؟', 'نرد عادةً خلال يوم عمل واحد.']],
-    office: 'المكتب', officeV: 'إسطنبول، باشاك شهير، مجمع بارك مافيرا 1، T1 رقم 15BJ', phoneL: 'الهاتف وواتساب', emailL: 'البريد الإلكتروني', reply: 'نرد عادةً خلال يوم عمل واحد'
+    office: 'المكتب', officeV: 'إسطنبول، باشاك شهير، مجمع بارك مافيرا 1، T1 رقم 15BJ', phoneL: 'الهاتف وواتساب', reply: 'نرد عادةً خلال يوم عمل واحد'
   },
   en: {
     residential: 'Residential', commercial: 'Commercial', mixed: 'Residential + commercial', all: 'All', european: 'European side', asian: 'Asian side',
@@ -82,7 +82,7 @@ const T = {
     steps: [['Define your needs', 'Area, property type, budget and layout. Answering 3 questions is enough.'], ['Compare options', 'We send a shortlist of projects with prices and payment plans, so you can compare at your own pace.'], ['Inquire and visit', 'We answer your questions and arrange a site visit when you are ready.']],
     stepBtn: 'Start now',
     faq: [['Do I need to be in Istanbul?', 'No. We compare projects for you and send prices and details on WhatsApp, and you visit the ones you chose when you are ready.'], ['Are the prices shown final?', 'No. Prices, availability and sale terms change, and published information is for comparison only. That is why we send you today\'s prices before any decision.'], ['Do you help with legal steps and the title deed?', 'Yes. We coordinate legal consultation, translation and document attestation, and follow the title deed (tapu) and after-sales with you.'], ['Can I speak Arabic with you?', 'Yes, we talk with you in Arabic or English.'], ['How fast do you reply?', 'We usually reply within one business day.']],
-    office: 'Office', officeV: 'İstanbul, Başakşehir, Park Mavera 1 Site, T1 No 15BJ', phoneL: 'Phone and WhatsApp', emailL: 'Email', reply: 'Usually replies within one business day'
+    office: 'Office', officeV: 'İstanbul, Başakşehir, Park Mavera 1 Site, T1 No 15BJ', phoneL: 'Phone and WhatsApp', reply: 'Usually replies within one business day'
   }
 };
 const t = k => T[lang][k];
@@ -149,7 +149,7 @@ function renderStatic() {
   $('#steps').innerHTML = t('steps').map(([h, d], i) => `<li class="rv"><span class="num">${i + 1}</span><h3>${esc(h)}</h3><p>${esc(d)}</p>${i === 0 ? `<button class="btn black sm" type="button" data-quiz>${esc(t('stepBtn'))}</button>` : ''}</li>`).join('');
   $('#faq-list').innerHTML = t('faq').map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
   const ic = k => `<svg viewBox="0 0 24 24">${ICONS[k]}</svg>`;
-  $('#contact-lines').innerHTML = `<li>${ic('phone')}<span>${esc(t('phoneL'))}<b dir="ltr"><a href="tel:+905369220402">${PHONE}</a></b></span></li><li>${ic('mail')}<span>${esc(t('emailL'))}<b dir="ltr"><a href="mailto:${EMAIL}">${EMAIL}</a></b></span></li><li>${ic('visit')}<span>${esc(t('office'))}<b><a href="https://www.google.com/maps/search/?api=1&query=Park+Mavera+1+Ba%C5%9Fak%C5%9Fehir+Istanbul" target="_blank" rel="noopener">${esc(t('officeV'))}</a></b></span></li><li>${ic('clock')}<span>${esc(t('reply'))}</span></li>`;
+  $('#contact-lines').innerHTML = `<li>${ic('phone')}<span>${esc(t('phoneL'))}<b dir="ltr"><a href="tel:+905369220402">${PHONE}</a></b></span></li><li>${ic('visit')}<span>${esc(t('office'))}<b><a href="https://www.google.com/maps/search/?api=1&query=Park+Mavera+1+Ba%C5%9Fak%C5%9Fehir+Istanbul" target="_blank" rel="noopener">${esc(t('officeV'))}</a></b></span></li><li>${ic('clock')}<span>${esc(t('reply'))}</span></li>`;
   const ds = [...new Set(projects.map(p => L(p.district).split(/[،,]\s*/).pop()))];
   $('#marquee').innerHTML = [...ds, ...ds].map(d => `<span>${esc(d)}</span>`).join('');
   $('#spot-track').innerHTML = projects.filter(p => p.featured).map(p => `<a class="spot-card" href="#p-${esc(p.slug)}">${img(p.image, nm(p), '', true, SIZES.spot)}<div class="cap"><h3>${esc(nm(p))}</h3><span>${esc(L(p.district))}</span></div></a>`).join('');
@@ -273,7 +273,7 @@ function renderProject(p) {
       ${p.map ? `<a class="btn line" href="${esc(p.map)}" target="_blank" rel="noopener" data-track="map">${esc(t('openMap'))}</a>` : ''}</div>
     ${p.catalog ? `<div class="p-sec"><h2>${esc(t('catalog'))}</h2><div class="ctas">${p.catalog.map(c => `<a class="btn line" href="${esc(c.url)}" target="_blank" rel="noopener" data-track="catalog">${esc(L(c.label))}</a>`).join('')}</div></div>` : ''}
     ${p.faq ? `<div class="p-sec"><h2>${esc(t('faqH'))}</h2><div class="faq">${p.faq.map(f => `<details><summary>${esc(L(f.q))}</summary><p>${esc(L(f.a))}</p></details>`).join('')}</div></div>` : ''}
-    ${p.page ? `<div class="p-sec"><a class="btn line" href="${lang}/projects/${esc(p.slug)}/" data-track="guide">${esc(t('guide'))}</a></div>` : ''}
+    <div class="p-sec"><a class="btn line" href="${lang}/projects/${esc(p.slug)}/" data-track="guide">${esc(t('guide'))}</a></div>
     ${p.note ? `<p class="fine">${esc(L(p.note))}</p>` : ''}
     <p class="fine">${esc(t({ developer: 'verifiedDev', owner: 'verifiedOwner' }[p.sourceType] || 'verified')(fmtDate(p.verifiedOn)))}</p>
   </div><aside><div data-quiz-slot="project"></div></aside></div></section>
@@ -295,7 +295,7 @@ function route() {
   if (p) { Q.project = p.slug; renderProject(p); toTop(); document.title = `${nm(p).replace(/^\w/, c => c.toUpperCase())} · NEWPROJEINIST`; }
   else if (privacy) { Q.project = ''; toTop(); document.title = (lang === 'ar' ? 'سياسة الخصوصية' : 'Privacy policy') + ' · NEWPROJEINIST'; }
   else {
-    document.title = 'NEWPROJEINIST · ' + (lang === 'ar' ? 'عقارات إسطنبول' : 'Istanbul property');
+    document.title = lang === 'ar' ? 'شقق للبيع في إسطنبول | مشاريع عقارية وأسعار | NEWPROJEINIST' : 'Apartments for sale in Istanbul | Projects and prices | NEWPROJEINIST';
     if (wasAway) { Q.project = ''; requestAnimationFrame(() => { const el = h && h !== 'home' && document.getElementById(h); el ? (window.__lenis ? window.__lenis.scrollTo(el, { offset: -70, immediate: true }) : el.scrollIntoView()) : toTop(); }); }
     if (h === 'home') toTop();
   }
