@@ -2123,9 +2123,12 @@
      "on-request"
     ]
    ],
-   "priceFromUsd": null,
-   "priceStatus": "conflict",
-   "conflictNote": "Live list says price on request; detail page says about USD 376,000+. Unit range also differs (2+1–5+1 vs 2+1–4+1).",
+   "priceFromUsd": 350000,
+   "priceLabel": {
+    "en": "2+1 from",
+    "ar": "شقة 2+1 ابتداءً من"
+   },
+   "priceStatus": "listed",
    "payment": {
     "en": "Down payment and schedule shared on request",
     "ar": "تفاصيل الدفعة الأولى والجدول عند الطلب"
@@ -2135,8 +2138,8 @@
     "ar": "وحدات جاهزة لإعادة البيع، ويُتحقق من سند الملكية لكل وحدة"
    },
    "deliveryStatus": "completed",
-   "source": "https://newprojeist.com/en/residences-near-marina-property/",
-   "verifiedOn": "2026-12-14",
+   "source": "https://newprojeist.com/en/residences-near-marina-property/; starting prices from the owner's message, 2026-12-24",
+   "verifiedOn": "2026-12-24",
    "featured": false,
    "published": true,
    "image": "assets/img/marina-residence-beylikduzu.webp",
@@ -2151,9 +2154,59 @@
     "ar": "ياكوبلو، بيليك دوزو · قرب مارينا غرب إسطنبول"
    },
    "priceRange": {
-    "en": "Typical gross areas about 186–250 m². Current resale price shared on request.",
-    "ar": "المساحات الإجمالية المعتادة نحو 186–250 م². سعر إعادة البيع الحالي عند الطلب."
+    "en": "A 2+1 starts from USD 350,000, a 3+1 from USD 475,000 and a 4+1 from USD 600,000. The 5+1 price is on request. These homes are resales, so the price depends on the unit, its size and floor. Ask us for today's price and the available units.",
+    "ar": "يبدأ سعر الشقة 2+1 من 350,000 دولار، والشقة 3+1 من 475,000 دولار، والشقة 4+1 من 600,000 دولار. سعر الشقة 5+1 عند الطلب. هذه الوحدات إعادة بيع، لذلك يختلف السعر حسب الوحدة ومساحتها وطابقها. اسألنا عن سعر اليوم والوحدات المتاحة."
    },
+   "paymentPlans": [
+    {
+     "currency": {
+      "en": "Starting prices in US dollars (December 2026)",
+      "ar": "أسعار البداية بالدولار (ديسمبر 2026)"
+     },
+     "rows": [
+      {
+       "term": {
+        "en": "2+1",
+        "ar": "2+1"
+       },
+       "detail": {
+        "en": "From USD 350,000",
+        "ar": "من 350,000 دولار"
+       }
+      },
+      {
+       "term": {
+        "en": "3+1",
+        "ar": "3+1"
+       },
+       "detail": {
+        "en": "From USD 475,000",
+        "ar": "من 475,000 دولار"
+       }
+      },
+      {
+       "term": {
+        "en": "4+1",
+        "ar": "4+1"
+       },
+       "detail": {
+        "en": "From USD 600,000",
+        "ar": "من 600,000 دولار"
+       }
+      },
+      {
+       "term": {
+        "en": "5+1",
+        "ar": "5+1"
+       },
+       "detail": {
+        "en": "On request",
+        "ar": "عند الطلب"
+       }
+      }
+     ]
+    }
+   ],
    "note": {
     "en": "Ready phase. Check title status and handover for the specific unit.",
     "ar": "مرحلة جاهزة. يجب التحقق من حالة السند والتسليم للوحدة المحددة."
@@ -2167,14 +2220,14 @@
       "en": "Arabic brochure (PDF)",
       "ar": "البروشور بالعربية (PDF)"
      },
-     "url": "assets/docs/marina-residence-beylikduzu-brochure-ar.pdf"
+     "url": "assets/docs/marina-residence-beylikduzu-brochure-ar.pdf?v=20261224"
     },
     {
      "label": {
       "en": "English brochure (PDF)",
       "ar": "البروشور بالإنجليزية (PDF)"
      },
-     "url": "assets/docs/marina-residence-beylikduzu-brochure-en.pdf"
+     "url": "assets/docs/marina-residence-beylikduzu-brochure-en.pdf?v=20261224"
     }
    ]
   },
