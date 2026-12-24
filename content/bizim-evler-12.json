@@ -1,32 +1,103 @@
 {
   "published": "2026-12-23",
-  "modified": "2026-12-23",
+  "modified": "2026-12-24",
   "alternateNames": [
     "Bizim Evler 12 Ispartakule",
-    "بيزيم إفلر 12"
+    "بيزيم إفلر 12",
+    "بيزيم افلار 12",
+    "بيزيم ايفلر 12"
   ],
+  "address": {
+    "street": "Ispartakule",
+    "locality": "Avcılar",
+    "region": "İstanbul",
+    "country": "TR"
+  },
+  "units": 473,
   "ar": {
-    "title": "بيزيم إفلر 12 | شقق عائلية للبيع قرب بهتشه شهير",
-    "description": "بيزيم إفلر 12 (Bizim Evler 12) في إسبارطة كولي قرب بهتشه شهير، إسطنبول: شقق عائلية 2+1 و3+1 و4+1، والتسليم المستهدف ديسمبر 2028. اطلب سعر اليوم.",
-    "h1": "بيزيم إفلر 12: شقق عائلية للبيع في إسبارطة كولي",
-    "lead": "بيزيم إفلر 12 (Bizim Evler 12) مشروع سكني قيد الإنشاء في إسبارطة كولي بمنطقة أفجلار، قرب بهتشه شهير في الجانب الأوروبي من إسطنبول. يضم شققاً عائلية 2+1 و3+1 و4+1 من نحو 126 إلى 216 م²، والتسليم مستهدف في ديسمبر 2028.",
+    "title": "بيزيم إفلر 12 إسطنبول | أسعار الشقق والمخططات",
+    "description": "بيزيم إفلر 12 في إسبارطة كولي قرب بهتشه شهير: 473 شقة عائلية من شركة إخلاص. الأسعار من 320,000 دولار لشقة 2+1، مع خصم نقدي وتقسيط بالليرة أو الدولار.",
+    "h1": "بيزيم إفلر 12: شقق عائلية للبيع في إسبارطة كولي، إسطنبول",
+    "lead": "بيزيم إفلر 12 (Bizim Evler 12) مجمع سكني عائلي من شركة إخلاص القابضة (İhlas Holding)، في إسبارطة كولي قرب بهتشه شهير في الجانب الأوروبي من إسطنبول. تبدأ الأسعار من 320,000 دولار للشقة 2+1 وتصل إلى 500,000 دولار للشقة 4+1، مع خصم عند الدفع نقداً وتقسيط بالليرة أو بالدولار. تم تسليم المشروع، وهو مناسب لطلب الجنسية التركية.",
     "about": [
-      "كل الشقق هنا بغرفتي نوم على الأقل، فالمشروع موجه للعائلات أكثر من المستثمر الباحث عن استوديو. تبلغ مساحة شقة 3+1 نحو 165 إلى 168 م² إجمالي.",
-      "التسليم في نهاية 2028 يعني أن المشروع يناسب من يخطط مبكراً ولا يحتاج إلى الانتقال قريباً."
+      "يقوم المجمع على أرض مساحتها 43,000 م²، منها 32,500 م² مساحات خضراء. تلتف المباني السبعة حول حديقة فيها قناة مائية ونوافير وممرات للمشي ومناطق ألعاب، وفي كل طابق 5 شقق فقط.",
+      "كل الشقق هنا بغرفتي نوم على الأقل: 96 شقة 2+1، و273 شقة 3+1، و104 شقق 4+1. وفي المشروع أيضاً 25 محلاً تجارياً على الشارع، ومسجد، ومبنى للمرافق الاجتماعية.",
+      "المطوّر هو إخلاص القابضة، ويذكر أنه سلّم 25,000 منزل خلال 37 عاماً. هذا هو مشروعه الثاني عشر باسم Bizim Evler في إسبارطة كولي."
     ],
-    "locationText": "إسبارطة كولي منطقة سكنية ملاصقة لبهتشه شهير. تبعد بوابات طريق TEM نحو 3 دقائق، وتصل الطرق مباشرة إلى مطار إسطنبول وجسر ياووز سلطان سليم.",
-    "delivery": "لا، المشروع قيد الإنشاء والتسليم مستهدف في ديسمبر 2028."
+    "unitsIntro": "الرقم الأول هو عدد غرف النوم والثاني هو الصالة، فالشقة 2+1 تعني غرفتي نوم وصالة. المساحات في الجدول إجمالية، وهي التي يُحسب عليها البيع، ومساحة كل غرفة مكتوبة على المخطط.",
+    "priceIntro": "تبدأ الأسعار من 320,000 دولار للشقة 2+1، وتصل إلى 500,000 دولار للشقة 4+1. يختلف السعر حسب الوحدة والطابق وخطة الدفع، لذلك نرسل لك سعر اليوم للشقة التي تختارها.",
+    "locationText": "إسبارطة كولي منطقة سكنية حديثة ملاصقة لبهتشه شهير، وقريبة من طريق TEM السريع. بحسب المطوّر، تطل نوافذ في المشروع على البحيرة، فاسألنا عن إطلالة الشقة التي تختارها. الأوقات تقريبية بالسيارة، ومواعيد الطرق وخطوط القطار الجديدة هي المعلنة من المطوّر وقد تتغير.",
+    "delivery": "نعم، تم تسليم المشروع.",
+    "fitHead": "لمن يناسب هذا المشروع؟",
+    "fit": [
+      [
+        "للعائلات",
+        "شقق من غرفتي نوم إلى أربع غرف، ومسبح بأوقات منفصلة للرجال والنساء، ومسجد ومناطق ألعاب داخل المجمع."
+      ],
+      [
+        "لمن يريد الجنسية التركية",
+        "شقة بقيمة 400,000 دولار أو أكثر، أو أكثر من عقار معاً لبلوغ هذه القيمة."
+      ],
+      [
+        "لمن يريد مشروعاً تم تسليمه",
+        "خصم عند الدفع نقداً، أو أقساط بالليرة أو بالدولار."
+      ],
+      [
+        "قد لا يناسبك",
+        "إذا كنت تبحث عن استوديو أو شقة 1+1، فاطلب منا قائمة بمشاريع أخرى."
+      ]
+    ],
+    "citizenHead": "الجنسية التركية عند الشراء",
+    "citizen": [
+      "المشروع مناسب لطلب الجنسية التركية عندما تبلغ قيمة الشراء 400,000 دولار أو أكثر. شقة 2+1 بسعر 320,000 دولار لا تكفي وحدها، فتحتاج إلى شقة أعلى سعراً، أو إلى جمع أكثر من عقار لبلوغ القيمة المطلوبة. يشترط القانون أيضاً تقرير تقييم من شركة مرخصة، وتعهداً مسجلاً بعدم البيع لمدة 3 سنوات.",
+      "العبرة بالقيمة المقبولة رسمياً، والقرار بيد الجهات التركية المختصة. ننسق لك استشارة قانونية لمراجعة حالتك قبل أن تدفع أي مبلغ."
+    ],
+    "ctaHead": "اطلب سعر اليوم والوحدات المتاحة",
+    "cta": "أرسل لنا نوع الشقة وميزانيتك وطريقة الدفع التي تفضلها على واتساب، ونرد عليك بالوحدات المتاحة وأسعارها وخطة الدفع. نرد عادةً خلال يوم عمل واحد.",
+    "priceFact": "320,000 دولار (2+1)",
+    "deed": "جاهز (Kat İrtifakı)"
   },
   "en": {
-    "title": "Bizim Evler 12 | Family Apartments near Bahçeşehir",
-    "description": "Bizim Evler 12 in Ispartakule, near Bahçeşehir, Istanbul: 2+1, 3+1 and 4+1 family apartments with target handover in December 2028. Ask for today's price.",
-    "h1": "Bizim Evler 12: family apartments for sale in Ispartakule",
-    "lead": "Bizim Evler 12 is a residential project under construction in Ispartakule, Avcılar, near Bahçeşehir on the European side of Istanbul. It offers 2+1, 3+1 and 4+1 family apartments of about 126 to 216 m², with handover targeted for December 2028.",
+    "title": "Bizim Evler 12, Istanbul | Prices and Floor Plans",
+    "description": "Bizim Evler 12 in Ispartakule, near Bahçeşehir: 473 family apartments by İhlas Holding. From USD 320,000 for a 2+1, with a cash discount or instalments.",
+    "h1": "Bizim Evler 12: family apartments for sale in Ispartakule, Istanbul",
+    "lead": "Bizim Evler 12 is a family complex by İhlas Holding in Ispartakule, near Bahçeşehir on the European side of Istanbul. Prices start from USD 320,000 for a 2+1 and go up to USD 500,000 for a 4+1, with a discount for cash and instalments in lira or US dollars. The project has been delivered and is suitable for a Turkish citizenship application.",
     "about": [
-      "Every apartment has at least two bedrooms, so the project is aimed at families more than at buyers looking for a studio. A 3+1 is about 165 to 168 m² gross.",
-      "With handover at the end of 2028, it suits buyers who plan early and do not need to move soon."
+      "The complex stands on 43,000 m² of land, 32,500 m² of it green space. The seven blocks surround a garden with a water channel, fountains, walking paths and playgrounds, and each floor has only 5 apartments.",
+      "Every apartment has at least two bedrooms: 96 are 2+1, 273 are 3+1 and 104 are 4+1. The project also has 25 shops on the street side, a mosque and a building for the social facilities.",
+      "The developer is İhlas Holding, which says it has delivered 25,000 homes over 37 years. This is its twelfth Bizim Evler project in Ispartakule."
     ],
-    "locationText": "Ispartakule is a residential area next to Bahçeşehir. The TEM highway tolls are about 3 minutes away, with direct roads to Istanbul Airport and the Yavuz Sultan Selim Bridge.",
-    "delivery": "No, the project is under construction and handover is targeted for December 2028."
+    "unitsIntro": "The first number is the bedrooms and the second is the living room, so a 2+1 has two bedrooms and a living room. The table shows gross areas, which sales are based on. The size of each room is written on the floor plan.",
+    "priceIntro": "Prices start from USD 320,000 for a 2+1 and go up to USD 500,000 for a 4+1. The price depends on the unit, the floor and the payment plan, so we send you today's price for the apartment you choose.",
+    "locationText": "Ispartakule is a modern residential area next to Bahçeşehir and close to the TEM highway. According to the developer, the project has windows facing the lake, so ask us about the view of the apartment you choose. Times are approximate, by car. The dates for the new roads and rail line are those announced by the developer and may change.",
+    "delivery": "Yes, the project has been delivered.",
+    "fitHead": "Who does this project suit?",
+    "fit": [
+      [
+        "Families",
+        "Two to four bedrooms, a pool with separate times for men and women, a mosque and playgrounds inside the complex."
+      ],
+      [
+        "Buyers who want Turkish citizenship",
+        "An apartment worth USD 400,000 or more, or more than one property together to reach that amount."
+      ],
+      [
+        "Buyers who want a delivered project",
+        "A discount for cash, or instalments in lira or US dollars."
+      ],
+      [
+        "It may not suit you",
+        "If you are looking for a studio or a 1+1, ask us for a list of other projects."
+      ]
+    ],
+    "citizenHead": "Turkish citizenship when you buy",
+    "citizen": [
+      "The project is suitable for a Turkish citizenship application when the purchase reaches USD 400,000 or more. A 2+1 at USD 320,000 is not enough alone, so you would need a higher-priced apartment, or more than one property to reach the amount. The law also asks for a report from a licensed valuation company and a registered commitment not to sell for 3 years.",
+      "What counts is the officially accepted value, and the decision belongs to the Turkish authorities. We arrange a legal consultation to review your case before you pay anything."
+    ],
+    "ctaHead": "Ask for today's price and available units",
+    "cta": "Send us the apartment type, your budget and how you prefer to pay on WhatsApp. We reply with available units, prices and the payment plan, usually within one business day.",
+    "priceFact": "USD 320,000 (2+1)",
+    "deed": "Ready (kat irtifakı)"
   }
 }
