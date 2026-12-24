@@ -1757,14 +1757,14 @@
     }
    ],
    "delivery": {
-    "en": "Target December 2028",
-    "ar": "المستهدف ديسمبر 2028"
+    "en": "Delivered",
+    "ar": "تم التسليم"
    },
-   "deliveryStatus": "under-construction",
+   "deliveryStatus": "completed",
    "developer": {
     "value": "İhlas Holding"
    },
-   "source": "owner's message (prices and payment, 24 December 2026) and Drive folder: project text (April 2026), site plan, floor plans, renders, catalogue (November 2026)",
+   "source": "owner's messages of 24 December 2026 (prices, payment, and delivered status, confirmed after being told the Drive text says off-plan with handover in 12/2028) and Drive folder: project text (April 2026), site plan, floor plans, renders, catalogue (November 2026)",
    "sourceType": "owner",
    "verifiedOn": "2026-12-24",
    "featured": false,
@@ -2046,8 +2046,8 @@
       "ar": "هل المشروع جاهز للسكن؟"
      },
      "a": {
-      "en": "No, it is under construction and handover is targeted for December 2028.",
-      "ar": "لا، المشروع قيد الإنشاء والتسليم مستهدف في ديسمبر 2028."
+      "en": "Yes, the project has been delivered. Ask us which apartments are available now and arrange a visit.",
+      "ar": "نعم، تم تسليم المشروع. اسألنا عن الشقق المتاحة حالياً ورتب زيارة."
      }
     },
     {
@@ -2056,8 +2056,8 @@
       "ar": "هل الطابو جاهز؟"
      },
      "a": {
-      "en": "Yes. The title deed is ready and its type is kat irtifakı (construction servitude), which is the usual deed before a building is completed. We go through the deed and the contract with you before any payment.",
-      "ar": "نعم، الطابو جاهز، ونوعه «كات ارتفاكي» (Kat İrtifakı)، أي طابو حق الارتفاق، وهو النوع المعتاد قبل اكتمال البناء. نراجع معك الطابو والعقد قبل أي دفعة."
+      "en": "Yes. The title deed is ready and its type is kat irtifakı (construction servitude). We go through the deed and the contract with you before any payment.",
+      "ar": "نعم، الطابو جاهز، ونوعه «كات ارتفاكي» (Kat İrtifakı)، أي طابو حق الارتفاق. نراجع معك الطابو والعقد قبل أي دفعة."
      }
     },
     {
