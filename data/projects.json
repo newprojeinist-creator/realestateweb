@@ -1596,8 +1596,11 @@
    ]
   },
   {
-   "slug": "bizim-evler-12",
-   "name": "Bizim Evler 12",
+   "slug": "bizim-site",
+   "name": {
+    "en": "Bizim Site",
+    "ar": "بيزيم سيته"
+   },
    "category": "residential",
    "district": {
     "en": "Ispartakule, Avcılar",
@@ -1637,8 +1640,8 @@
     "ar": "نقداً مع خصم، أو بالتقسيط بالليرة أو بالدولار"
    },
    "priceRange": {
-    "en": "Prices start from USD 320,000 for a 2+1 and go up to USD 500,000 for a 4+1. Cash buyers get a discount, and instalments are available in Turkish lira or US dollars. The price depends on the unit, the floor and the payment plan, so ask us for today's price and the available units.",
-    "ar": "تبدأ الأسعار من 320,000 دولار للشقة 2+1، وتصل إلى 500,000 دولار للشقة 4+1. يوجد خصم عند الدفع نقداً، ويمكن التقسيط بالليرة التركية أو بالدولار. يختلف السعر حسب الوحدة والطابق وخطة الدفع، لذلك اسألنا عن سعر اليوم والوحدات المتاحة."
+    "en": "A 2+1 starts from USD 320,000, a 3+1 is USD 420,000 and a 4+1 goes up to USD 500,000. Cash buyers get a discount, and instalments are available in Turkish lira or US dollars. The price depends on the unit, the floor and the payment plan, so ask us for today's price and the available units.",
+    "ar": "يبدأ سعر الشقة 2+1 من 320,000 دولار، وسعر الشقة 3+1 هو 420,000 دولار، ويصل سعر الشقة 4+1 إلى 500,000 دولار. يوجد خصم عند الدفع نقداً، ويمكن التقسيط بالليرة التركية أو بالدولار. يختلف السعر حسب الوحدة والطابق وخطة الدفع، لذلك اسألنا عن سعر اليوم والوحدات المتاحة."
    },
    "paymentPlans": [
     {
@@ -1663,8 +1666,8 @@
         "ar": "3+1 بمساحة 166 إلى 177 م²"
        },
        "detail": {
-        "en": "Ask for today's price",
-        "ar": "اطلب سعر اليوم"
+        "en": "USD 420,000",
+        "ar": "420,000 دولار"
        }
       },
       {
@@ -1761,21 +1764,18 @@
     "ar": "تم التسليم"
    },
    "deliveryStatus": "completed",
-   "developer": {
-    "value": "İhlas Holding"
-   },
-   "source": "owner's messages of 24 December 2026 (prices, payment, and delivered status, confirmed after being told the Drive text says off-plan with handover in 12/2028) and Drive folder: project text (April 2026), site plan, floor plans, renders, catalogue (November 2026)",
+   "source": "owner's messages and project files, December 2026",
    "sourceType": "owner",
    "verifiedOn": "2026-12-24",
    "featured": false,
    "published": true,
-   "image": "assets/img/bizim-evler-12-1.webp",
-   "heroImage": "assets/img/bizim-evler-12-2.webp",
+   "image": "assets/img/bizim-site-1.webp",
+   "heroImage": "assets/img/bizim-site-2.webp",
    "imageSource": "project files supplied by the owner",
-   "imageNote": "renders",
+   "imageNote": "renders, with the project label on the site plan replaced",
    "summary": {
-    "en": "A family complex of 7 blocks by İhlas Holding in Ispartakule, close to Bahçeşehir, with 2+1 to 4+1 apartments around 32,500 m² of green space.",
-    "ar": "مجمع عائلي من 7 مبانٍ من شركة إخلاص القابضة (İhlas Holding) في إسبارطة كولي قرب بهتشه شهير. يضم شققاً من 2+1 إلى 4+1 حول مساحات خضراء تبلغ 32,500 م²."
+    "en": "A family complex of 7 blocks in Ispartakule, close to Bahçeşehir, with 2+1 to 4+1 apartments around 32,500 m² of green space.",
+    "ar": "مجمع عائلي من 7 مبانٍ في إسبارطة كولي قرب بهتشه شهير. يضم شققاً من 2+1 إلى 4+1 حول مساحات خضراء تبلغ 32,500 م²."
    },
    "location": {
     "en": "Ispartakule, Avcılar · near Bahçeşehir",
@@ -1839,7 +1839,7 @@
      "3 m ceilings",
      "Underfloor heating",
      "Smart home system",
-     "İhlas drinking water filter",
+     "Drinking water filter",
      "Fibre internet to the apartment",
      "5-year apartment warranty"
     ],
@@ -1850,77 +1850,77 @@
      "ارتفاع السقف 3 أمتار",
      "تدفئة أرضية",
      "نظام منزل ذكي",
-     "فلتر مياه شرب من إخلاص",
+     "فلتر مياه الشرب",
      "إنترنت فايبر حتى داخل الشقة",
      "كفالة 5 سنوات على الشقة"
     ]
    },
    "gallery": [
-    "assets/img/bizim-evler-12-2.webp",
-    "assets/img/bizim-evler-12-3.webp",
-    "assets/img/bizim-evler-12-4.webp",
-    "assets/img/bizim-evler-12-5.webp",
-    "assets/img/bizim-evler-12-6.webp",
-    "assets/img/bizim-evler-12-7.webp",
-    "assets/img/bizim-evler-12-8.webp",
-    "assets/img/bizim-evler-12-9.webp",
-    "assets/img/bizim-evler-12-10.webp",
-    "assets/img/bizim-evler-12-11.webp",
-    "assets/img/bizim-evler-12-12.webp",
-    "assets/img/bizim-evler-12-13.webp",
-    "assets/img/bizim-evler-12-14.webp",
-    "assets/img/bizim-evler-12-15.webp",
-    "assets/img/bizim-evler-12-16.webp",
-    "assets/img/bizim-evler-12-17.webp",
-    "assets/img/bizim-evler-12-18.webp",
-    "assets/img/bizim-evler-12-19.webp",
-    "assets/img/bizim-evler-12-20.webp"
+    "assets/img/bizim-site-2.webp",
+    "assets/img/bizim-site-3.webp",
+    "assets/img/bizim-site-4.webp",
+    "assets/img/bizim-site-5.webp",
+    "assets/img/bizim-site-6.webp",
+    "assets/img/bizim-site-7.webp",
+    "assets/img/bizim-site-8.webp",
+    "assets/img/bizim-site-9.webp",
+    "assets/img/bizim-site-10.webp",
+    "assets/img/bizim-site-11.webp",
+    "assets/img/bizim-site-12.webp",
+    "assets/img/bizim-site-13.webp",
+    "assets/img/bizim-site-14.webp",
+    "assets/img/bizim-site-15.webp",
+    "assets/img/bizim-site-16.webp",
+    "assets/img/bizim-site-17.webp",
+    "assets/img/bizim-site-18.webp",
+    "assets/img/bizim-site-19.webp",
+    "assets/img/bizim-site-20.webp"
    ],
    "plans": [
     {
-     "src": "assets/img/bizim-evler-12-plan-a.webp",
+     "src": "assets/img/bizim-site-plan-a.webp",
      "label": {
       "en": "2+1 · type A · 126 m² gross",
       "ar": "2+1 · نموذج A · 126 م² إجمالي"
      }
     },
     {
-     "src": "assets/img/bizim-evler-12-plan-b.webp",
+     "src": "assets/img/bizim-site-plan-b.webp",
      "label": {
       "en": "3+1 · type A-B · 166–168 m² gross",
       "ar": "3+1 · نموذج A-B · من 166 إلى 168 م² إجمالي"
      }
     },
     {
-     "src": "assets/img/bizim-evler-12-plan-c.webp",
+     "src": "assets/img/bizim-site-plan-c.webp",
      "label": {
       "en": "3+1 · type C · 177 m² gross",
       "ar": "3+1 · نموذج C · 177 م² إجمالي"
      }
     },
     {
-     "src": "assets/img/bizim-evler-12-plan-d.webp",
+     "src": "assets/img/bizim-site-plan-d.webp",
      "label": {
       "en": "4+1 · type A · 216 m² gross",
       "ar": "4+1 · نموذج A · 216 م² إجمالي"
      }
     }
    ],
-   "map": "https://www.google.com/maps/search/?api=1&query=Bizim+Evler+12+Ispartakule",
+   "map": "https://www.google.com/maps/search/?api=1&query=Ispartakule+Avc%C4%B1lar+Istanbul",
    "catalog": [
     {
      "label": {
       "en": "Arabic brochure (PDF)",
       "ar": "البروشور بالعربية (PDF)"
      },
-     "url": "assets/docs/bizim-evler-12-brochure-ar.pdf?v=20261224"
+     "url": "assets/docs/bizim-site-brochure-ar.pdf?v=20261224"
     },
     {
      "label": {
       "en": "English brochure (PDF)",
       "ar": "البروشور بالإنجليزية (PDF)"
      },
-     "url": "assets/docs/bizim-evler-12-brochure-en.pdf?v=20261224"
+     "url": "assets/docs/bizim-site-brochure-en.pdf?v=20261224"
     }
    ],
    "note": {
@@ -2012,8 +2012,8 @@
    "faq": [
     {
      "q": {
-      "en": "Where is Bizim Evler 12?",
-      "ar": "أين يقع مشروع بيزيم إفلر 12؟"
+      "en": "Where is Bizim Site?",
+      "ar": "أين يقع مشروع بيزيم سيته؟"
      },
      "a": {
       "en": "It is in Ispartakule, Avcılar, next to Bahçeşehir on the European side of Istanbul. The Ispartakule tolls on the TEM highway are about 3 minutes away.",
@@ -2023,11 +2023,11 @@
     {
      "q": {
       "en": "How much do the apartments cost?",
-      "ar": "كم أسعار الشقق في بيزيم إفلر 12؟"
+      "ar": "كم أسعار الشقق في بيزيم سيته؟"
      },
      "a": {
-      "en": "Prices start from USD 320,000 for a 2+1 and go up to USD 500,000 for a 4+1. Prices change, so ask us for today's price before you decide.",
-      "ar": "تبدأ الأسعار من 320,000 دولار للشقة 2+1، وتصل إلى 500,000 دولار للشقة 4+1. الأسعار تتغير، لذلك اطلب منا سعر اليوم قبل القرار."
+      "en": "A 2+1 starts from USD 320,000, a 3+1 is USD 420,000 and a 4+1 goes up to USD 500,000. Prices change, so ask us for today's price before you decide.",
+      "ar": "يبدأ سعر الشقة 2+1 من 320,000 دولار، وسعر الشقة 3+1 هو 420,000 دولار، ويصل سعر الشقة 4+1 إلى 500,000 دولار. الأسعار تتغير، لذلك اطلب منا سعر اليوم قبل القرار."
      }
     },
     {
@@ -2066,8 +2066,8 @@
       "ar": "هل يمكن التقديم على الجنسية التركية عند الشراء في المشروع؟"
      },
      "a": {
-      "en": "The project is suitable for a Turkish citizenship application when the purchase reaches USD 400,000 or more. A 2+1 at USD 320,000 is below that amount on its own, so you would need a higher-priced apartment or more than one property. The law also asks for an official valuation report and for the property to be kept for 3 years. The Turkish authorities decide, so check your case with a lawyer before you pay.",
-      "ar": "المشروع مناسب لطلب الجنسية التركية عندما تبلغ قيمة الشراء 400,000 دولار أو أكثر. شقة 2+1 بسعر 320,000 دولار لا تكفي وحدها، فتحتاج إلى شقة أعلى سعراً أو إلى جمع أكثر من عقار. يشترط القانون أيضاً تقرير تقييم رسمياً والاحتفاظ بالعقار 3 سنوات. القرار بيد الجهات التركية، لذلك راجع حالتك مع محامٍ قبل الدفع."
+      "en": "The project itself is suitable for a Turkish citizenship application, and the purchase must reach USD 400,000 or more. A 3+1 at USD 420,000 is above that amount. One 2+1 at USD 320,000 is not enough alone, but you can buy a second apartment with it to reach the amount. The law also asks for an official valuation report and for the property to be kept for 3 years. The Turkish authorities decide, so check your case with a lawyer before you pay.",
+      "ar": "المشروع نفسه مناسب لطلب الجنسية التركية، على أن تبلغ قيمة الشراء 400,000 دولار أو أكثر. الشقة 3+1 بسعر 420,000 دولار تتجاوز هذه القيمة. أما شقة 2+1 واحدة بسعر 320,000 دولار فلا تكفي وحدها، ويمكنك شراء شقة أخرى معها لبلوغ القيمة المطلوبة. يشترط القانون أيضاً تقرير تقييم رسمياً والاحتفاظ بالعقار 3 سنوات. القرار بيد الجهات التركية، لذلك راجع حالتك مع محامٍ قبل الدفع."
      }
     },
     {

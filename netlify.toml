@@ -44,12 +44,12 @@
 
 [[redirects]]
   from = "/en/family-apartments-in-ispartakule-near-bahcesehir/*"
-  to = "/en/projects/bizim-evler-12/"
+  to = "/en/projects/bizim-site/"
   status = 301
 
 [[redirects]]
   from = "/en/residences-near-bahcesehir-property/*"
-  to = "/en/projects/bizim-evler-12/"
+  to = "/en/projects/bizim-site/"
   status = 301
 
 [[redirects]]
@@ -155,7 +155,7 @@
 
 [[redirects]]
   from = "/%D8%B4%D9%82%D9%82-%D8%B9%D8%A7%D8%A6%D9%84%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A5%D8%B3%D8%A8%D8%A7%D8%B1%D8%AA%D8%A7%D9%83%D9%88%D9%84%D9%87-%D9%82%D8%B1%D8%A8-%D8%A8%D9%87%D8%AC%D8%A9-%D8%B4%D9%87%D9%8A/*"
-  to = "/ar/projects/bizim-evler-12/"
+  to = "/ar/projects/bizim-site/"
   status = 301
 
 [[redirects]]
@@ -190,7 +190,7 @@
 
 [[redirects]]
   from = "/residences-near-bahcesehir-details/*"
-  to = "/ar/projects/bizim-evler-12/"
+  to = "/ar/projects/bizim-site/"
   status = 301
 
 [[redirects]]
@@ -201,6 +201,27 @@
 [[redirects]]
   from = "/residences-near-marina-details/*"
   to = "/ar/projects/marina-residence-beylikduzu/"
+  status = 301
+
+# Project page renamed on 24 December 2026
+[[redirects]]
+  from = "/ar/projects/bizim-evler-12/*"
+  to = "/ar/projects/bizim-site/"
+  status = 301
+
+[[redirects]]
+  from = "/en/projects/bizim-evler-12/*"
+  to = "/en/projects/bizim-site/"
+  status = 301
+
+[[redirects]]
+  from = "/assets/docs/bizim-evler-12-brochure-ar.pdf"
+  to = "/assets/docs/bizim-site-brochure-ar.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/assets/docs/bizim-evler-12-brochure-en.pdf"
+  to = "/assets/docs/bizim-site-brochure-en.pdf"
   status = 301
 
 [[headers]]
