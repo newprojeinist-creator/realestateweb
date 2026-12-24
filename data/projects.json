@@ -1605,45 +1605,177 @@
    },
    "side": "european",
    "units": {
-    "en": "2+1, 3+1 and 4+1",
-    "ar": "2+1 و3+1 و4+1"
+    "en": "473 apartments and 25 shops in 7 blocks",
+    "ar": "473 شقة و25 محلاً تجارياً في 7 مبانٍ"
    },
    "sizes": [
     [
      "2+1",
-     "about 126 m² gross"
+     "126 m² gross"
     ],
     [
      "3+1",
-     "about 165–168 m² gross"
+     "166–177 m² gross"
     ],
     [
      "4+1",
-     "about 216 m² gross"
+     "216 m² gross"
+    ],
+    [
+     "Shops",
+     "128–233 m² gross"
     ]
    ],
-   "priceFromUsd": null,
-   "priceStatus": "conflict",
-   "conflictNote": "Two live pages disagree on prices (from USD 343,794 vs USD 315,000–542,000) and 3+1 sizes.",
-   "payment": {
-    "en": "Down payment and schedule shared on request",
-    "ar": "تفاصيل الدفعة الأولى والجدول عند الطلب"
+   "priceFromUsd": 320000,
+   "priceLabel": {
+    "en": "2+1 from",
+    "ar": "شقة 2+1 ابتداءً من"
    },
+   "priceStatus": "listed",
+   "payment": {
+    "en": "Cash with a discount, or instalments in lira or US dollars",
+    "ar": "نقداً مع خصم، أو بالتقسيط بالليرة أو بالدولار"
+   },
+   "priceRange": {
+    "en": "Prices start from USD 320,000 for a 2+1 and go up to USD 500,000 for a 4+1. Cash buyers get a discount, and instalments are available in Turkish lira or US dollars. The price depends on the unit, the floor and the payment plan, so ask us for today's price and the available units.",
+    "ar": "تبدأ الأسعار من 320,000 دولار للشقة 2+1، وتصل إلى 500,000 دولار للشقة 4+1. يوجد خصم عند الدفع نقداً، ويمكن التقسيط بالليرة التركية أو بالدولار. يختلف السعر حسب الوحدة والطابق وخطة الدفع، لذلك اسألنا عن سعر اليوم والوحدات المتاحة."
+   },
+   "paymentPlans": [
+    {
+     "currency": {
+      "en": "Prices in US dollars (December 2026)",
+      "ar": "الأسعار بالدولار (ديسمبر 2026)"
+     },
+     "rows": [
+      {
+       "term": {
+        "en": "2+1, 126 m²",
+        "ar": "2+1 بمساحة 126 م²"
+       },
+       "detail": {
+        "en": "From USD 320,000",
+        "ar": "من 320,000 دولار"
+       }
+      },
+      {
+       "term": {
+        "en": "3+1, 166 to 177 m²",
+        "ar": "3+1 بمساحة 166 إلى 177 م²"
+       },
+       "detail": {
+        "en": "Ask for today's price",
+        "ar": "اطلب سعر اليوم"
+       }
+      },
+      {
+       "term": {
+        "en": "4+1, 216 m²",
+        "ar": "4+1 بمساحة 216 م²"
+       },
+       "detail": {
+        "en": "Up to USD 500,000",
+        "ar": "حتى 500,000 دولار"
+       }
+      }
+     ]
+    },
+    {
+     "currency": {
+      "en": "Ways to pay",
+      "ar": "طرق الدفع"
+     },
+     "rows": [
+      {
+       "term": {
+        "en": "Cash",
+        "ar": "نقداً"
+       },
+       "detail": {
+        "en": "Discount on the price",
+        "ar": "خصم على السعر"
+       }
+      },
+      {
+       "term": {
+        "en": "Instalments",
+        "ar": "بالتقسيط"
+       },
+       "detail": {
+        "en": "In Turkish lira or US dollars. The price depends on the down payment and the term",
+        "ar": "بالليرة التركية أو بالدولار، ويتغير السعر حسب الدفعة الأولى والمدة"
+       }
+      }
+     ]
+    },
+    {
+     "currency": {
+      "en": "Costs on top of the price",
+      "ar": "مصاريف تضاف إلى السعر"
+     },
+     "rows": [
+      {
+       "term": {
+        "en": "Title deed transfer",
+        "ar": "نقل الملكية (الطابو)"
+       },
+       "detail": {
+        "en": "4%",
+        "ar": "4%"
+       }
+      },
+      {
+       "term": {
+        "en": "VAT",
+        "ar": "ضريبة القيمة المضافة"
+       },
+       "detail": {
+        "en": "1%",
+        "ar": "1%"
+       }
+      },
+      {
+       "term": {
+        "en": "Handover costs",
+        "ar": "مصاريف التسليم"
+       },
+       "detail": {
+        "en": "1%",
+        "ar": "1%"
+       }
+      },
+      {
+       "term": {
+        "en": "Valuation report",
+        "ar": "تقرير التقييم العقاري"
+       },
+       "detail": {
+        "en": "For citizenship applicants",
+        "ar": "لمن يتقدم للجنسية التركية"
+       }
+      }
+     ]
+    }
+   ],
    "delivery": {
     "en": "Target December 2028",
     "ar": "المستهدف ديسمبر 2028"
    },
    "deliveryStatus": "under-construction",
-   "source": "https://newprojeist.com/en/family-apartments-in-ispartakule-near-bahcesehir/",
-   "verifiedOn": "2026-12-14",
+   "developer": {
+    "value": "İhlas Holding"
+   },
+   "source": "owner's message (prices and payment, 24 December 2026) and Drive folder: project text (April 2026), site plan, floor plans, renders, catalogue (November 2026)",
+   "sourceType": "owner",
+   "verifiedOn": "2026-12-24",
    "featured": false,
    "published": true,
-   "image": "assets/img/bizim-evler-12.webp",
-   "imageSource": "https://turesta.com/storage/bizimevler12/bizimevler-12-0007.jpg",
-   "imageNote": "third-party site, used on live site",
+   "image": "assets/img/bizim-evler-12-1.webp",
+   "heroImage": "assets/img/bizim-evler-12-2.webp",
+   "imageSource": "project files supplied by the owner",
+   "imageNote": "renders",
    "summary": {
-    "en": "A residential development in Ispartakule, close to Bahçeşehir, with 2+1 to 4+1 family homes.",
-    "ar": "مشروع سكني في إسبارطة كولي قرب بهتشه شهير بشقق عائلية من 2+1 إلى 4+1."
+    "en": "A family complex of 7 blocks by İhlas Holding in Ispartakule, close to Bahçeşehir, with 2+1 to 4+1 apartments around 32,500 m² of green space.",
+    "ar": "مجمع عائلي من 7 مبانٍ من شركة إخلاص القابضة (İhlas Holding) في إسبارطة كولي قرب بهتشه شهير. يضم شققاً من 2+1 إلى 4+1 حول مساحات خضراء تبلغ 32,500 م²."
    },
    "location": {
     "en": "Ispartakule, Avcılar · near Bahçeşehir",
@@ -1651,28 +1783,126 @@
    },
    "nearby": {
     "en": [
-     "TEM Ispartakule tolls about 3 minutes",
-     "Direct road links to Istanbul Airport and the Yavuz Sultan Selim Bridge"
+     "TEM highway, Ispartakule tolls: about 3 minutes",
+     "Direct roads to Istanbul Airport and the Yavuz Sultan Selim Bridge",
+     "Next to the Nakkaş–Başakşehir motorway, planned for 2027",
+     "Halkalı–Ispartakule–Bahçeşehir rail line, planned to open in 2027",
+     "Schools, hospitals and shopping malls nearby"
     ],
     "ar": [
-     "بوابات طريق TEM في إسبارطة كولي نحو 3 دقائق",
-     "طرق مباشرة إلى مطار إسطنبول وجسر ياووز سلطان سليم"
+     "بوابات طريق TEM في إسبارطة كولي: نحو 3 دقائق",
+     "طرق مباشرة إلى مطار إسطنبول وجسر ياووز سلطان سليم",
+     "بجانب طريق نكاش – باشاك شهير السريع، المقرر اكتماله في 2027",
+     "خط قطار هالكالي – إسبارطة كولي – بهتشه شهير، المقرر افتتاحه في 2027",
+     "مدارس ومستشفيات ومراكز تسوق قريبة"
     ]
    },
-   "gallery": [],
+   "amenities": {
+    "en": [
+     "Indoor swimming pool with separate times for men and women",
+     "Fitness centre and sauna",
+     "Tennis court",
+     "Football, basketball and volleyball courts",
+     "Walking, jogging and cycling paths",
+     "Children's playgrounds",
+     "Decorative pools, fountains and gazebos",
+     "Mosque in the project",
+     "25 shops",
+     "24/7 security with cameras",
+     "Parking space for every apartment",
+     "Electric car charging",
+     "Backup generator",
+     "Shelters"
+    ],
+    "ar": [
+     "مسبح داخلي بأوقات منفصلة للرجال والنساء",
+     "مركز لياقة بدنية وساونا",
+     "ملعب تنس",
+     "ملاعب كرة قدم وسلة وطائرة",
+     "مسارات للمشي والجري والدراجات",
+     "مناطق ألعاب للأطفال",
+     "أحواض مائية ونوافير وجلسات مظللة",
+     "مسجد داخل المشروع",
+     "25 محلاً تجارياً",
+     "أمن وكاميرات مراقبة على مدار الساعة",
+     "موقف سيارة لكل شقة",
+     "شحن للسيارات الكهربائية",
+     "مولد كهرباء احتياطي",
+     "ملاجئ آمنة"
+    ]
+   },
+   "highlights": {
+    "en": [
+     "43,000 m² of land",
+     "32,500 m² of green space",
+     "7 blocks of 12 to 13 floors",
+     "3 m ceilings",
+     "Underfloor heating",
+     "Smart home system",
+     "İhlas drinking water filter",
+     "Fibre internet to the apartment",
+     "5-year apartment warranty"
+    ],
+    "ar": [
+     "أرض بمساحة 43,000 م²",
+     "32,500 م² مساحات خضراء",
+     "7 مبانٍ من 12 إلى 13 طابقاً",
+     "ارتفاع السقف 3 أمتار",
+     "تدفئة أرضية",
+     "نظام منزل ذكي",
+     "فلتر مياه شرب من إخلاص",
+     "إنترنت فايبر حتى داخل الشقة",
+     "كفالة 5 سنوات على الشقة"
+    ]
+   },
+   "gallery": [
+    "assets/img/bizim-evler-12-2.webp",
+    "assets/img/bizim-evler-12-3.webp",
+    "assets/img/bizim-evler-12-4.webp",
+    "assets/img/bizim-evler-12-5.webp",
+    "assets/img/bizim-evler-12-6.webp",
+    "assets/img/bizim-evler-12-7.webp",
+    "assets/img/bizim-evler-12-8.webp",
+    "assets/img/bizim-evler-12-9.webp",
+    "assets/img/bizim-evler-12-10.webp",
+    "assets/img/bizim-evler-12-11.webp",
+    "assets/img/bizim-evler-12-12.webp",
+    "assets/img/bizim-evler-12-13.webp",
+    "assets/img/bizim-evler-12-14.webp",
+    "assets/img/bizim-evler-12-15.webp",
+    "assets/img/bizim-evler-12-16.webp",
+    "assets/img/bizim-evler-12-17.webp",
+    "assets/img/bizim-evler-12-18.webp",
+    "assets/img/bizim-evler-12-19.webp",
+    "assets/img/bizim-evler-12-20.webp"
+   ],
    "plans": [
     {
-     "src": "assets/img/bizim-evler-12-plan-1.webp",
+     "src": "assets/img/bizim-evler-12-plan-a.webp",
      "label": {
       "en": "2+1 · type A · 126 m² gross",
       "ar": "2+1 · نموذج A · 126 م² إجمالي"
      }
     },
     {
-     "src": "assets/img/bizim-evler-12-plan-2.webp",
+     "src": "assets/img/bizim-evler-12-plan-b.webp",
      "label": {
       "en": "3+1 · type A-B · 166–168 m² gross",
-      "ar": "3+1 · نموذج A-B · 166–168 م² إجمالي"
+      "ar": "3+1 · نموذج A-B · من 166 إلى 168 م² إجمالي"
+     }
+    },
+    {
+     "src": "assets/img/bizim-evler-12-plan-c.webp",
+     "label": {
+      "en": "3+1 · type C · 177 m² gross",
+      "ar": "3+1 · نموذج C · 177 م² إجمالي"
+     }
+    },
+    {
+     "src": "assets/img/bizim-evler-12-plan-d.webp",
+     "label": {
+      "en": "4+1 · type A · 216 m² gross",
+      "ar": "4+1 · نموذج A · 216 م² إجمالي"
      }
     }
    ],
@@ -1683,14 +1913,182 @@
       "en": "Arabic brochure (PDF)",
       "ar": "البروشور بالعربية (PDF)"
      },
-     "url": "assets/docs/bizim-evler-12-brochure-ar.pdf"
+     "url": "assets/docs/bizim-evler-12-brochure-ar.pdf?v=20261224"
     },
     {
      "label": {
       "en": "English brochure (PDF)",
       "ar": "البروشور بالإنجليزية (PDF)"
      },
-     "url": "assets/docs/bizim-evler-12-brochure-en.pdf"
+     "url": "assets/docs/bizim-evler-12-brochure-en.pdf?v=20261224"
+    }
+   ],
+   "note": {
+    "en": "The images are 3D renders from the developer, and the greenery around the buildings is illustrative. Sizes are gross sales areas, and the final areas are those in the contract.",
+    "ar": "الصور تصاميم ثلاثية الأبعاد من المطوّر، والمساحات الخضراء حول المباني فيها توضيحية. المساحات المذكورة إجمالية (مساحة البيع)، والمساحة النهائية هي المكتوبة في العقد."
+   },
+   "captions": [
+    {
+     "en": "The blocks and the garden",
+     "ar": "المباني والحديقة"
+    },
+    {
+     "en": "Garden between the blocks",
+     "ar": "الحديقة بين المباني"
+    },
+    {
+     "en": "Walking path beside the pool",
+     "ar": "ممر المشي بجانب الأحواض المائية"
+    },
+    {
+     "en": "Bridge over the water channel",
+     "ar": "جسر فوق القناة المائية"
+    },
+    {
+     "en": "Water channel and gazebos from above",
+     "ar": "القناة المائية والجلسات المظللة من الأعلى"
+    },
+    {
+     "en": "Children's playground",
+     "ar": "منطقة ألعاب الأطفال"
+    },
+    {
+     "en": "Tennis and sports courts",
+     "ar": "ملعب التنس والملاعب الرياضية"
+    },
+    {
+     "en": "The seven blocks from above",
+     "ar": "المباني السبعة من الأعلى"
+    },
+    {
+     "en": "The garden at night",
+     "ar": "الحديقة ليلاً"
+    },
+    {
+     "en": "Fountain at night",
+     "ar": "النافورة ليلاً"
+    },
+    {
+     "en": "Shops on the street side",
+     "ar": "المحلات التجارية على الشارع"
+    },
+    {
+     "en": "The project and the area around it",
+     "ar": "المشروع والمنطقة المحيطة به"
+    },
+    {
+     "en": "Site plan with the blocks and shops (in Turkish)",
+     "ar": "مخطط الموقع العام للمباني والمحلات (بالتركية)"
+    },
+    {
+     "en": "Living and dining room",
+     "ar": "غرفة الجلوس وركن الطعام"
+    },
+    {
+     "en": "Second living room",
+     "ar": "غرفة جلوس ثانية"
+    },
+    {
+     "en": "Kitchen with a dining table",
+     "ar": "المطبخ مع طاولة طعام"
+    },
+    {
+     "en": "Kitchen cabinets and appliances",
+     "ar": "خزائن المطبخ وأجهزته"
+    },
+    {
+     "en": "Main bedroom",
+     "ar": "غرفة النوم الرئيسية"
+    },
+    {
+     "en": "Dressing table in the main bedroom",
+     "ar": "ركن الزينة في غرفة النوم الرئيسية"
+    },
+    {
+     "en": "Children's bedroom with a desk",
+     "ar": "غرفة نوم للأبناء مع مكتب"
+    }
+   ],
+   "faq": [
+    {
+     "q": {
+      "en": "Where is Bizim Evler 12?",
+      "ar": "أين يقع مشروع بيزيم إفلر 12؟"
+     },
+     "a": {
+      "en": "It is in Ispartakule, Avcılar, next to Bahçeşehir on the European side of Istanbul. The Ispartakule tolls on the TEM highway are about 3 minutes away.",
+      "ar": "يقع في إسبارطة كولي بمنطقة أفجلار، بجوار بهتشه شهير في الجانب الأوروبي من إسطنبول. تبعد بوابات طريق TEM في إسبارطة كولي نحو 3 دقائق."
+     }
+    },
+    {
+     "q": {
+      "en": "How much do the apartments cost?",
+      "ar": "كم أسعار الشقق في بيزيم إفلر 12؟"
+     },
+     "a": {
+      "en": "Prices start from USD 320,000 for a 2+1 and go up to USD 500,000 for a 4+1. Prices change, so ask us for today's price before you decide.",
+      "ar": "تبدأ الأسعار من 320,000 دولار للشقة 2+1، وتصل إلى 500,000 دولار للشقة 4+1. الأسعار تتغير، لذلك اطلب منا سعر اليوم قبل القرار."
+     }
+    },
+    {
+     "q": {
+      "en": "Can I pay in instalments?",
+      "ar": "هل يوجد تقسيط؟"
+     },
+     "a": {
+      "en": "Yes, in Turkish lira or in US dollars. The price depends on the down payment and the length of the plan. If you pay cash you get a discount.",
+      "ar": "نعم، بالليرة التركية أو بالدولار. يتغير السعر حسب الدفعة الأولى ومدة التقسيط. وإذا دفعت نقداً تحصل على خصم."
+     }
+    },
+    {
+     "q": {
+      "en": "Is the project ready to move in?",
+      "ar": "هل المشروع جاهز للسكن؟"
+     },
+     "a": {
+      "en": "No, it is under construction and handover is targeted for December 2028.",
+      "ar": "لا، المشروع قيد الإنشاء والتسليم مستهدف في ديسمبر 2028."
+     }
+    },
+    {
+     "q": {
+      "en": "Is the title deed ready?",
+      "ar": "هل الطابو جاهز؟"
+     },
+     "a": {
+      "en": "Yes. The title deed is ready and its type is kat irtifakı (construction servitude), which is the usual deed before a building is completed. We go through the deed and the contract with you before any payment.",
+      "ar": "نعم، الطابو جاهز، ونوعه «كات ارتفاكي» (Kat İrtifakı)، أي طابو حق الارتفاق، وهو النوع المعتاد قبل اكتمال البناء. نراجع معك الطابو والعقد قبل أي دفعة."
+     }
+    },
+    {
+     "q": {
+      "en": "Can I apply for Turkish citizenship by buying here?",
+      "ar": "هل يمكن التقديم على الجنسية التركية عند الشراء في المشروع؟"
+     },
+     "a": {
+      "en": "The project is suitable for a Turkish citizenship application when the purchase reaches USD 400,000 or more. A 2+1 at USD 320,000 is below that amount on its own, so you would need a higher-priced apartment or more than one property. The law also asks for an official valuation report and for the property to be kept for 3 years. The Turkish authorities decide, so check your case with a lawyer before you pay.",
+      "ar": "المشروع مناسب لطلب الجنسية التركية عندما تبلغ قيمة الشراء 400,000 دولار أو أكثر. شقة 2+1 بسعر 320,000 دولار لا تكفي وحدها، فتحتاج إلى شقة أعلى سعراً أو إلى جمع أكثر من عقار. يشترط القانون أيضاً تقرير تقييم رسمياً والاحتفاظ بالعقار 3 سنوات. القرار بيد الجهات التركية، لذلك راجع حالتك مع محامٍ قبل الدفع."
+     }
+    },
+    {
+     "q": {
+      "en": "What costs are added to the price?",
+      "ar": "ما المصاريف التي تضاف إلى السعر؟"
+     },
+     "a": {
+      "en": "4% for the title deed transfer, 1% VAT and 1% handover costs. Citizenship applicants also pay for a property valuation report.",
+      "ar": "4% لنقل الملكية (الطابو)، و1% ضريبة القيمة المضافة، و1% مصاريف التسليم. ويدفع المتقدم للجنسية أيضاً تكلفة تقرير التقييم العقاري."
+     }
+    },
+    {
+     "q": {
+      "en": "What sizes are available?",
+      "ar": "ما مساحات الشقق المتوفرة؟"
+     },
+     "a": {
+      "en": "By gross sales area, 2+1 apartments are 126 m², 3+1 apartments 166 to 177 m² and 4+1 apartments 216 m². The room sizes are written on each floor plan.",
+      "ar": "بحسب المساحة الإجمالية للبيع: شقق 2+1 بمساحة 126 م²، وشقق 3+1 من 166 إلى 177 م²، وشقق 4+1 بمساحة 216 م². مساحة كل غرفة مكتوبة على المخطط."
+     }
     }
    ]
   },
