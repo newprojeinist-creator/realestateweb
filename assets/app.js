@@ -93,16 +93,18 @@ const L = o => { const v = o && typeof o === 'object' && !Array.isArray(o) ? (o[
 const arCount = (n, one, two, few, many) => n === 1 ? one : n === 2 ? two : `${n} ${n < 11 ? few : many}`;
 // Some projects show their name once only: `label` replaces it everywhere except the card and page headings.
 const nm = p => L(p.label) || L(p.name);
+const lira = n => lang === 'ar' ? `${Number(n).toLocaleString('en-US')} ليرة` : 'TRY ' + Number(n).toLocaleString('en-US');
 const usd = n => 'USD ' + Number(n).toLocaleString('en-US');
 const waLink = text => `https://wa.me/${WA}?text=${encodeURIComponent(text)}`;
 const fmtDate = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString(lang === 'ar' ? 'ar' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' }); };
-const SIZE_AR = { Offices: 'مكاتب', Shops: 'محلات تجارية', Penthouse: 'بنتهاوس', Land: 'مساحة الأرض', 'Built area': 'مساحة البناء', 'Saleable area': 'المساحة القابلة للبيع', 'Villa 4+1': 'فيلا 4+1', '3+2 duplex': 'دوبلكس 3+2', '3+1 garden': '3+1 مع حديقة', '5+2 duplex': 'دوبلكس 5+2' };
+const SIZE_AR = { Offices: 'مكاتب', Shops: 'محلات تجارية', Penthouse: 'بنتهاوس', Land: 'مساحة الأرض', 'Built area': 'مساحة البناء', 'Saleable area': 'المساحة القابلة للبيع', 'Villa 4+1': 'فيلا 4+1', '3+2 duplex': 'دوبلكس 3+2', '2+1 garden': '2+1 مع حديقة', '3+1 garden': '3+1 مع حديقة', '4+1 garden': '4+1 مع حديقة', '3+1 terrace': '3+1 مع تراس', '5+2 duplex': 'دوبلكس 5+2' };
 const sizeLabel = s => L((lang === 'ar' && SIZE_AR[s]) || s);
 const sizeVal = s => s === 'on-request' ? t('onReq') : lang === 'ar' ? s.replace(/^about /, 'نحو ').replace(/, about /g, '، نحو ').replace(/^area varies by phase$/, 'تختلف المساحة حسب المرحلة').replace(/from USD ([\d,]+)/g, 'من $1 دولار').replace(/USD ([\d,]+)–([\d,]+)/g, 'من $1 إلى $2 دولار').replace(/^from /, 'من ').replace(/, /g, '، ').replace(/\bnet\b/, 'صافي').replace(/\bgross\b/, 'إجمالي').replace(/m²/g, 'م²') : s;
 
 function price(p) {
   if (p.priceStatus === 'conflict') return null;
   if (p.priceFromUsd) return { sub: L(p.priceLabel) || t('from'), main: usd(p.priceFromUsd) };
+  if (p.priceFromTry) return { sub: L(p.priceLabel) || t('from'), main: lira(p.priceFromTry) };
   if (p.pricePerM2FromUsd) return { sub: t('perM2'), main: usd(p.pricePerM2FromUsd) };
   return null;
 }

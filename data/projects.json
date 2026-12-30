@@ -2,6 +2,385 @@
  "_about": "Project data for the NEWPROJEINIST site. Every fact comes from the live site (newprojeist.com) as read on verifiedOn. priceFromUsd is only set where the live site shows one consistent figure. Use status 'conflict' when sources disagree; the site then shows 'Contact us for latest prices and availability'. Set published to false to hide a project. Updated 2026-12-14 with summaries, transport, amenities, plans, galleries and map links from the live site.",
  "projects": [
   {
+   "slug": "platin-koru-istanbul",
+   "name": {
+    "en": "Platin Koru Istanbul",
+    "ar": "بلاتين كورو إسطنبول"
+   },
+   "category": "mixed",
+   "district": {
+    "en": "Kayaşehir, Başakşehir",
+    "ar": "كاياشهير، باشاك شهير"
+   },
+   "side": "european",
+   "units": {
+    "en": "49 apartments: 10 of 2+1, 29 of 3+1 and 10 of 4+1",
+    "ar": "49 شقة: 10 شقق 2+1 و29 شقة 3+1 و10 شقق 4+1"
+   },
+   "sizes": [
+    [
+     "2+1",
+     "134.54–141.60 m²"
+    ],
+    [
+     "2+1 garden",
+     "163.33 m²"
+    ],
+    [
+     "3+1",
+     "167.55–174.32 m²"
+    ],
+    [
+     "3+1 garden",
+     "169.51–214.47 m²"
+    ],
+    [
+     "3+1 terrace",
+     "191.48–203.45 m²"
+    ],
+    [
+     "4+1",
+     "212.34–213.67 m²"
+    ],
+    [
+     "4+1 garden",
+     "268.85–270.73 m²"
+    ]
+   ],
+   "priceFromUsd": null,
+   "priceFromTry": 14000000,
+   "priceStatus": "listed",
+   "priceRange": {
+    "en": "Prices are in Turkish lira and start from TRY 14,000,000. The 4+1 apartments go up to TRY 21,000,000. These are the prices of 30 December 2026 and they change about every two weeks, so ask us for today's price and the available apartments.",
+    "ar": "الأسعار بالليرة التركية وتبدأ من 14,000,000 ليرة، وتصل شقق 4+1 إلى 21,000,000 ليرة. هذه أسعار 30 ديسمبر 2026 وتتغير كل أسبوعين تقريباً، لذلك اسألنا عن سعر اليوم والشقق المتاحة."
+   },
+   "payment": {
+    "en": "30% down, then instalments up to 24 months",
+    "ar": "دفعة أولى 30% ثم أقساط حتى 24 شهراً"
+   },
+   "paymentPlans": [
+    {
+     "currency": {
+      "en": "Instalment plan",
+      "ar": "خطة التقسيط"
+     },
+     "rows": [
+      {
+       "term": {
+        "en": "Down payment",
+        "ar": "الدفعة الأولى"
+       },
+       "detail": {
+        "en": "30%",
+        "ar": "30%"
+       }
+      },
+      {
+       "term": {
+        "en": "Remaining 70%",
+        "ar": "المتبقي 70%"
+       },
+       "detail": {
+        "en": "Instalments up to 24 months",
+        "ar": "أقساط حتى 24 شهراً"
+       }
+      }
+     ]
+    }
+   ],
+   "delivery": {
+    "en": "Handover in 2028",
+    "ar": "التسليم في 2028"
+   },
+   "deliveryStatus": "under-construction",
+   "source": "owner's message and Drive folder (30 December 2026); name and prices from the owner the same day; plans, areas and distances from the developer's catalogue; unit mix and other details from the developer's website",
+   "sourceType": "owner",
+   "verifiedOn": "2026-12-30",
+   "featured": true,
+   "published": true,
+   "image": "assets/img/platin-koru-istanbul.webp",
+   "heroImage": "assets/img/platin-koru-istanbul-2.webp",
+   "imageSource": "project files supplied by the owner",
+   "imageNote": "renders, with logos and project labels removed",
+   "summary": {
+    "en": "49 spacious apartments, from 2+1 to 4+1, in 5 low-rise blocks around a garden in Kayaşehir. 30% down and instalments up to 24 months.",
+    "ar": "49 شقة واسعة من 2+1 إلى 4+1 في 5 مبانٍ منخفضة حول حديقة في كاياشهير. دفعة أولى 30% وأقساط حتى 24 شهراً."
+   },
+   "location": {
+    "en": "Rabia Street, Kayabaşı, Başakşehir · European side",
+    "ar": "شارع رابعة، كاياباشي، باشاك شهير · الجانب الأوروبي"
+   },
+   "nearby": {
+    "en": [
+     "Kayaşehir metro station: 1.1 km",
+     "Metroway shopping mall: 1.5 km",
+     "Kayabaşı station on the Istanbul Airport metro line: 1.5 km",
+     "Kayabaşı picnic area: 3.5 km",
+     "Çam and Sakura City Hospital: 3.8 km",
+     "Başakşehir Millet Garden: 3.4 km",
+     "Mall of Istanbul: 11 km",
+     "Atatürk Olympic Stadium: 14 km",
+     "Istanbul Airport: 28 km"
+    ],
+    "ar": [
+     "محطة مترو كاياشهير: 1.1 كم",
+     "مول متروواي: 1.5 كم",
+     "محطة كاياباشي على خط مترو مطار إسطنبول: 1.5 كم",
+     "منطقة التنزه في كاياباشي: 3.5 كم",
+     "مستشفى تشام وساكورا: 3.8 كم",
+     "حديقة الأمة في باشاك شهير: 3.4 كم",
+     "مول أوف إسطنبول: 11 كم",
+     "ملعب أتاتورك الأولمبي: 14 كم",
+     "مطار إسطنبول: 28 كم"
+    ]
+   },
+   "amenities": {
+    "en": [
+     "Gym",
+     "Pilates studio",
+     "Turkish bath, sauna, steam room and ice bath",
+     "Children's playground",
+     "Outdoor sports court",
+     "Landscaped garden with decorative pools",
+     "Walking paths",
+     "2 covered parking spaces per apartment",
+     "Storage room of 5–8 m² for each apartment",
+     "5 electric car charging points",
+     "24-hour security and cameras",
+     "Backup generator",
+     "4 shops in the project"
+    ],
+    "ar": [
+     "صالة رياضية",
+     "استوديو بيلاتس",
+     "حمام تركي وساونا وغرفة بخار وحوض ثلج",
+     "منطقة ألعاب للأطفال",
+     "ملعب رياضي خارجي",
+     "حديقة منسقة مع أحواض مائية للزينة",
+     "ممرات للمشي",
+     "موقفان مغطيان لكل شقة",
+     "مستودع من 5 إلى 8 م² لكل شقة",
+     "5 نقاط لشحن السيارات الكهربائية",
+     "أمن وكاميرات على مدار الساعة",
+     "مولد كهرباء احتياطي",
+     "4 محلات تجارية داخل المشروع"
+    ]
+   },
+   "highlights": {
+    "en": [
+     "49 apartments only",
+     "5 low-rise blocks",
+     "2.80 m ceilings in rooms, living room and kitchen",
+     "Living rooms of up to 37 m²",
+     "Underfloor heating",
+     "Homes with a private garden or terrace"
+    ],
+    "ar": [
+     "49 شقة فقط",
+     "5 مبانٍ منخفضة الارتفاع",
+     "ارتفاع السقف 2.80 م في الغرف والصالة والمطبخ",
+     "صالات حتى 37 م²",
+     "تدفئة أرضية",
+     "شقق بحديقة أو تراس خاص"
+    ]
+   },
+   "gallery": [
+    "assets/img/platin-koru-istanbul-2.webp",
+    "assets/img/platin-koru-istanbul-3.webp",
+    "assets/img/platin-koru-istanbul-4.webp",
+    "assets/img/platin-koru-istanbul-5.webp",
+    "assets/img/platin-koru-istanbul-6.webp",
+    "assets/img/platin-koru-istanbul-7.webp",
+    "assets/img/platin-koru-istanbul-8.webp",
+    "assets/img/platin-koru-istanbul-9.webp",
+    "assets/img/platin-koru-istanbul-10.webp",
+    "assets/img/platin-koru-istanbul-11.webp",
+    "assets/img/platin-koru-istanbul-12.webp",
+    "assets/img/platin-koru-istanbul-13.webp",
+    "assets/img/platin-koru-istanbul-14.webp",
+    "assets/img/platin-koru-istanbul-15.webp",
+    "assets/img/platin-koru-istanbul-16.webp",
+    "assets/img/platin-koru-istanbul-17.webp"
+   ],
+   "plans": [
+    {
+     "src": "assets/img/platin-koru-istanbul-plan-1.webp",
+     "label": {
+      "en": "2+1 · 88.63 m² net / 139.74–141.60 m² sales area",
+      "ar": "2+1 · 88.63 م² صافي / من 139.74 إلى 141.60 م² مساحة البيع"
+     }
+    },
+    {
+     "src": "assets/img/platin-koru-istanbul-plan-2.webp",
+     "label": {
+      "en": "2+1 · 87.68 m² net / 136.41–138.05 m² sales area",
+      "ar": "2+1 · 87.68 م² صافي / من 136.41 إلى 138.05 م² مساحة البيع"
+     }
+    },
+    {
+     "src": "assets/img/platin-koru-istanbul-plan-3.webp",
+     "label": {
+      "en": "2+1 · 86.95 m² net / 134.54–137.26 m² sales area",
+      "ar": "2+1 · 86.95 م² صافي / من 134.54 إلى 137.26 م² مساحة البيع"
+     }
+    },
+    {
+     "src": "assets/img/platin-koru-istanbul-plan-4.webp",
+     "label": {
+      "en": "2+1 with garden · 98.02 m² net / 163.33 m² sales area",
+      "ar": "2+1 مع حديقة · 98.02 م² صافي / 163.33 م² مساحة البيع"
+     }
+    },
+    {
+     "src": "assets/img/platin-koru-istanbul-plan-5.webp",
+     "label": {
+      "en": "3+1 · 115.72 m² net / 168.26–173.91 m² sales area",
+      "ar": "3+1 · 115.72 م² صافي / من 168.26 إلى 173.91 م² مساحة البيع"
+     }
+    },
+    {
+     "src": "assets/img/platin-koru-istanbul-plan-6.webp",
+     "label": {
+      "en": "3+1 with garden · 115.72 m² net / 207.54–214.47 m² sales area",
+      "ar": "3+1 مع حديقة · 115.72 م² صافي / من 207.54 إلى 214.47 م² مساحة البيع"
+     }
+    },
+    {
+     "src": "assets/img/platin-koru-istanbul-plan-7.webp",
+     "label": {
+      "en": "3+1 · 113.03 m² net / 167.55–174.32 m² sales area",
+      "ar": "3+1 · 113.03 م² صافي / من 167.55 إلى 174.32 م² مساحة البيع"
+     }
+    },
+    {
+     "src": "assets/img/platin-koru-istanbul-plan-8.webp",
+     "label": {
+      "en": "3+1 with garden · 103.15 m² net / 169.51 m² sales area",
+      "ar": "3+1 مع حديقة · 103.15 م² صافي / 169.51 م² مساحة البيع"
+     }
+    },
+    {
+     "src": "assets/img/platin-koru-istanbul-plan-9.webp",
+     "label": {
+      "en": "4+1 · 140.48 m² net / 212.34–213.67 m² sales area",
+      "ar": "4+1 · 140.48 م² صافي / من 212.34 إلى 213.67 م² مساحة البيع"
+     }
+    },
+    {
+     "src": "assets/img/platin-koru-istanbul-plan-10.webp",
+     "label": {
+      "en": "4+1 with garden · 140.48 m² net / 268.85–270.73 m² sales area",
+      "ar": "4+1 مع حديقة · 140.48 م² صافي / من 268.85 إلى 270.73 م² مساحة البيع"
+     }
+    },
+    {
+     "src": "assets/img/platin-koru-istanbul-plan-11.webp",
+     "label": {
+      "en": "3+1 with terrace · 92.46 m² net / 203.45 m² sales area",
+      "ar": "3+1 مع تراس · 92.46 م² صافي / 203.45 م² مساحة البيع"
+     }
+    },
+    {
+     "src": "assets/img/platin-koru-istanbul-plan-12.webp",
+     "label": {
+      "en": "3+1 with terrace · 83.00 m² net / 191.48 m² sales area",
+      "ar": "3+1 مع تراس · 83.00 م² صافي / 191.48 م² مساحة البيع"
+     }
+    }
+   ],
+   "map": "https://www.google.com/maps/search/?api=1&query=Rabia+Caddesi+Kayaba%C5%9F%C4%B1+Ba%C5%9Fak%C5%9Fehir+Istanbul",
+   "catalog": [
+    {
+     "label": {
+      "en": "Arabic brochure (PDF)",
+      "ar": "البروشور بالعربية (PDF)"
+     },
+     "url": "assets/docs/platin-koru-istanbul-brochure-ar.pdf"
+    },
+    {
+     "label": {
+      "en": "English brochure (PDF)",
+      "ar": "البروشور بالإنجليزية (PDF)"
+     },
+     "url": "assets/docs/platin-koru-istanbul-brochure-en.pdf"
+    }
+   ],
+   "note": {
+    "en": "All images are 3D renders and the plans are illustrative. The project is under construction, and the views and greenery around the buildings are illustrative. The pools in the garden are decorative. Sizes in the table are gross sales areas, which include a share of the common areas; the final areas are those in the contract.",
+    "ar": "جميع الصور تصاميم ثلاثية الأبعاد والمخططات توضيحية. المشروع قيد الإنشاء، والإطلالات والمساحات الخضراء حول المباني توضيحية. الأحواض المائية في الحديقة للزينة وليست للسباحة. المساحات في الجدول هي مساحة البيع الإجمالية وتشمل حصة من المساحات المشتركة، والمساحة النهائية هي المكتوبة في العقد."
+   },
+   "captions": [
+    {
+     "en": "Street front of the project, with shops on the ground floor",
+     "ar": "واجهة المشروع على الشارع مع المحلات في الطابق الأرضي"
+    },
+    {
+     "en": "Aerial render of the blocks around the garden",
+     "ar": "منظر جوي للمباني حول الحديقة"
+    },
+    {
+     "en": "Inner garden between the blocks",
+     "ar": "الحديقة الداخلية بين المباني"
+    },
+    {
+     "en": "Decorative pool in the garden",
+     "ar": "حوض مائي للزينة في الحديقة"
+    },
+    {
+     "en": "Apartment balconies over the garden",
+     "ar": "شرفات الشقق على الحديقة"
+    },
+    {
+     "en": "Walking paths and decorative pools",
+     "ar": "ممرات المشي وأحواض الزينة"
+    },
+    {
+     "en": "Playground below the garden",
+     "ar": "منطقة ألعاب الأطفال أسفل الحديقة"
+    },
+    {
+     "en": "Garden view towards the blocks",
+     "ar": "منظر المباني من جهة الحديقة"
+    },
+    {
+     "en": "Street front at night",
+     "ar": "واجهة المشروع ليلاً"
+    },
+    {
+     "en": "The garden at night",
+     "ar": "الحديقة ليلاً"
+    },
+    {
+     "en": "Living and dining room",
+     "ar": "غرفة الجلوس والطعام"
+    },
+    {
+     "en": "Kitchen",
+     "ar": "المطبخ"
+    },
+    {
+     "en": "Main bedroom with a dressing area",
+     "ar": "غرفة النوم الرئيسية مع ركن للملابس"
+    },
+    {
+     "en": "Children's bedroom",
+     "ar": "غرفة نوم للأطفال"
+    },
+    {
+     "en": "Room set up as a home office",
+     "ar": "غرفة مجهزة كمكتب منزلي"
+    },
+    {
+     "en": "Stairwell overlooking the garden",
+     "ar": "درج المبنى المطل على الحديقة"
+    },
+    {
+     "en": "Site plan: blocks A1, A2, B, C1 and C2, the garden, the shops and the play area",
+     "ar": "المخطط العام: المباني A1 وA2 وB وC1 وC2 والحديقة والمحلات ومنطقة الألعاب"
+    }
+   ]
+  },
+  {
    "slug": "basak-evleri-gunesli",
    "name": {
     "en": "Başak Evleri Güneşli",
