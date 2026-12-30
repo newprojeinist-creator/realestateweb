@@ -1,0 +1,67 @@
+{
+  "published": "2026-12-30",
+  "modified": "2026-12-30",
+  "units": 49,
+  "alternateNames": [
+    "Paltin Kuru Istanbul",
+    "بالتين كورو إسطنبول"
+  ],
+  "address": {
+    "street": "Rabia Caddesi, Kayabaşı Mahallesi",
+    "locality": "Başakşehir",
+    "region": "İstanbul",
+    "country": "TR"
+  },
+  "ar": {
+    "title": "بالتين كورو إسطنبول | شقق للبيع في كاياشهير بالتقسيط",
+    "description": "بالتين كورو إسطنبول في كاياشهير، باشاك شهير: 49 شقة واسعة من 2+1 إلى 4+1 قيد الإنشاء، دفعة أولى 30% وأقساط حتى 24 شهراً. المترو على بعد 1.1 كم.",
+    "h1": "بالتين كورو إسطنبول: شقق واسعة للبيع في كاياشهير، باشاك شهير",
+    "lead": "بالتين كورو إسطنبول (Paltin Kuru Istanbul) مشروع سكني قيد الإنشاء في كاياشهير بمنطقة باشاك شهير، في الجانب الأوروبي من إسطنبول. يضم 49 شقة فقط، من 2+1 إلى 4+1، في 5 مبانٍ منخفضة الارتفاع، بدفعة أولى 30% وأقساط حتى 24 شهراً.",
+    "about": [
+      "أغلب شقق المشروع عائلية: 29 شقة 3+1 و10 شقق 4+1، إضافة إلى 10 شقق 2+1. تتراوح مساحة الصالة في شقق 3+1 و4+1 بين 33 و37 م²، وارتفاع السقف 2.80 م في الغرف والصالة والمطبخ.",
+      "تحيط المباني بحديقة داخلية فيها ممرات للمشي وأحواض مائية للزينة. لكل شقة موقفان مغطيان ومستودع من 5 إلى 6 م²، ولشقق الطابق الأرضي مساحة خارجية خاصة. وفي المشروع 4 محلات تجارية على جهة الشارع."
+    ],
+    "locationText": "يقع المشروع في شارع رابعة بحي كاياباشي، ضمن منطقة كاياشهير في باشاك شهير. تبعد محطة مترو كاياشهير ومول متروواي 1.1 كم، ومستشفى تشام وساكورا 3.8 كم، ومطار إسطنبول 28 كم.",
+    "delivery": "لا، المشروع قيد الإنشاء. راسلنا ونؤكد لك موعد التسليم المتوقع للشقة التي تختارها.",
+    "faq": [
+      [
+        "هل يوجد تقسيط؟",
+        "نعم، دفعة أولى 30% والباقي أقساط حتى 24 شهراً."
+      ],
+      [
+        "ما أنواع الشقق المتوفرة؟",
+        "يضم المشروع 10 شقق 2+1 و29 شقة 3+1 و10 شقق 4+1. اسألنا عن المتاح منها اليوم ومساحة كل شقة."
+      ],
+      [
+        "ما المرافق الموجودة في المشروع؟",
+        "صالة رياضية واستوديو بيلاتس وحمام تركي وساونا وغرفة بخار ومنطقة ألعاب للأطفال وملعب خارجي، مع أمن على مدار الساعة وموقفين مغطيين لكل شقة. أحواض الحديقة للزينة وليست للسباحة."
+      ]
+    ]
+  },
+  "en": {
+    "title": "Paltin Kuru Istanbul | Apartments in Kayaşehir, Başakşehir",
+    "description": "Paltin Kuru Istanbul in Kayaşehir, Başakşehir: 49 spacious 2+1 to 4+1 apartments under construction. 30% down, instalments up to 24 months. Metro 1.1 km away.",
+    "h1": "Paltin Kuru Istanbul: spacious apartments for sale in Kayaşehir, Başakşehir",
+    "lead": "Paltin Kuru Istanbul is a residential project under construction in Kayaşehir, Başakşehir, on the European side of Istanbul. It has only 49 apartments, from 2+1 to 4+1, in 5 low-rise blocks, with 30% down and instalments up to 24 months.",
+    "about": [
+      "Most of the homes are family-sized: 29 are 3+1 and 10 are 4+1, plus 10 apartments of 2+1. Living rooms in the 3+1 and 4+1 homes are 33 to 37 m², and ceilings are 2.80 m high in the bedrooms, living room and kitchen.",
+      "The blocks stand around an inner garden with walking paths and decorative pools. Each apartment has 2 covered parking spaces and a storage room of 5 to 6 m², and garden-floor apartments have private outdoor space. There are 4 shops on the street side."
+    ],
+    "locationText": "The project is on Rabia Street in the Kayabaşı neighbourhood, part of the Kayaşehir area of Başakşehir. Kayaşehir metro station and Metroway mall are 1.1 km away, Çam and Sakura City Hospital 3.8 km and Istanbul Airport 28 km.",
+    "delivery": "No, the project is under construction. Message us and we confirm the expected handover date for the apartment you choose.",
+    "faq": [
+      [
+        "Can I pay in instalments?",
+        "Yes, 30% down and the rest in instalments up to 24 months."
+      ],
+      [
+        "Which apartment types are there?",
+        "The project has 10 apartments of 2+1, 29 of 3+1 and 10 of 4+1. Ask us which are available today and the size of each."
+      ],
+      [
+        "What facilities does the project have?",
+        "A gym, pilates studio, Turkish bath, sauna, steam room, playground and outdoor sports court, with 24-hour security and 2 covered parking spaces per apartment. The garden pools are decorative, not for swimming."
+      ]
+    ]
+  }
+}

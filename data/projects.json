@@ -2,6 +2,270 @@
  "_about": "Project data for the NEWPROJEINIST site. Every fact comes from the live site (newprojeist.com) as read on verifiedOn. priceFromUsd is only set where the live site shows one consistent figure. Use status 'conflict' when sources disagree; the site then shows 'Contact us for latest prices and availability'. Set published to false to hide a project. Updated 2026-12-14 with summaries, transport, amenities, plans, galleries and map links from the live site.",
  "projects": [
   {
+   "slug": "paltin-kuru-istanbul",
+   "name": {
+    "en": "Paltin Kuru Istanbul",
+    "ar": "بالتين كورو إسطنبول"
+   },
+   "category": "mixed",
+   "district": {
+    "en": "Kayaşehir, Başakşehir",
+    "ar": "كاياشهير، باشاك شهير"
+   },
+   "side": "european",
+   "units": {
+    "en": "49 apartments: 10 of 2+1, 29 of 3+1 and 10 of 4+1",
+    "ar": "49 شقة: 10 شقق 2+1 و29 شقة 3+1 و10 شقق 4+1"
+   },
+   "sizes": [],
+   "priceFromUsd": null,
+   "priceStatus": "on-request",
+   "priceRange": {
+    "en": "Prices for this project are updated about every two weeks, so we do not publish a figure that may be out of date. Message us and we send you today's price and the available apartments.",
+    "ar": "تتغير أسعار هذا المشروع كل أسبوعين تقريباً، لذلك لا ننشر رقماً قد يكون قديماً. راسلنا ونرسل لك سعر اليوم والشقق المتاحة."
+   },
+   "payment": {
+    "en": "30% down, then instalments up to 24 months",
+    "ar": "دفعة أولى 30% ثم أقساط حتى 24 شهراً"
+   },
+   "paymentPlans": [
+    {
+     "currency": {
+      "en": "Instalment plan",
+      "ar": "خطة التقسيط"
+     },
+     "rows": [
+      {
+       "term": {
+        "en": "Down payment",
+        "ar": "الدفعة الأولى"
+       },
+       "detail": {
+        "en": "30%",
+        "ar": "30%"
+       }
+      },
+      {
+       "term": {
+        "en": "Remaining 70%",
+        "ar": "المتبقي 70%"
+       },
+       "detail": {
+        "en": "Instalments up to 24 months",
+        "ar": "أقساط حتى 24 شهراً"
+       }
+      }
+     ]
+    }
+   ],
+   "delivery": {
+    "en": "Under construction. Ask us for the handover date",
+    "ar": "قيد الإنشاء. اسألنا عن موعد التسليم"
+   },
+   "deliveryStatus": "under-construction",
+   "source": "owner's message and Drive folder (30 December 2026); unit mix, facilities and distances from the developer's website, 29 December 2026",
+   "sourceType": "owner",
+   "verifiedOn": "2026-12-30",
+   "featured": true,
+   "published": true,
+   "image": "assets/img/paltin-kuru-istanbul.webp",
+   "heroImage": "assets/img/paltin-kuru-istanbul-2.webp",
+   "imageSource": "project files supplied by the owner",
+   "imageNote": "renders, with logos and project labels removed",
+   "summary": {
+    "en": "49 spacious apartments, from 2+1 to 4+1, in 5 low-rise blocks around a garden in Kayaşehir. 30% down and instalments up to 24 months.",
+    "ar": "49 شقة واسعة من 2+1 إلى 4+1 في 5 مبانٍ منخفضة حول حديقة في كاياشهير. دفعة أولى 30% وأقساط حتى 24 شهراً."
+   },
+   "location": {
+    "en": "Rabia Street, Kayabaşı, Başakşehir · European side",
+    "ar": "شارع رابعة، كاياباشي، باشاك شهير · الجانب الأوروبي"
+   },
+   "nearby": {
+    "en": [
+     "Kayaşehir metro station: 1.1 km",
+     "Metroway shopping mall: 1.1 km",
+     "Kayabaşı station on the Istanbul Airport metro line: 1.5 km",
+     "Kayabaşı picnic area: 3.5 km",
+     "Çam and Sakura City Hospital: 3.8 km",
+     "Başakşehir Millet Garden: 7.5 km",
+     "Mall of Istanbul: 13.9 km",
+     "Atatürk Olympic Stadium: 14 km",
+     "Istanbul Airport: 28 km"
+    ],
+    "ar": [
+     "محطة مترو كاياشهير: 1.1 كم",
+     "مول متروواي: 1.1 كم",
+     "محطة كاياباشي على خط مترو مطار إسطنبول: 1.5 كم",
+     "منطقة التنزه في كاياباشي: 3.5 كم",
+     "مستشفى تشام وساكورا: 3.8 كم",
+     "حديقة الأمة في باشاك شهير: 7.5 كم",
+     "مول أوف إسطنبول: 13.9 كم",
+     "ملعب أتاتورك الأولمبي: 14 كم",
+     "مطار إسطنبول: 28 كم"
+    ]
+   },
+   "amenities": {
+    "en": [
+     "Gym",
+     "Pilates studio",
+     "Turkish bath, sauna and steam room",
+     "Children's playground",
+     "Outdoor sports court",
+     "Landscaped garden with decorative pools",
+     "Walking paths",
+     "2 covered parking spaces per apartment",
+     "Storage room of 5–6 m² for each apartment",
+     "5 electric car charging points",
+     "24-hour security and cameras",
+     "Backup generator",
+     "4 shops in the project"
+    ],
+    "ar": [
+     "صالة رياضية",
+     "استوديو بيلاتس",
+     "حمام تركي وساونا وغرفة بخار",
+     "منطقة ألعاب للأطفال",
+     "ملعب رياضي خارجي",
+     "حديقة منسقة مع أحواض مائية للزينة",
+     "ممرات للمشي",
+     "موقفان مغطيان لكل شقة",
+     "مستودع من 5 إلى 6 م² لكل شقة",
+     "5 نقاط لشحن السيارات الكهربائية",
+     "أمن وكاميرات على مدار الساعة",
+     "مولد كهرباء احتياطي",
+     "4 محلات تجارية داخل المشروع"
+    ]
+   },
+   "highlights": {
+    "en": [
+     "49 apartments only",
+     "5 low-rise blocks",
+     "2.80 m ceilings in rooms, living room and kitchen",
+     "Living rooms of 33–37 m² in 3+1 and 4+1",
+     "Underfloor heating",
+     "Garden-floor apartments with private outdoor space"
+    ],
+    "ar": [
+     "49 شقة فقط",
+     "5 مبانٍ منخفضة الارتفاع",
+     "ارتفاع السقف 2.80 م في الغرف والصالة والمطبخ",
+     "صالات من 33 إلى 37 م² في شقق 3+1 و4+1",
+     "تدفئة أرضية",
+     "شقق أرضية بمساحة خارجية خاصة"
+    ]
+   },
+   "gallery": [
+    "assets/img/paltin-kuru-istanbul-2.webp",
+    "assets/img/paltin-kuru-istanbul-3.webp",
+    "assets/img/paltin-kuru-istanbul-4.webp",
+    "assets/img/paltin-kuru-istanbul-5.webp",
+    "assets/img/paltin-kuru-istanbul-6.webp",
+    "assets/img/paltin-kuru-istanbul-7.webp",
+    "assets/img/paltin-kuru-istanbul-8.webp",
+    "assets/img/paltin-kuru-istanbul-9.webp",
+    "assets/img/paltin-kuru-istanbul-10.webp",
+    "assets/img/paltin-kuru-istanbul-11.webp",
+    "assets/img/paltin-kuru-istanbul-12.webp",
+    "assets/img/paltin-kuru-istanbul-13.webp",
+    "assets/img/paltin-kuru-istanbul-14.webp",
+    "assets/img/paltin-kuru-istanbul-15.webp",
+    "assets/img/paltin-kuru-istanbul-16.webp",
+    "assets/img/paltin-kuru-istanbul-17.webp"
+   ],
+   "plans": [],
+   "map": "https://www.google.com/maps/search/?api=1&query=Rabia+Caddesi+Kayaba%C5%9F%C4%B1+Ba%C5%9Fak%C5%9Fehir+Istanbul",
+   "catalog": [
+    {
+     "label": {
+      "en": "Arabic brochure (PDF)",
+      "ar": "البروشور بالعربية (PDF)"
+     },
+     "url": "assets/docs/paltin-kuru-istanbul-brochure-ar.pdf"
+    },
+    {
+     "label": {
+      "en": "English brochure (PDF)",
+      "ar": "البروشور بالإنجليزية (PDF)"
+     },
+     "url": "assets/docs/paltin-kuru-istanbul-brochure-en.pdf"
+    }
+   ],
+   "note": {
+    "en": "All images are 3D renders. The project is under construction, and the views and greenery around the buildings are illustrative. The pools in the garden are decorative.",
+    "ar": "جميع الصور تصاميم ثلاثية الأبعاد. المشروع قيد الإنشاء، والإطلالات والمساحات الخضراء حول المباني توضيحية. الأحواض المائية في الحديقة للزينة وليست للسباحة."
+   },
+   "captions": [
+    {
+     "en": "Street front of the project, with shops on the ground floor",
+     "ar": "واجهة المشروع على الشارع مع المحلات في الطابق الأرضي"
+    },
+    {
+     "en": "Aerial render of the blocks around the garden",
+     "ar": "منظر جوي للمباني حول الحديقة"
+    },
+    {
+     "en": "Inner garden between the blocks",
+     "ar": "الحديقة الداخلية بين المباني"
+    },
+    {
+     "en": "Decorative pool in the garden",
+     "ar": "حوض مائي للزينة في الحديقة"
+    },
+    {
+     "en": "Apartment balconies over the garden",
+     "ar": "شرفات الشقق على الحديقة"
+    },
+    {
+     "en": "Walking paths and decorative pools",
+     "ar": "ممرات المشي وأحواض الزينة"
+    },
+    {
+     "en": "Playground below the garden",
+     "ar": "منطقة ألعاب الأطفال أسفل الحديقة"
+    },
+    {
+     "en": "Garden view towards the blocks",
+     "ar": "منظر المباني من جهة الحديقة"
+    },
+    {
+     "en": "Street front at night",
+     "ar": "واجهة المشروع ليلاً"
+    },
+    {
+     "en": "The garden at night",
+     "ar": "الحديقة ليلاً"
+    },
+    {
+     "en": "Living and dining room",
+     "ar": "غرفة الجلوس والطعام"
+    },
+    {
+     "en": "Kitchen",
+     "ar": "المطبخ"
+    },
+    {
+     "en": "Main bedroom with a dressing area",
+     "ar": "غرفة النوم الرئيسية مع ركن للملابس"
+    },
+    {
+     "en": "Children's bedroom",
+     "ar": "غرفة نوم للأطفال"
+    },
+    {
+     "en": "Room set up as a home office",
+     "ar": "غرفة مجهزة كمكتب منزلي"
+    },
+    {
+     "en": "Stairwell overlooking the garden",
+     "ar": "درج المبنى المطل على الحديقة"
+    },
+    {
+     "en": "Site plan: blocks A1, A2, B, C1 and C2, the garden, the shops and the play area",
+     "ar": "المخطط العام: المباني A1 وA2 وB وC1 وC2 والحديقة والمحلات ومنطقة الألعاب"
+    }
+   ]
+  },
+  {
    "slug": "basak-evleri-gunesli",
    "name": {
     "en": "Başak Evleri Güneşli",
